@@ -219,6 +219,11 @@ $S = [
         'cut' => 'Вырезать',                             // Cut
         'paste' => 'Вставить',                           // Paste
         'copy_image' => 'Копировать изображение', // Copy image
+        'copy_frame' => 'Копировать кадр',
+        'copy_link' => 'Копировать ссылку',
+        'open' => 'Открыть',
+        'star' => 'Добавить в понравившиеся',
+        'unstar' => 'Убрать из понравившихся',
         'copied' => 'Скопировано',                    // Copied
         'morethan10items' => 'Нельзя вложить более 10 файлов!', // You can not embed more than 10 files !
         'editing_message' => 'Редактирование сообщения', // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'Настройки',                // Settings
         'set_status' => 'Задать статус',       // Set Status
         'view_profile' => 'Открыть профиль', // View Profile
+        'open_my_profile' => 'Открыть мой профиль',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Открыть профиль',       // Open profile
+        'search_from' => 'Искать сообщения',
         'read_all' => 'Прочитать всё',               // Read all
         'silence' => 'Отключить уведомления', // Silence
         'unsilence' => 'Включить уведомления', // Unsilence
@@ -775,6 +782,11 @@ $S = [
         'SG' => 'n % 10 = 1 and n % 100 != 11',          // n = 1
         'PAUC' => 'n % 10 = 2..4 and n % 100 != 12..14', // (not in base English)
         'PL' => '',                                      // 
+        'quote' => [
+            '1' => '«…»',
+            '2' => '„…“',
+        ],
+        'apostrophe' => '’',
     ],
 
     'forms' => [

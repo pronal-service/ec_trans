@@ -219,6 +219,11 @@ $S = [
         'cut' => 'Ausschneiden',                                 // Cut
         'paste' => 'Einfügen',                                  // Paste
         'copy_image' => 'Bild kopieren',                         // Copy image
+        'copy_frame' => 'Einzelbild kopieren',
+        'copy_link' => 'Link kopieren',
+        'open' => 'Öffnen',
+        'star' => 'Zu „Gefällt mir“ hinzufügen',
+        'unstar' => 'Aus „Gefällt mir“ entfernen',
         'copied' => 'Kopiert',                                   // Copied
         'morethan10items' => 'Sie können nicht mehr als 10 Dateien einbetten!', // You can not embed more than 10 files !
         'editing_message' => 'Nachricht bearbeiten',             // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'Einstellungen',       // Settings
         'set_status' => 'Status festlegen',  // Set Status
         'view_profile' => 'Profil anzeigen', // View Profile
+        'open_my_profile' => 'Mein Profil öffnen',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Profil öffnen',                      // Open profile
+        'search_from' => 'Nachrichten durchsuchen',
         'read_all' => 'Alle lesen',                              // Read all
         'silence' => 'Stummschalten',                            // Silence
         'unsilence' => 'Stummschaltung aufheben',                // Unsilence
@@ -692,6 +699,11 @@ $S = [
         'gender' => 'MASC', // (not in base English)
         'SG' => 'n = 1',    // n = 1
         'PL' => '',         // 
+        'quote' => [
+            '1' => '„…“',
+            '2' => '‚…‘',
+        ],
+        'apostrophe' => '’',
     ],
 
     'forms' => [

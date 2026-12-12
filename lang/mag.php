@@ -219,6 +219,11 @@ $S = [
         'cut' => 'Kivágás',                                    // Cut
         'paste' => 'Beillesztés',                               // Paste
         'copy_image' => 'Kép másolása',                       // Copy image
+        'copy_frame' => 'Képkocka másolása',
+        'copy_link' => 'Hivatkozás másolása',
+        'open' => 'Megnyitás',
+        'star' => 'Hozzáadás a kedveltekhez',
+        'unstar' => 'Eltávolítás a kedveltekből',
         'copied' => 'Másolva',                                  // Copied
         'morethan10items' => 'Legfeljebb 10 fájlt ágyazhatsz be!', // You can not embed more than 10 files !
         'editing_message' => 'Üzenet szerkesztése',            // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'Beállítások',           // Settings
         'set_status' => 'Állapot beállítása', // Set Status
         'view_profile' => 'Profil megtekintése', // View Profile
+        'open_my_profile' => 'Saját profil megnyitása',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Profil megnyitása',                  // Open profile
+        'search_from' => 'Üzenetek keresése',
         'read_all' => 'Összes olvasottnak jelölése',          // Read all
         'silence' => 'Némítás',                               // Silence
         'unsilence' => 'Némítás feloldása',                  // Unsilence
@@ -633,5 +640,13 @@ $S = [
         'talk_not_found' => 'A beszélgetés nem található', // Talk not found
         'invalid_talk' => 'Érvénytelen beszélgetés',       // Invalid talk
         'access_denied' => 'A hozzáférés megtagadva',       // Access denied
+    ],
+
+    'rules' => [
+        'quote' => [
+            '1' => '„…”',
+            '2' => '»…«',
+        ],
+        'apostrophe' => '’',
     ],
 ];

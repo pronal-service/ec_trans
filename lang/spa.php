@@ -70,7 +70,7 @@ $S = [
         'verify_mail_code_label' => 'Tu código de entrada de un solo uso', // Your one-time entry code
         'verify_mail_cta' => 'Entrar por primera vez',           // Enter for the first time
         'verify_mail_warn' => 'Reproduce ambos exactamente en la página de entrada. Un solo trazo equivocado quema la cuenta y bloquea el correo. No respondas a esta carta.', // Reproduce both exactly on the entry page. One wrong stroke burns the account and locks the mail. Do not reply to this letter.
-        'error_akkount_locked' => 'Þis akkount is locken.',     // Þis akkount is locken.
+        'error_akkount_locked' => 'Esta cuenta está bloqueada.',
     ],
 
     'welcome' => [
@@ -143,6 +143,11 @@ $S = [
         'yes' => 'Sí',           // Yes
         'no' => 'No',             // No
         'confirm' => 'Confirmar', // Confirm
+    ],
+
+    'connection' => [
+        'connecting' => 'Conectando…',
+        'offline' => 'Conectividad de red limitada o no disponible.',
     ],
 
     'call' => [
@@ -219,6 +224,11 @@ $S = [
         'cut' => 'Cortar',                                       // Cut
         'paste' => 'Pegar',                                      // Paste
         'copy_image' => 'Copiar imagen',                         // Copy image
+        'copy_frame' => 'Copiar fotograma',
+        'copy_link' => 'Copiar enlace',
+        'open' => 'Abrir',
+        'star' => 'Añadir a Me gusta',
+        'unstar' => 'Quitar de Me gusta',
         'copied' => 'Copiado',                                   // Copied
         'morethan10items' => '¡No puedes incrustar más de 10 archivos!', // You can not embed more than 10 files !
         'editing_message' => 'Editando mensaje',                 // Editing Message
@@ -298,6 +308,12 @@ $S = [
         'no_shared_friends' => 'No hay amigos en común',     // No shared friends
         'no_shared_servers' => 'No hay servidores en común', // No shared servers
         'no_shared_theatres' => 'No hay teatros en común',   // No shared theatres
+        'pin_limit' => 'Has alcanzado el límite de mensajes fijados. ¿Quieres quitar el más antiguo para fijar este mensaje?',
+        'joined' => 'Miembro desde:',
+        'friends_since' => 'Amistad desde:',
+        'go_to_message' => 'Ir al mensaje',
+        'add_comment' => 'Añadir comentario',
+        'post' => 'Publicar',
     ],
 
     'settings' => [
@@ -314,6 +330,7 @@ $S = [
         'preview_speaker' => '{Orador.N@you} del teatro',        // Theatre speaker
         'preview_chat' => 'Mensaje de chat',                     // Chat message
         'language' => 'Idioma',                                  // Language
+        'dialect' => 'Dialecto',
         'lang_auto' => 'Automático',                            // Automatic
         'seperator' => 'Separador',
         'sex' => 'Sexo',
@@ -389,6 +406,9 @@ $S = [
         'rich_presence' => '¿Permitir presencia enriquecida?',  // Allow rich presence?
         'close' => 'Cerrar',                                     // Close
         'your_pin' => 'Tu PIN',                                  // Your PIN
+        'frni_label' => 'FRNÍ',
+        'public_pin_label' => 'PIN',
+        'private_pin_label' => 'PPIN',
         'your_pin_warn' => 'Tu PIN es un identificador privado. Compártelo solo con fuentes de confianza.', // Your PIN is a private identifier. Share only with trusted sources.
         'display_name' => 'Nombre visible',                      // Display Name
         'change_name' => 'Cambiar nombre',                       // Change Name
@@ -420,6 +440,9 @@ $S = [
         'message_mute' => 'Silenciar notificaciones de mensajes', // Message notification mute
         'call_mute' => 'Silenciar notificaciones de llamadas',   // Call notification mute
         'friend_changes' => 'Amigo aceptado o eliminado',        // Friend accepted or removed
+        'wall_posts' => 'Publicaciones en mi muro',
+        'wall_replies' => 'Respuestas a mí en muros',
+        'wall_mentions' => 'Menciones en muros',
         'direct_messages' => 'Mensajes directos',                // Direct Messages
         'server_mentions' => 'Menciones',                        // Mentions
         'mention_mute_prompt' => 'Silenciar notificaciones de menciones', // Mention notification mute
@@ -444,6 +467,10 @@ $S = [
         'vc_theatre_listeners' => 'Permitir chats de voz de oyentes del teatro', // Allow Voice Chats from Theatre listeners
         'vc_groups' => 'Permitir chats de voz de grupos',        // Allow Voice Chats from groups
         'vc_strangers' => 'Permitir chats de voz de desconocidos', // Allow Voice Chats from strangers
+        'wall_permissions' => 'Autores de mi muro',
+        'wall_friends' => '{Amigo.N@friends}',
+        'wall_fof' => 'Amigos de {amigo.N@friends}',
+        'wall_all' => 'Todos',
         'chat_settings' => 'Configuración del chat',            // Chat Settings
         'split_text_prompt' => 'Dividir mensajes largos',        // Split long messages
         'setting_apperance' => 'Mostrar toda la configuración en una página', // Show all settings on one page
@@ -501,6 +528,9 @@ $S = [
         'friend_accept' => 'Ahora eres {amigo.N@you} de {name}', // You are now friends with {name}
         'friend_remove' => '{name} te eliminó de sus amigos',   // {name} removed you as a friend
         'mention' => '{name} te mencionó',                      // {name} mentioned you
+        'wall_post' => '{name} escribió en tu muro',
+        'wall_reply' => '{name} te respondió en un muro',
+        'wall_mention' => '{name} te mencionó en un muro',
         'server_invite' => '{name} te invitó a {server}',       // {name} invited you to {server}
         'mark_read' => 'Marcar como leído',                     // Mark as read
         'clear_all' => 'Borrar todo',                            // Clear all
@@ -529,6 +559,7 @@ $S = [
         'settings' => 'Configuración',      // Settings
         'set_status' => 'Establecer estado', // Set Status
         'view_profile' => 'Ver perfil',      // View Profile
+        'open_my_profile' => 'Abrir mi perfil',
     ],
 
     'recent' => [
@@ -542,6 +573,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Abrir perfil',                        // Open profile
+        'search_from' => 'Buscar mensajes',
         'read_all' => 'Marcar todo como leído',                 // Read all
         'silence' => 'Silenciar',                                // Silence
         'unsilence' => 'Dejar de silenciar',                     // Unsilence
@@ -640,6 +672,12 @@ $S = [
         'SG' => 'n = 1',                        // n = 1
         'MANY' => 'n % 1000000 = 0 and n != 0', // (not in base English)
         'PL' => '',                             // 
+        'quote' => [
+            '1' => '«…»',
+            '2' => '“…”',
+            '3' => '‘…’',
+        ],
+        'apostrophe' => '’',
     ],
 
     'forms' => [
@@ -713,5 +751,269 @@ $S = [
         'Desconectado.ADJ.FEM.SG' => 'Desconectada',
         'amigo.N.LOW.MASC.PL' => 'amigos',
         'amigo.N.LOW.FEM.PL' => 'amigas',
+    ],
+    'di' => [
+        'mex' => [
+            'app' => [
+                'lang' => 'es-MX',
+            ],
+            'auth' => [
+                'error_fill_fields' => 'Completa todos los campos',
+            ],
+            'friends' => [
+                'add_button' => 'Agregar {amigo.N@target}',
+            ],
+            'dms' => [
+                'empty' => 'Agrega amigos para empezar a chatear',
+            ],
+            'theatres' => [
+                'add' => 'Agregar oyente',
+                'no_friends_to_add' => 'No hay {amigo.N@friends} que agregar',
+            ],
+            'call' => [
+                'menu_ptt' => 'Presionar para hablar',
+            ],
+            'chat' => [
+                'star' => 'Agregar a Me gusta',
+                'editing_with_attachment_error' => 'No puedes agregar adjuntos mientras editas',
+                'media_video' => 'video',
+                'add_to_group' => 'Agregar al grupo',
+                'send_failed' => 'No se pudo enviar el mensaje. Mantén presionado para reintentarlo.',
+            ],
+            'search' => [
+                'has_video' => 'video',
+                'error' => 'Ups, se nos cayó la lupa. Eh… ¿puedes intentar buscar otra vez?',
+            ],
+            'profile' => [
+                'add_comment' => 'Agregar comentario',
+            ],
+            'settings' => [
+                'storage_videos' => 'Videos',
+            ],
+            'add_friend' => [
+                'button' => 'Agregar',
+                'error_self' => 'No puedes agregarte a ti {mismo.DET@you}',
+                'error_system' => 'No se puede agregar al sistema como amigo',
+            ],
+            'system' => [
+                'member_add' => '{actor} agregó a {target}',
+            ],
+        ],
+        'arg' => [
+            'app' => [
+                'lang' => 'es-AR',
+            ],
+            'auth' => [
+                'error_fill_fields' => 'Completá todos los campos',
+                'error_too_many' => 'Demasiados intentos. Esperá unos minutos e intentalo de nuevo.',
+                'forgot_instruction' => 'Escribí tu correo electrónico. Si está registrado, un enlace de restablecimiento viaja hacia él.',
+                'forgot_sent' => 'Si ese correo está registrado, un enlace de restablecimiento va en camino. Revisá tu bandeja de entrada.',
+                'forgot_send_fail' => 'La carta no pudo salir ahora. Intentalo de nuevo más tarde.',
+                'reset_mail_ignore' => 'Si no fuiste vos, no le des importancia. No respondas a esta carta.',
+                'error_not_verified' => 'Todavía no has entrado por primera vez. Abrí la carta que te enviamos.',
+                'enlist_check_mail' => 'Cuenta creada. Una carta con tu P.I.-№ y un código de entrada de un solo uso va en camino. Abrila para entrar por primera vez.',
+                'verify_instruction' => 'Reproducí tu P.I.-№ y el código de cuatro letras de la carta.',
+                'verify_mail_intro' => 'Te damos la bienvenida. Acá tenés las llaves de tu nueva cuenta pronal.',
+                'verify_mail_warn' => 'Reproducí ambos exactamente en la página de entrada. Un solo trazo equivocado quema la cuenta y bloquea el correo. No respondas a esta carta.',
+            ],
+            'welcome' => [
+                'subtitle' => 'Elegí una conversación en la barra lateral o empezá una nueva.',
+            ],
+            'friends' => [
+                'add_button' => 'Agregar {amigo.N@target}',
+            ],
+            'dms' => [
+                'empty' => 'Agregá amigos para empezar a chatear',
+            ],
+            'servers' => [
+                'empty' => 'Unite a un servidor o creá uno',
+            ],
+            'theatres' => [
+                'add' => 'Agregar oyente',
+                'no_friends_to_add' => 'No hay {amigo.N@friends} que agregar',
+            ],
+            'call' => [
+                'menu_ptt' => 'Presionar para hablar',
+            ],
+            'chat' => [
+                'input_placeholder' => 'Escribí un mensaje…',
+                'listener_notice' => 'Sos OYENTE',
+                'untrusten_media' => 'Contenido multimedia no confiable — hacé clic para cargarlo',
+                'paste_too_long_as_file' => 'Este mensaje es demasiado largo para el chat. ¿Preferís enviarlo como archivo?',
+                'star' => 'Agregar a Me gusta',
+                'morethan10items' => '¡No podés incrustar más de 10 archivos!',
+                'editing_with_attachment_error' => 'No podés agregar adjuntos mientras editás',
+                'overlayupload' => 'Dejá de arrastrar para incrustar el archivo',
+                'reply_far' => 'Demasiado arriba en el chat. Hacé clic para ir allí.',
+                'media_video' => 'video',
+                'download' => 'Hacé clic para descargar el archivo subido',
+                'add_to_group' => 'Agregar al grupo',
+                'go_to_latest' => 'Hacé clic para volver al chat más reciente',
+                'empty' => 'Aún no hay mensajes. Decí algo para empezar.',
+                'load_failed' => 'No se pudieron cargar los mensajes. Hacé clic para reintentar.',
+                'send_failed' => 'No se pudo enviar el mensaje. Mantené presionado para reintentarlo.',
+                'send_refused' => 'No se pudo entregar tu mensaje porque no compartís ningún servidor con {el.DET@peer} {destinatario.N@peer} o desactivaste los mensajes directos en el servidor compartido, {el.DET@peer} {destinatario.N@peer} solo acepta mensajes directos de amigos o {el.DET@peer} {destinatario.N@peer} te bloqueó.',
+                'send_too_long' => 'Acortá tu mensaje. Hemos fijado el límite en {n} {carácter.N@n} por cortesía hacia los demás.',
+            ],
+            'search' => [
+                'has_video' => 'video',
+                'error' => 'Ups, se nos cayó la lupa. Eh… ¿podés intentar buscar otra vez?',
+            ],
+            'profile' => [
+                'pin_limit' => 'Has alcanzado el límite de mensajes fijados. ¿Querés quitar el más antiguo para fijar este mensaje?',
+                'add_comment' => 'Agregar comentario',
+            ],
+            'settings' => [
+                'description_placeholder' => 'Escribí algo sobre vos…',
+                'storage_videos' => 'Videos',
+                'your_pin_warn' => 'Tu PIN es un identificador privado. Compartilo solo con fuentes de confianza.',
+                'logout_desc' => 'Finalizá tu sesión actual',
+            ],
+            'groups' => [
+                'create' => 'Escribí un nombre para el grupo',
+            ],
+            'notifications' => [
+                'friend_accept' => 'Ahora sos {amigo.N@you} de {name}',
+            ],
+            'add_friend' => [
+                'button' => 'Agregar',
+                'error_invalid_format' => 'Usá el formato: username#1234',
+                'error_self' => 'No podés agregarte a vos {mismo.DET@you}',
+                'error_system' => 'No se puede agregar al sistema como amigo',
+                'error_other' => 'Mmm, no funcionó. Comprobá que las mayúsculas, la ortografía, los espacios y los números sean correctos.',
+            ],
+            'system' => [
+                'member_add' => '{actor} agregó a {target}',
+            ],
+            'crop' => [
+                'drag_hint' => 'Arrastrá para reposicionar · desplazá para ampliar',
+            ],
+        ],
+        'col' => [
+            'app' => [
+                'lang' => 'es-CO',
+            ],
+            'auth' => [
+                'error_fill_fields' => 'Complete todos los campos',
+                'error_too_many' => 'Demasiados intentos. Espere unos minutos e inténtelo de nuevo.',
+                'forgot_instruction' => 'Escriba su correo electrónico. Si está registrado, un enlace de restablecimiento viaja hacia él.',
+                'forgot_sent' => 'Si ese correo está registrado, un enlace de restablecimiento va en camino. Revise su bandeja de entrada.',
+                'forgot_send_fail' => 'La carta no pudo salir ahora. Inténtelo de nuevo más tarde.',
+                'reset_mail_ignore' => 'Si no fue usted, no le dé importancia. No responda a esta carta.',
+                'error_not_verified' => 'Todavía no ha entrado por primera vez. Abra la carta que le enviamos.',
+                'enlist_check_mail' => 'Cuenta creada. Una carta con su P.I.-№ y un código de entrada de un solo uso va en camino. Ábrala para entrar por primera vez.',
+                'verify_instruction' => 'Reproduzca su P.I.-№ y el código de cuatro letras de la carta.',
+                'verify_mail_subject' => 'Prono — su P.I.-№ y su código de entrada',
+                'verify_mail_intro' => 'Le damos la bienvenida. Aquí tiene las llaves de su nueva cuenta pronal.',
+                'verify_mail_pin_label' => 'Su P.I.-№',
+                'verify_mail_code_label' => 'Su código de entrada de un solo uso',
+                'verify_mail_warn' => 'Reproduzca ambos exactamente en la página de entrada. Un solo trazo equivocado quema la cuenta y bloquea el correo. No responda a esta carta.',
+            ],
+            'welcome' => [
+                'greeting' => 'Le damos la bienvenida, {name}',
+                'subtitle' => 'Elija una conversación en la barra lateral o empiece una nueva.',
+            ],
+            'friends' => [
+                'add_button' => 'Agregar {amigo.N@target}',
+                'empty_blocked' => 'Su puerta no está cerrada para nadie.',
+                'error_no_request' => 'No hay ninguna solicitud pendiente que pueda aceptar',
+                'error_not_yours' => 'Esa solicitud pendiente no es suya',
+            ],
+            'dms' => [
+                'empty' => 'Agregue amigos para empezar a chatear',
+            ],
+            'servers' => [
+                'empty' => 'Únase a un servidor o cree uno',
+            ],
+            'theatres' => [
+                'add' => 'Agregar oyente',
+                'no_friends_to_add' => 'No hay {amigo.N@friends} que agregar',
+            ],
+            'call' => [
+                'menu_ptt' => 'Presionar para hablar',
+            ],
+            'chat' => [
+                'input_placeholder' => 'Escriba un mensaje…',
+                'listener_notice' => 'Usted es OYENTE',
+                'untrusten_media' => 'Contenido multimedia no confiable — haga clic para cargarlo',
+                'untrusten_media_confirm' => '¿{Seguro.ADJ@you}? Esto carga el contenido directamente desde su origen, que verá su dirección IP.',
+                'paste_too_long_as_file' => 'Este mensaje es demasiado largo para el chat. ¿Prefiere enviarlo como archivo?',
+                'star' => 'Agregar a Me gusta',
+                'morethan10items' => '¡No puede incrustar más de 10 archivos!',
+                'editing_with_attachment_error' => 'No puede agregar adjuntos mientras edita',
+                'overlayupload' => 'Deje de arrastrar para incrustar el archivo',
+                'reply_far' => 'Demasiado arriba en el chat. Haga clic para ir allí.',
+                'media_video' => 'video',
+                'download' => 'Haga clic para descargar el archivo subido',
+                'add_to_group' => 'Agregar al grupo',
+                'no_likes' => 'No hay mensajes que le gusten',
+                'go_to_latest' => 'Haga clic para volver al chat más reciente',
+                'empty' => 'Aún no hay mensajes. Diga algo para empezar.',
+                'start_dm' => 'Este es el comienzo de su historial de mensajes directos con {name}.',
+                'start_group' => 'Le damos la bienvenida al comienzo del grupo {name}.',
+                'start_channel' => 'Le damos la bienvenida al comienzo del canal {name}.',
+                'load_failed' => 'No se pudieron cargar los mensajes. Haga clic para reintentar.',
+                'send_failed' => 'No se pudo enviar el mensaje. Mantenga presionado para reintentarlo.',
+                'send_refused' => 'No se pudo entregar su mensaje porque no comparte ningún servidor con {el.DET@peer} {destinatario.N@peer} o desactivó los mensajes directos en el servidor compartido, {el.DET@peer} {destinatario.N@peer} solo acepta mensajes directos de amigos o {el.DET@peer} {destinatario.N@peer} {lo.PRON@you} bloqueó.',
+                'send_rate_limited' => '¡Está enviando mensajes demasiado rápido!',
+                'send_too_long' => 'Acorte su mensaje. Hemos fijado el límite en {n} {carácter.N@n} por cortesía hacia los demás.',
+            ],
+            'search' => [
+                'has_video' => 'video',
+                'error' => 'Ups, se nos cayó la lupa. Eh… ¿puede intentar buscar otra vez?',
+            ],
+            'profile' => [
+                'pin_limit' => 'Ha alcanzado el límite de mensajes fijados. ¿Quiere quitar el más antiguo para fijar este mensaje?',
+                'add_comment' => 'Agregar comentario',
+            ],
+            'settings' => [
+                'description_placeholder' => 'Escriba algo sobre usted…',
+                'storage_videos' => 'Videos',
+                'your_pin' => 'Su PIN',
+                'your_pin_warn' => 'Su PIN es un identificador privado. Compártalo solo con fuentes de confianza.',
+                'logout_desc' => 'Finalice su sesión actual',
+                'delete_account_confirm' => '¿Dejar esta cuenta huérfana? Su nombre, correo e imágenes se borran y no se pueden recuperar. Sus mensajes permanecen, atribuidos a {un.DET@you} {huérfano.N@you} {anónimo.ADJ@you}. ¿{Seguro.ADJ@you}?',
+            ],
+            'mesh' => [
+                'prompt_text' => 'La red pronal ha corregido mensajes o miembros que ya ha visto.',
+            ],
+            'groups' => [
+                'create' => 'Escriba un nombre para el grupo',
+            ],
+            'notifications' => [
+                'friend_request' => '{name} le envió una solicitud de amistad',
+                'friend_accept' => 'Ahora usted es {amigo.N@you} de {name}',
+                'friend_remove' => '{name} {lo.PRON@you} eliminó de sus amigos',
+                'mention' => '{name} {lo.PRON@you} mencionó',
+                'wall_post' => '{name} escribió en su muro',
+                'wall_reply' => '{name} le respondió en un muro',
+                'wall_mention' => '{name} {lo.PRON@you} mencionó en un muro',
+                'server_invite' => '{name} {lo.PRON@you} invitó a {server}',
+            ],
+            'add_friend' => [
+                'button' => 'Agregar',
+                'error_invalid_format' => 'Use el formato: username#1234',
+                'error_self' => 'No puede agregarse a usted {mismo.DET@you}',
+                'error_system' => 'No se puede agregar al sistema como amigo',
+                'error_other' => 'Mmm, no funcionó. Compruebe que las mayúsculas, la ortografía, los espacios y los números sean correctos.',
+            ],
+            'action_menu' => [
+                'set_owner_confirm' => '¿Hacer propietaria a esta persona? Cederá sus derechos de {propietario.N@you}.',
+            ],
+            'system' => [
+                'member_add' => '{actor} agregó a {target}',
+                'call_missed' => 'Usted perdió una llamada de {actor}',
+            ],
+            'emoji' => [
+                'user' => 'SUS EMOJIS',
+            ],
+            'crop' => [
+                'drag_hint' => 'Arrastre para reposicionar · desplace para ampliar',
+            ],
+            'forms' => [
+                'lo.PRON.MASC.SG' => 'lo',
+                'lo.PRON.FEM.SG' => 'la',
+            ],
+        ],
     ],
 ];

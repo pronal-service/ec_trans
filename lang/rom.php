@@ -219,6 +219,11 @@ $S = [
         'cut' => 'Decupați',                                   // Cut
         'paste' => 'Lipiți',                                   // Paste
         'copy_image' => 'Copiați imaginea',                     // Copy image
+        'copy_frame' => 'Copiați cadrul',
+        'copy_link' => 'Copiați linkul',
+        'open' => 'Deschideți',
+        'star' => 'Adăugați la apreciate',
+        'unstar' => 'Eliminați din apreciate',
         'copied' => 'Copiat',                                    // Copied
         'morethan10items' => 'Nu puteți încorpora mai mult de 10 fișiere!', // You can not embed more than 10 files !
         'editing_message' => 'Editarea mesajului',               // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'Setări',           // Settings
         'set_status' => 'Setați starea', // Set Status
         'view_profile' => 'Vedeți profilul', // View Profile
+        'open_my_profile' => 'Deschideți-vă profilul',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Deschideți profilul',                   // Open profile
+        'search_from' => 'Căutați mesaje',
         'read_all' => 'Marcați tot ca citit',                 // Read all
         'silence' => 'Dezactivați sunetul',                    // Silence
         'unsilence' => 'Activați sunetul',                     // Unsilence
@@ -675,6 +682,11 @@ $S = [
             'chat.cut' => 'Decupează',
             'chat.paste' => 'Lipește',
             'chat.copy_image' => 'Copiază imaginea',
+            'chat.copy_frame' => 'Copiază cadrul',
+            'chat.copy_link' => 'Copiază linkul',
+            'chat.open' => 'Deschide',
+            'chat.star' => 'Adaugă la apreciate',
+            'chat.unstar' => 'Elimină din apreciate',
             'chat.create_group' => 'Creează grup',
             'chat.add_to_group' => 'Adaugă în grup',
             'chat.leave_group' => 'Părăsește grupul',
@@ -731,7 +743,9 @@ $S = [
             'add_friend.button' => 'Adaugă',
             'hover_profile.set_status' => 'Setează starea',
             'hover_profile.view_profile' => 'Vezi profilul',
+            'hover_profile.open_my_profile' => 'Deschide-ți profilul',
             'action_menu.open_profile' => 'Deschide profilul',
+            'action_menu.search_from' => 'Caută mesaje',
             'action_menu.read_all' => 'Marchează tot ca citit',
             'action_menu.silence' => 'Dezactivează sunetul',
             'action_menu.unsilence' => 'Activează sunetul',
@@ -819,6 +833,11 @@ $S = [
         'ZERO' => 'n = 0', // (not in base English)
         'PAUC' => 'n % 100 = 1..19', // (not in base English)
         'PL' => '',                  // 
+        'quote' => [
+            '1' => '„…”',
+            '2' => '«…»',
+        ],
+        'apostrophe' => '’',
     ],
 
     'forms' => [

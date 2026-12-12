@@ -219,6 +219,11 @@ $S = [
         'cut' => 'גזירה',                                   // Cut
         'paste' => 'הדבקה',                                 // Paste
         'copy_image' => 'העתקת תמונה',                 // Copy image
+        'copy_frame' => 'העתקת פריים',
+        'copy_link' => 'העתקת קישור',
+        'open' => 'פתיחה',
+        'star' => 'הוספה לאהובים',
+        'unstar' => 'הסרה מהאהובים',
         'copied' => 'הועתק',                                // Copied
         'morethan10items' => 'אי אפשר להטמיע יותר מ־10 קבצים!', // You can not embed more than 10 files !
         'editing_message' => 'עריכת הודעה',            // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'הגדרות',                // Settings
         'set_status' => 'הגדרת סטטוס',     // Set Status
         'view_profile' => 'הצגת הפרופיל', // View Profile
+        'open_my_profile' => 'פתיחת הפרופיל שלי',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'פתיחת הפרופיל',           // Open profile
+        'search_from' => 'חיפוש הודעות',
         'read_all' => 'סימון הכול כנקרא',          // Read all
         'silence' => 'השתקה',                               // Silence
         'unsilence' => 'ביטול השתקה',                  // Unsilence
@@ -640,6 +647,11 @@ $S = [
         'SG' => 'n = 1',    // n = 1
         'DU' => 'n = 2', // (not in base English)
         'PL' => '',         // 
+        'quote' => [
+            '1' => '„…”',
+            '2' => '‚…’',
+        ],
+        'apostrophe' => '׳',
     ],
 
     'forms' => [

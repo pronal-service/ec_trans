@@ -219,6 +219,11 @@ $S = [
         'cut' => '剪下',                                       // Cut
         'paste' => '貼上',                                     // Paste
         'copy_image' => '複製圖片',                          // Copy image
+        'copy_frame' => '複製影格',
+        'copy_link' => '複製連結',
+        'open' => '開啟',
+        'star' => '加入已按讚',
+        'unstar' => '從已按讚中移除',
         'copied' => '已複製',                                 // Copied
         'morethan10items' => '最多只能嵌入 10 個檔案！', // You can not embed more than 10 files !
         'editing_message' => '正在編輯訊息',               // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => '設定',                 // Settings
         'set_status' => '設定狀態',         // Set Status
         'view_profile' => '檢視個人檔案', // View Profile
+        'open_my_profile' => '開啟我的個人檔案',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => '開啟個人檔案',                  // Open profile
+        'search_from' => '搜尋訊息',
         'read_all' => '全部標為已讀',                      // Read all
         'silence' => '靜音',                                   // Silence
         'unsilence' => '取消靜音',                           // Unsilence
@@ -633,5 +640,13 @@ $S = [
         'talk_not_found' => '找不到對話',    // Talk not found
         'invalid_talk' => '對話無效',         // Invalid talk
         'access_denied' => '存取遭拒',        // Access denied
+    ],
+
+    'rules' => [
+        'quote' => [
+            '1' => '「…」',
+            '2' => '『…』',
+        ],
+        'apostrophe' => '',
     ],
 ];

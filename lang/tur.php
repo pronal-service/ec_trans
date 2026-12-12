@@ -219,6 +219,11 @@ $S = [
         'cut' => 'Kesin',                                          // Cut
         'paste' => 'Yapıştırın',                                // Paste
         'copy_image' => 'Görseli kopyalayın',                      // Copy image
+        'copy_frame' => 'Kareyi kopyalayın',
+        'copy_link' => 'Bağlantıyı kopyalayın',
+        'open' => 'Açın',
+        'star' => 'Beğenilenlere ekleyin',
+        'unstar' => 'Beğenilenlerden kaldırın',
         'copied' => 'Kopyalandı',                               // Copied
         'morethan10items' => '10-dan fazla dosya gömemezsiniz!', // You can not embed more than 10 files !
         'editing_message' => 'Mesaj Düzenleniyor',              // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'Ayarlar',                  // Settings
         'set_status' => 'Durum Belirleyin',          // Set Status
         'view_profile' => 'Profili Görüntüleyin', // View Profile
+        'open_my_profile' => 'Profilinizi açın',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Profili açın',                         // Open profile
+        'search_from' => 'Mesajları arayın',
         'read_all' => 'Tümünü okuyun',                           // Read all
         'silence' => 'Susturun',                                   // Silence
         'unsilence' => 'Susturmayı kaldırın',                    // Unsilence
@@ -679,6 +686,11 @@ $S = [
             'chat.cut' => 'Kes',
             'chat.paste' => 'Yapıştır',
             'chat.copy_image' => 'Görseli kopyala',
+            'chat.copy_frame' => 'Kareyi kopyala',
+            'chat.copy_link' => 'Bağlantıyı kopyala',
+            'chat.open' => 'Aç',
+            'chat.star' => 'Beğenilenlere ekle',
+            'chat.unstar' => 'Beğenilenlerden kaldır',
             'chat.create_group' => 'Grup Oluştur',
             'chat.add_to_group' => 'Gruba Ekle',
             'chat.leave_group' => 'Gruptan Ayrıl',
@@ -736,7 +748,9 @@ $S = [
             'add_friend.button' => 'Ekle',
             'hover_profile.set_status' => 'Durum Belirle',
             'hover_profile.view_profile' => 'Profili Görüntüle',
+            'hover_profile.open_my_profile' => 'Profilini aç',
             'action_menu.open_profile' => 'Profili aç',
+            'action_menu.search_from' => 'Mesajları ara',
             'action_menu.read_all' => 'Tümünü oku',
             'action_menu.silence' => 'Sustur',
             'action_menu.unsilence' => 'Susturmayı kaldır',
@@ -880,5 +894,13 @@ $S = [
             '1000000000000000000000000000000000000000000' => 'septilyon',
             '1000000000000000000000000000000000000000000000' => 'septilyar',
         ],
+    ],
+
+    'rules' => [
+        'quote' => [
+            '1' => '“…”',
+            '2' => '‘…’',
+        ],
+        'apostrophe' => '’',
     ],
 ];

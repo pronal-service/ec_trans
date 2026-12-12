@@ -219,6 +219,11 @@ $S = [
         'cut' => 'قص',                                         // Cut
         'paste' => 'لصق',                                     // Paste
         'copy_image' => 'نسخ الصورة',                   // Copy image
+        'copy_frame' => 'نسخ الإطار',
+        'copy_link' => 'نسخ الرابط',
+        'open' => 'فتح',
+        'star' => 'إضافة إلى المفضلة',
+        'unstar' => 'إزالة من المفضلة',
         'copied' => 'تم النسخ',                           // Copied
         'morethan10items' => 'لا يمكنك تضمين أكثر من 10 ملفات!', // You can not embed more than 10 files !
         'editing_message' => 'تعديل الرسالة',        // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'الإعدادات',                 // Settings
         'set_status' => 'تعيين الحالة',          // Set Status
         'view_profile' => 'عرض الملف الشخصي', // View Profile
+        'open_my_profile' => 'فتح ملفي الشخصي',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'فتح الملف الشخصي',      // Open profile
+        'search_from' => 'البحث في الرسائل',
         'read_all' => 'تعليم الكل كمقروء',        // Read all
         'silence' => 'كتم',                                   // Silence
         'unsilence' => 'إلغاء الكتم',                  // Unsilence
@@ -643,6 +650,11 @@ $S = [
         'PAUC' => 'n % 100 = 3..10', // (not in base English)
         'MANY' => 'n % 100 = 11..99', // (not in base English)
         'PL' => '',                   // 
+        'quote' => [
+            '1' => '«…»',
+            '2' => '“…”',
+        ],
+        'apostrophe' => '',
     ],
 
     'forms' => [

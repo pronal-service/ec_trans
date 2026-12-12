@@ -99,6 +99,48 @@
 | Narzędnik | pronowym | pronową | pronowym | pronowymi | pronowymi |
 | Miejscownik | pronowym | pronowej | pronowym | pronowych | pronowych |
 
+**Ślōnskŏ**
+
+| Przipadek | Name sg | słowo pronowe sg | słowo pronowe pl |
+|---|---|---|---|
+| Mianownik | Prono | słowo pronowe | słowa pronowe |
+| Dopołniŏcz | Prona | słowa pronowego | słōw pronowych |
+| Cylownik | Pronu | słowu pronowymu | słowōm pronowym |
+| Biernik | Prono | słowo pronowe | słowa pronowe |
+| Nŏrzyndnik | Pronym | słowym pronowym | słowami / słowōma pronowymi |
+| Miyjscownik | Pronie | słowie pronowym | słowach pronowych |
+| Wołŏcz | Prono | słowo pronowe | słowa pronowe |
+
+| Przipadek | Masc. | Fem. | Neut. | Plural (virile) | Plural (oþer) |
+|---|---|---|---|---|---|
+| Mianownik | pronowy | pronowŏ | pronowe | pronowi | pronowe |
+| Dopołniŏcz | pronowego | pronowyj | pronowego | pronowych | pronowych |
+| Cylownik | pronowymu | pronowyj | pronowymu | pronowym | pronowym |
+| Biernik (animate / inanimate) | pronowego / pronowy | pronowõ | pronowe | pronowych | pronowe |
+| Nŏrzyndnik | pronowym | pronowōm | pronowym | pronowymi | pronowymi |
+| Miyjscownik | pronowym | pronowyj | pronowym | pronowych | pronowych |
+
+**Kaszëbsczi**
+
+| Przëpôdk | Name sg | słowò pronowé sg | słowò pronowé pl |
+|---|---|---|---|
+| Nazéwôcz | Prono | słowò pronowé | słowa pronowé |
+| Rodzôcz | Prona | słowa pronowégò | słowów pronowëch |
+| Dôwôcz | Pronu | słowu pronowémù | słowóm pronowim |
+| Winowôcz | Prono | słowò pronowé | słowa pronowé |
+| Nôrzãdzôcz | Pronã | słowã pronowim | słowama / słowami pronowima |
+| Môlnik | Pronie | słowie pronowim | słowach pronowëch |
+| Wòłôcz | Prono | słowò pronowé | słowa pronowé |
+
+| Przëpôdk | Masc. | Fem. | Neut. | Plural (virile) | Plural (oþer) |
+|---|---|---|---|---|---|
+| Nazéwôcz | pronowi | pronowô | pronowé | pronowi | pronowé |
+| Rodzôcz | pronowégò | pronowi | pronowégò | pronowëch | pronowëch |
+| Dôwôcz | pronowémù | pronowi | pronowémù | pronowim | pronowim |
+| Winowôcz (animate / inanimate) | pronowégò / pronowi | pronową | pronowé | pronowëch | pronowé |
+| Nôrzãdzôcz | pronowim | pronową | pronowim | pronowima | pronowima |
+| Môlnik | pronowim | pronowi | pronowim | pronowëch | pronowëch |
+
 **Русский**
 
 | Падеж | Name sg | про́нное сло́во sg | про́нное сло́во pl |
@@ -185,7 +227,7 @@
 
 **Noun, definite**
 
-| Case | Eq | Uq | Plural |
+| Case | Masc. | Fem. | Plural |
 |---|---|---|---|
 | Níealbrù | eq’prono | uq’prono | uq’pronoas |
 | Úrù | eù’prono | uù’prono | șís pronoas |
@@ -196,7 +238,7 @@
 
 **Noun, indefinite**
 
-| Case | Eq | Uq | Plural |
+| Case | Masc. | Fem. | Plural |
 |---|---|---|---|
 | Níealbrù | íün̈e prono | íün̈ prono | íün̈e pronoas |
 | Úrù | en̈e prono | íün̈en prono | íün̈en pronoas |
@@ -205,38 +247,20 @@
 | Grbínmanmíț̈ù | en̈a prono | íün̈a prono | íün̈an pronoas |
 | Șù | — | íün̈e’prono | íün̈em’pronoas |
 
-**Strong**
-
-| Case | Eq | Uq | Plural |
-|---|---|---|---|
-| Níealbrù | Pronína | Pronù | Pronùns |
-| Úrù | Proním | Pronùm | Pronem |
-| Fùrnù | Pronín | Pronùn | Pronon |
-| Kípù | Proníù | Pronií | Pronem |
-| Grbínmanmíț̈ù | Pronaz | Proníz | Pronțíz |
-| Șù | — | Pronù | Pronùns |
-
-**Weak, definite**
-
-| Case | Eq | Uq | Plural |
-|---|---|---|---|
-| Níealbrù | Proní | Prona | Prona |
-| Úrù | Proní | Prona | Prona |
-| Fùrnù | Proní | Prona | Prona |
-| Kípù | Proní | Prona | Prona |
-| Grbínmanmíț̈ù | Proní | Prona | Prona |
-| Șù | — | Prona | Prona |
-
-**Weak, indefinite**
-
-| Case | Eq | Uq | Plural |
-|---|---|---|---|
-| Níealbrù | Prone | Pronín | Prone |
-| Úrù | Prone | Pronín | Prone |
-| Fùrnù | Prone | Pronín | Prone |
-| Kípù | Prone | Pronín | Prone |
-| Grbínmanmíț̈ù | Prone | Pronín | Prone |
-| Șù | — | Pronín | Prone |
+<table>
+<thead>
+<tr><th rowspan="2">Case</th><th colspan="3">Masc.</th><th colspan="3">Fem.</th><th colspan="3">Plural</th></tr>
+<tr><th>Strong</th><th>Weak, definite</th><th>Weak, indefinite</th><th>Strong</th><th>Weak, definite</th><th>Weak, indefinite</th><th>Strong</th><th>Weak, definite</th><th>Weak, indefinite</th></tr>
+</thead>
+<tbody>
+<tr><th>Níealbrù</th><td>Pronína kíf</td><td>eq’kíf Proní</td><td>íün̈e Prone kíf</td><td>Pronù kíf</td><td>uq’kíf Prona</td><td>íün̈ Pronín kíf</td><td>Pronùns kífas</td><td>uq’kífas Prona</td><td>íün̈e Prone kífas</td></tr>
+<tr><th>Úrù</th><td>Proním kíf</td><td>eù’kíf Proní</td><td>en̈e Prone kíf</td><td>Pronùm kíf</td><td>uù’kíf Prona</td><td>íün̈en Pronín kíf</td><td>Pronem kífas</td><td>șís kífas Prona</td><td>íün̈en Prone kífas</td></tr>
+<tr><th>Fùrnù</th><td>Pronín kíf</td><td>eqta’kíf Proní</td><td>íün̈es Prone kíf</td><td>Pronùn kíf</td><td>uùtí’kíf Prona</td><td>íüs Pronín kíf</td><td>Pronon kífas</td><td>eqta’kífas Prona</td><td>íün̈e Prone kífas</td></tr>
+<tr><th>Kípù</th><td>Proníù kíf</td><td>eùta’kíf Proní</td><td>ídin̈en Prone kíf</td><td>Pronií kíf</td><td>un’kíf Prona</td><td>ídinem Pronín kíf</td><td>Pronem kífas</td><td>eqùa’kífas Prona</td><td>ídin̈em Prone kífas</td></tr>
+<tr><th>Grbínmanmíț̈ù</th><td>Pronaz kíf</td><td>eùta’kíf Proní</td><td>en̈a Prone kíf</td><td>Proníz kíf</td><td>utùa’kíf Prona</td><td>íün̈a Pronín kíf</td><td>Pronțíz kífas</td><td>uùtí’kífas Prona</td><td>íün̈an Prone kífas</td></tr>
+<tr><th>Șù</th><td colspan="3">—</td><td>Pronù kíf</td><td>une’kíf Prona</td><td>íün̈e’Pronín kíf</td><td>Pronùns kífas</td><td>un’kífas Prona</td><td>íün̈em’Prone kífas</td></tr>
+</tbody>
+</table>
 
 Translators ; 
 Use þe Natural‑forms providen by þe language , keep þe Whole meaning of þͤ text , & respect þe Brand Guide‑lines — if an form is mißing :‍— ask.

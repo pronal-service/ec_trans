@@ -224,6 +224,11 @@ $S = [
         'cut' => 'Couper',                                       // Cut
         'paste' => 'Coller',                                     // Paste
         'copy_image' => 'Copier l’image',                      // Copy image
+        'copy_frame' => 'Copier la capture',
+        'copy_link' => 'Copier le lien',
+        'open' => 'Ouvrir',
+        'star' => 'Ajouter aux aimés',
+        'unstar' => 'Retirer des aimés',
         'copied' => 'Copié',                                    // Copied
         'morethan10items' => 'Vous ne pouvez pas joindre plus de 10 fichiers.', // You can not embed more than 10 files !
         'editing_message' => 'Modification du message',          // Editing Message
@@ -303,6 +308,12 @@ $S = [
         'no_shared_friends' => 'Aucun ami en commun',        // No shared friends
         'no_shared_servers' => 'Aucun serveur en commun',    // No shared servers
         'no_shared_theatres' => 'Aucun théâtre en commun', // No shared theatres
+        'pin_limit' => 'Vous avez atteint la limite d’épingles. Voulez-vous retirer l’épingle la plus ancienne pour épingler ce message ?',
+        'joined' => 'Membre depuis :',
+        'friends_since' => '{ami.N.TTL@pair} depuis :',
+        'go_to_message' => 'Aller au message',
+        'add_comment' => 'Ajouter un commentaire',
+        'post' => 'Publier',
     ],
 
     'settings' => [
@@ -319,6 +330,7 @@ $S = [
         'preview_speaker' => '{intervenant.N@you} de théâtre', // Theatre speaker
         'preview_chat' => 'Message de chat',                     // Chat message
         'language' => 'Langue',                                  // Language
+        'dialect' => 'Dialecte',
         'lang_auto' => 'Automatique',                            // Automatic
         'seperator' => 'Séparateur',
         'sex' => 'Sexe',
@@ -428,6 +440,9 @@ $S = [
         'message_mute' => 'Sourdine des notifications de messages', // Message notification mute
         'call_mute' => 'Sourdine des notifications d’appels',  // Call notification mute
         'friend_changes' => 'Ami accepté ou supprimé',         // Friend accepted or removed
+        'wall_posts' => 'Publications sur mon mur',
+        'wall_replies' => 'Réponses qui me sont adressées sur les murs',
+        'wall_mentions' => 'Mentions sur les murs',
         'direct_messages' => 'Messages directs',                 // Direct Messages
         'server_mentions' => 'Mentions',                         // Mentions
         'mention_mute_prompt' => 'Sourdine des notifications de mentions', // Mention notification mute
@@ -452,6 +467,10 @@ $S = [
         'vc_theatre_listeners' => 'Autoriser les chats vocaux des auditeurs du théâtre', // Allow Voice Chats from Theatre listeners
         'vc_groups' => 'Autoriser les chats vocaux des groupes', // Allow Voice Chats from groups
         'vc_strangers' => 'Autoriser les chats vocaux d’inconnus', // Allow Voice Chats from strangers
+        'wall_permissions' => 'Autorisations d’écriture sur mon mur',
+        'wall_friends' => '{ami.N.TTL@friends}',
+        'wall_fof' => 'Amis d’{ami.N@friends}',
+        'wall_all' => 'Tout le monde',
         'chat_settings' => 'Paramètres du chat',                // Chat Settings
         'split_text_prompt' => 'Diviser les longs messages',     // Split long messages
         'setting_apperance' => 'Afficher tous les paramètres sur une seule page', // Show all settings on one page
@@ -509,6 +528,9 @@ $S = [
         'friend_accept' => 'Vous êtes maintenant {ami.N@you} avec {name}', // You are now friends with {name}
         'friend_remove' => '{name} vous a {retiré.V.PTCP.PST@you} de ses amis', // {name} removed you as a friend
         'mention' => '{name} vous a {mentionné.V.PTCP.PST@you}', // {name} mentioned you
+        'wall_post' => '{name} a écrit sur votre mur',
+        'wall_reply' => '{name} vous a répondu sur un mur',
+        'wall_mention' => '{name} vous a {mentionné.V.PTCP.PST@you} sur un mur',
         'server_invite' => '{name} vous a {invité.V.PTCP.PST@you} sur {server}', // {name} invited you to {server}
         'mark_read' => 'Marquer comme lu',                       // Mark as read
         'clear_all' => 'Tout effacer',                           // Clear all
@@ -537,6 +559,7 @@ $S = [
         'settings' => 'Paramètres',          // Settings
         'set_status' => 'Définir le statut', // Set Status
         'view_profile' => 'Voir le profil',   // View Profile
+        'open_my_profile' => 'Ouvrir mon profil',
     ],
 
     'recent' => [
@@ -550,6 +573,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Ouvrir le profil',                    // Open profile
+        'search_from' => 'Rechercher des messages',
         'read_all' => 'Tout marquer comme lu',                   // Read all
         'silence' => 'Mettre en sourdine',                       // Silence
         'unsilence' => 'Réactiver le son',                      // Unsilence
@@ -673,6 +697,7 @@ $S = [
             'chat.send_rate_limited' => 'Tu envoies des messages trop vite !',
             'chat.send_too_long' => 'Raccourcis ton message, s’il te plaît. Nous avons fixé la limite à {n} {caractère.N@n} par courtoisie envers les autres.',
             'search.error' => 'Zut, nous avons fait tomber la loupe. Euh… peux-tu relancer la recherche ?',
+            'profile.pin_limit' => 'Tu as atteint la limite d’épingles. Veux-tu retirer l’épingle la plus ancienne pour épingler ce message ?',
             'settings.description_placeholder' => 'Écris quelque chose à ton sujet…',
             'settings.your_pin' => 'Ton PIN',
             'settings.your_pin_warn' => 'Ton PIN est un identifiant privé. Partage-le uniquement avec des personnes de confiance.',
@@ -683,6 +708,9 @@ $S = [
             'notifications.friend_accept' => 'Tu es maintenant {ami.N@you} avec {name}',
             'notifications.friend_remove' => '{name} t’a {retiré.V.PTCP.PST@you} de ses amis',
             'notifications.mention' => '{name} t’a {mentionné.V.PTCP.PST@you}',
+            'notifications.wall_post' => '{name} a écrit sur ton mur',
+            'notifications.wall_reply' => '{name} t’a répondu sur un mur',
+            'notifications.wall_mention' => '{name} t’a {mentionné.V.PTCP.PST@you} sur un mur',
             'notifications.server_invite' => '{name} t’a {invité.V.PTCP.PST@you} sur {server}',
             'add_friend.error_invalid_format' => 'Utilise le format : nomutilisateur#1234',
             'add_friend.error_self' => 'Impossible de t’ajouter toi-même',
@@ -698,6 +726,12 @@ $S = [
         'SG' => 'n = 0..1',          // n = 1
         'MANY' => 'n % 1000000 = 0', // (not in base English)
         'PL' => '',                  // 
+        'quote' => [
+            '1' => '« … »',
+            '2' => '“…”',
+            '3' => '‘…’',
+        ],
+        'apostrophe' => '’',
     ],
 
     'forms' => [
@@ -774,5 +808,122 @@ $S = [
         'ami.N.LOW.FEM.PL' => 'amies',
         'l_un_l_autre.PRON.MASC.PL' => 'l’un l’autre',
         'l_un_l_autre.PRON.FEM.PL' => 'l’une l’autre',
+    ],
+
+    'di' => [
+        'can' => [
+            'app' => [
+                'lang' => 'fr-CA',
+            ],
+            'welcome' => [
+                'pin_label' => 'NIP : {pin}',
+            ],
+            'friends' => [
+                'retract_confirm' => 'Retirer cette demande d’ami? Elle sera annulée.',
+            ],
+            'theatres' => [
+                'leave_confirm' => 'Quitter ce théâtre?',
+            ],
+            'chat' => [
+                'untrusten_media_confirm' => 'Êtes-vous {sûr.ADJ@you}? Cela charge le média directement depuis sa source, qui verra votre adresse IP.',
+                'paste_too_long_as_file' => 'Ce message est trop long pour le clavardage. Voulez-vous l’envoyer comme fichier?',
+                'reply_far' => 'Trop haut dans le clavardage. Cliquez pour y aller.',
+                'leave_confirm' => 'Quitter ce groupe?',
+                'send_rate_limited' => 'Vous envoyez des messages trop vite!',
+            ],
+            'search' => [
+                'error' => 'Zut, nous avons fait tomber la loupe. Euh… pouvez-vous relancer la recherche?',
+            ],
+            'profile' => [
+                'pin_label' => 'NIP : {pin}',
+                'block_confirm' => 'Bloquer cet utilisateur?',
+                'pin_limit' => 'Vous avez atteint la limite d’épingles. Voulez-vous retirer l’épingle la plus ancienne pour épingler ce message?',
+            ],
+            'settings' => [
+                'preview_chat' => 'Message de clavardage',
+                'chat_group' => 'Clavardage',
+                'storage_chat_days' => 'Supprimer les clavardages non ouverts depuis',
+                'storage_chat_msgs' => 'Messages conservés par clavardage',
+                'storage_chats' => 'Clavardages',
+                'rich_presence' => 'Autoriser la présence enrichie?',
+                'public_pin_label' => 'NIP',
+                'your_pin' => 'Votre NIP',
+                'your_pin_warn' => 'Votre NIP est un identifiant privé. Partagez-le uniquement avec des personnes de confiance.',
+                'can_be_callen_by' => 'Autorisations de clavardage vocal',
+                'vc_server_members' => 'Autoriser les clavardages vocaux des membres du serveur',
+                'vc_theatre_speakers' => 'Autoriser les clavardages vocaux des intervenants du théâtre',
+                'vc_theatre_listeners' => 'Autoriser les clavardages vocaux des auditeurs du théâtre',
+                'vc_groups' => 'Autoriser les clavardages vocaux des groupes',
+                'vc_strangers' => 'Autoriser les clavardages vocaux d’inconnus',
+                'chat_settings' => 'Paramètres du clavardage',
+                'delete_account_confirm' => 'Rendre ce compte orphelin? Votre nom, votre adresse électronique et vos images sont effacés et ne peuvent pas être récupérés. Vos messages demeurent, attribués à {un_orphelin_anonyme.N@you}. Êtes-vous {sûr.ADJ@you}?',
+            ],
+            'action_menu' => [
+                'set_owner_confirm' => 'Nommer cette personne propriétaire? Vous lui céderez vos droits de propriétaire.',
+                'remove_from_group_confirm' => 'Retirer cette personne du groupe?',
+                'block_confirm' => 'Bloquer {ce_utilisateur.N@target}? Vous ne vous verrez plus {l_un_l_autre.PRON@pair}.',
+            ],
+            'errors' => [
+                'invalid_pin' => 'NIP invalide',
+            ],
+            'prono' => [
+                'amical' => [
+                    'chat.untrusten_media_confirm' => 'Es-tu {sûr.ADJ@you}? Cela charge le média directement depuis sa source, qui verra ton adresse IP.',
+                    'chat.paste_too_long_as_file' => 'Ce message est trop long pour le clavardage. Veux-tu l’envoyer comme fichier?',
+                    'chat.reply_far' => 'Trop haut dans le clavardage. Clique pour y aller.',
+                    'chat.send_rate_limited' => 'Tu envoies des messages trop vite!',
+                    'search.error' => 'Zut, nous avons fait tomber la loupe. Euh… peux-tu relancer la recherche?',
+                    'profile.pin_limit' => 'Tu as atteint la limite d’épingles. Veux-tu retirer l’épingle la plus ancienne pour épingler ce message?',
+                    'settings.your_pin' => 'Ton NIP',
+                    'settings.your_pin_warn' => 'Ton NIP est un identifiant privé. Partage-le uniquement avec des personnes de confiance.',
+                    'settings.delete_account_confirm' => 'Rendre ce compte orphelin? Ton nom, ton adresse électronique et tes images sont effacés et ne peuvent pas être récupérés. Tes messages demeurent, attribués à {un_orphelin_anonyme.N@you}. Es-tu {sûr.ADJ@you}?',
+                    'action_menu.set_owner_confirm' => 'Nommer cette personne propriétaire? Tu lui céderas tes droits de propriétaire.',
+                ],
+            ],
+        ],
+        'che' => [
+            'app' => [
+                'lang' => 'fr-CH',
+            ],
+            'friends' => [
+                'retract_confirm' => 'Retirer cette demande d’ami? Elle sera annulée.',
+            ],
+            'theatres' => [
+                'leave_confirm' => 'Quitter ce théâtre?',
+            ],
+            'chat' => [
+                'untrusten_media_confirm' => 'Êtes-vous {sûr.ADJ@you}? Cela charge le média directement depuis sa source, qui verra votre adresse IP.',
+                'paste_too_long_as_file' => 'Ce message est trop long pour le chat. Voulez-vous l’envoyer comme fichier?',
+                'leave_confirm' => 'Quitter ce groupe?',
+                'send_rate_limited' => 'Vous envoyez des messages trop vite!',
+            ],
+            'search' => [
+                'error' => 'Zut, nous avons fait tomber la loupe. Euh… pouvez-vous relancer la recherche?',
+            ],
+            'profile' => [
+                'block_confirm' => 'Bloquer cet utilisateur?',
+                'pin_limit' => 'Vous avez atteint la limite d’épingles. Voulez-vous retirer l’épingle la plus ancienne pour épingler ce message?',
+            ],
+            'settings' => [
+                'rich_presence' => 'Autoriser la présence enrichie?',
+                'delete_account_confirm' => 'Rendre ce compte orphelin? Votre nom, votre adresse électronique et vos images sont effacés et ne peuvent pas être récupérés. Vos messages demeurent, attribués à {un_orphelin_anonyme.N@you}. Êtes-vous {sûr.ADJ@you}?',
+            ],
+            'action_menu' => [
+                'set_owner_confirm' => 'Nommer cette personne propriétaire? Vous lui céderez vos droits de propriétaire.',
+                'remove_from_group_confirm' => 'Retirer cette personne du groupe?',
+                'block_confirm' => 'Bloquer {ce_utilisateur.N@target}? Vous ne vous verrez plus {l_un_l_autre.PRON@pair}.',
+            ],
+            'prono' => [
+                'amical' => [
+                    'chat.untrusten_media_confirm' => 'Es-tu {sûr.ADJ@you}? Cela charge le média directement depuis sa source, qui verra ton adresse IP.',
+                    'chat.paste_too_long_as_file' => 'Ce message est trop long pour le chat. Veux-tu l’envoyer comme fichier?',
+                    'chat.send_rate_limited' => 'Tu envoies des messages trop vite!',
+                    'search.error' => 'Zut, nous avons fait tomber la loupe. Euh… peux-tu relancer la recherche?',
+                    'settings.delete_account_confirm' => 'Rendre ce compte orphelin? Ton nom, ton adresse électronique et tes images sont effacés et ne peuvent pas être récupérés. Tes messages demeurent, attribués à {un_orphelin_anonyme.N@you}. Es-tu {sûr.ADJ@you}?',
+                    'profile.pin_limit' => 'Tu as atteint la limite d’épingles. Veux-tu retirer l’épingle la plus ancienne pour épingler ce message?',
+                    'action_menu.set_owner_confirm' => 'Nommer cette personne propriétaire? Tu lui céderas tes droits de propriétaire.',
+                ],
+            ],
+        ],
     ],
 ];

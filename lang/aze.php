@@ -219,6 +219,11 @@ $S = [
         'cut' => 'Kəs',                                         // Cut
         'paste' => 'Yapışdır',                                // Paste
         'copy_image' => 'Şəkli kopyala',                       // Copy image
+        'copy_frame' => 'Kadrı kopyala',
+        'copy_link' => 'Keçidi kopyala',
+        'open' => 'Aç',
+        'star' => 'Bəyənilənlərə əlavə et',
+        'unstar' => 'Bəyənilənlərdən sil',
         'copied' => 'Kopyalandı',                               // Copied
         'morethan10items' => '10-dan çox fayl əlavə edə bilməzsiniz !', // You can not embed more than 10 files !
         'editing_message' => 'Mesaj redaktə edilir',            // Editing Message
@@ -529,6 +534,7 @@ $S = [
         'settings' => 'Tənzimləmələr',  // Settings
         'set_status' => 'Status Təyin Et', // Set Status
         'view_profile' => 'Profilə Bax',   // View Profile
+        'open_my_profile' => 'Profilini aç',
     ],
 
     'recent' => [
@@ -542,6 +548,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Profili aç',                         // Open profile
+        'search_from' => 'Mesajları axtar',
         'read_all' => 'Hamısını oxu',                         // Read all
         'silence' => 'Səssizləşdir',                          // Silence
         'unsilence' => 'Səsi aç',                              // Unsilence
@@ -633,5 +640,73 @@ $S = [
         'talk_not_found' => 'Söhbət tapılmadı',      // Talk not found
         'invalid_talk' => 'Yanlış söhbət',           // Invalid talk
         'access_denied' => 'Giriş rədd edildi',        // Access denied
+    ],
+
+    'suffix' => [
+        'ACC' => '-(y)I',
+        'DAT' => '-(y)A',
+        'LOC' => '-DA',
+        'ABL' => '-DAn',
+        'GEN' => '-(n)In',
+        'INS' => '-(y)lA',
+        'PSS3S' => '-(s)I',
+        'PL' => '-lAr',
+        'PSS3S.ACC' => '-(s)InI',
+        'LGSPEC1' => '-[I]ncI',
+    ],
+
+    'sound' => [
+        'vowel' => [
+            'a' => ['I' => 'ı', 'A' => 'a'],
+            'ı' => ['I' => 'ı', 'A' => 'a'],
+            'o' => ['I' => 'u', 'A' => 'a'],
+            'u' => ['I' => 'u', 'A' => 'a'],
+            'e' => ['I' => 'i', 'A' => 'ə'],
+            'ə' => ['I' => 'i', 'A' => 'ə'],
+            'i' => ['I' => 'i', 'A' => 'ə'],
+            'ö' => ['I' => 'ü', 'A' => 'ə'],
+            'ü' => ['I' => 'ü', 'A' => 'ə'],
+        ],
+        'hard' => 'çfhkpqsştx',
+        'D' => ['hard' => 'd', 'other' => 'd'],
+        'capital' => ['I' => 'ı', 'İ' => 'i'],
+        'unread' => 'ə',
+        'letter' => ['other' => 'ə'],
+        'number' => [
+            '0' => 'sıfır',
+            '1' => 'bir',
+            '2' => 'iki',
+            '3' => 'üç',
+            '4' => 'dörd',
+            '5' => 'beş',
+            '6' => 'altı',
+            '7' => 'yeddi',
+            '8' => 'səkkiz',
+            '9' => 'doqquz',
+            '10' => 'on',
+            '20' => 'iyirmi',
+            '30' => 'otuz',
+            '40' => 'qırx',
+            '50' => 'əlli',
+            '60' => 'altmış',
+            '70' => 'yetmiş',
+            '80' => 'səksən',
+            '90' => 'doxsan',
+            '100' => 'yüz',
+            '1000' => 'min',
+            '1000000' => 'milyon',
+            '1000000000' => 'milyard',
+            '1000000000000' => 'trilyon',
+            '1000000000000000' => 'kvadrilyon',
+            '1000000000000000000' => 'kvintilyon',
+        ],
+    ],
+
+    'rules' => [
+        'quote' => [
+            '1' => '«…»',
+            '2' => '“…”',
+        ],
+        'apostrophe' => '’',
     ],
 ];
