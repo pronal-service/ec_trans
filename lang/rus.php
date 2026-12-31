@@ -3,7 +3,7 @@
 $S = [
     'app' => [
         'name' => 'Проно́', // Prono
-        'lang' => 'ru',
+        'lang' => 'ru',           // en-GB
     ],
 
     'nav' => [
@@ -84,7 +84,7 @@ $S = [
         'count' => '{друг.N.NOM@friends} ({count})',         // Friends ({count})
         'empty' => 'Пока нет друзей',               // No friends yet
         'add_button' => 'Добавить {друг.N.ACC@target}', // Add Friend
-        'status_friends' => '{друг.N.NOM@pair}',          // Friends
+        'status_friends' => '{друг.N.NOM@pair}',             // Friends
         'status_pending' => 'Ожидает',                    // Pending
         'status_declined' => 'Отклонено',               // Declined
         'status_blocked' => '{заблокирован.V.PTCP@blocked}', // Blocked
@@ -145,9 +145,14 @@ $S = [
         'confirm' => 'Подтвердить', // Confirm
     ],
 
+    'connection' => [
+        'connecting' => 'Подключение…', // Connecting...
+        'offline' => 'Сетевое подключение ограничено или недоступно.',    // Network connectivity limited or unavailable.
+    ],
+
     'call' => [
         'start' => 'Звонок',                               // Call
-        'incoming' => 'Звонок от {name}{GEN@name}',                // Call from {name}
+        'incoming' => 'Звонок от {name}{GEN@name}',      // Call from {name}
         'accept' => 'Принять',                            // Accept
         'decline' => 'Отклонить',                       // Decline
         'calling' => 'Вызов…',                            // Calling…
@@ -177,22 +182,35 @@ $S = [
         'menu_ptt' => 'Режим рации',                   // Push to talk
         'menu_sensitivity' => 'Чувствительность ввода', // Input sensitivity
         'menu_call_code' => 'Код звонка',               // Call code
+        'menu_camera' => 'Камера',                                     // Camera
+        'menu_front' => 'Фронтальная',                                      // Front
+        'menu_back' => 'Основная',                                       // Back
+        'menu_audio' => 'Аудио',                                      // Audio
+        'menu_video' => 'Видео',                                      // Video
+        'menu_stream' => 'Трансляция',                                     // Stream
+        'menu_mirror' => 'Зеркало',                                     // Mirror
+        'menu_resolution' => 'Разрешение',                                 // Resolution
+        'menu_fps' => 'FPS',                                        // FPS
+        'menu_source' => 'Источник',                                     // Source
+        'menu_change_source' => 'Сменить источник',                              // Change source
+        'menu_voice' => 'Голос',                                      // Voice
         'cap_screens' => 'Экраны',                         // Screens
         'cap_programs' => 'Программы',                  // Programs
+        'cap_start' => 'Начать',                                       // Start
     ],
 
     'activity' => [
         'heading' => 'Сейчас {активен.ADJ@name}', // Now active
-        'elapsed' => 'прошло',                // elapsed
-        'left' => 'осталось',               // left
-        'paused' => 'На паузе.',             // Paused.
-        'playing' => 'Играет',                // Playing
-        'streaming' => 'Транслирует',    // Streaming
-        'listening' => 'Слушает',            // Listening
-        'watching' => 'Смотрит',             // Watching
-        'competing' => 'Соревнуется',    // Competing
-        'listening_to' => 'Слушает',
-        'competing_in' => 'Соревнуется в',
+        'elapsed' => 'прошло',                           // elapsed
+        'left' => 'осталось',                          // left
+        'paused' => 'На паузе.',                        // Paused.
+        'playing' => 'Играет',                           // Playing
+        'streaming' => 'Транслирует',               // Streaming
+        'listening' => 'Слушает',                       // Listening
+        'watching' => 'Смотрит',                        // Watching
+        'competing' => 'Соревнуется',               // Competing
+        'listening_to' => 'Слушает',                    // Listening to
+        'competing_in' => 'Соревнуется в',         // Competing in
     ],
 
     'chat' => [
@@ -219,11 +237,11 @@ $S = [
         'cut' => 'Вырезать',                             // Cut
         'paste' => 'Вставить',                           // Paste
         'copy_image' => 'Копировать изображение', // Copy image
-        'copy_frame' => 'Копировать кадр',
-        'copy_link' => 'Копировать ссылку',
-        'open' => 'Открыть',
-        'star' => 'Добавить в понравившиеся',
-        'unstar' => 'Убрать из понравившихся',
+        'copy_frame' => 'Копировать кадр',         // Copy frame
+        'copy_link' => 'Копировать ссылку',      // Copy link
+        'open' => 'Открыть',                              // Open
+        'star' => 'Добавить в понравившиеся', // Add to liked
+        'unstar' => 'Убрать из понравившихся', // Remove from liked
         'copied' => 'Скопировано',                    // Copied
         'morethan10items' => 'Нельзя вложить более 10 файлов!', // You can not embed more than 10 files !
         'editing_message' => 'Редактирование сообщения', // Editing Message
@@ -231,7 +249,9 @@ $S = [
         'overlayupload' => 'Отпустите, чтобы вложить файл', // Stop dragging to embed the file
         'unknown' => 'Неизвестно',                     // Unknown
         'said' => 'сказал',                                // said
-        'reply_said' => '{actor} {сказал.V.PST@actor} :',  // {actor} said :
+        'reply_text' => '{actor} {сказал.V.PST@actor} в {time}: {quote}',
+        'reply_empty' => '{actor} {сказал.V.PST@actor}: {quote}',
+        'reply_preview' => '{author}: {quote}',
         'reply_media' => '{actor} {отправил.V.PST@actor} {kind} в {time}', // {actor}’s sent {kind} at {time}
         'reply_attachment' => '{actor} {отправил.V.PST@actor} вложение в {time}', // {actor}’s sent attachment at {time}
         'reply_unavailable' => 'Исходное сообщение недоступно', // Original message unavailable
@@ -267,7 +287,7 @@ $S = [
 
     'search' => [
         'title' => 'Поиск',                                 // Search
-        'dm_with' => 'Поиск в ЛС с {name}{INS@name}',             // Search DM with {name}
+        'dm_with' => 'Поиск в ЛС с {name}{INS@name}',   // Search DM with {name}
         'in' => 'Поиск в {name}',                          // Search in {name}
         'filter_from' => 'от',                                 // from
         'filter_mentions' => 'упоминает',               // mentions
@@ -303,6 +323,12 @@ $S = [
         'no_shared_friends' => 'Нет общих друзей', // No shared friends
         'no_shared_servers' => 'Нет общих серверов', // No shared servers
         'no_shared_theatres' => 'Нет общих театров', // No shared theatres
+        'pin_limit' => 'Вы достигли лимита закреплённых сообщений. Убрать самое старое, чтобы закрепить это сообщение?',                                       // You have reached the pin limit. Would you like to remove the oldest pin to pin this message ?
+        'joined' => 'Дата регистрации:',                                          // Joined:
+        'friends_since' => 'В друзьях с:',                                   // Friends since:
+        'go_to_message' => 'Перейти к сообщению',                                   // Go to message
+        'add_comment' => 'Добавить комментарий',                                     // Add comment
+        'post' => 'Опубликовать',                                            // Post
     ],
 
     'settings' => [
@@ -319,11 +345,12 @@ $S = [
         'preview_speaker' => '{говорящий.N.NOM@you} в театре', // Theatre speaker
         'preview_chat' => 'Сообщение в чате',      // Chat message
         'language' => 'Язык',                                // Language
+        'dialect' => 'Диалект',                                         // Dialect
         'lang_auto' => 'Автоматически',             // Automatic
-        'seperator' => 'Разделитель',
-        'sex' => 'Пол',
-        'sex_female' => 'Ж',
-        'sex_male' => 'М',
+        'seperator' => 'Разделитель',                 // Separator
+        'sex' => 'Пол',                                       // Sex
+        'sex_female' => 'Ж',                                    // M
+        'sex_male' => 'М',                                      // K
         'dm' => 'Тёмная тема',                         // Dark Mode
         'appearance' => 'Внешний вид',                 // Appearance
         'theme' => 'Тема',                                   // Theme
@@ -390,10 +417,13 @@ $S = [
         'pangram_7' => 'Экс-граф? Плюш изъят. Бьём чуждый цен хвощ!', // Waltz, bad nymph, for quick jigs vex.
         'pangram_8' => 'Эх, чужд кайф, сплющь объём вши, грызя цент.', // Bright vixens jump; dozy fowl quack.
         'pangram_9' => 'Аэрофотосъёмка ландшафта уже выявила земли богачей и процветающих крестьян.', // Quick zephyrs blow, vexing daft Jim.
-        'pangram_10' => 'Подъехал шофёр на рефрижераторе грузить яйца для обучающихся элитных медиков.', // Mr. Jock, TV quiz PhD, bags few lynx.
+        'pangram_10' => 'Подъехал шофёр на рефрижераторе грузить яйца для обучающихся элитных медиков.', // Mr Jock, TV quiz PhD, bags few lynx.
         'rich_presence' => 'Разрешить отображение активности?', // Allow rich presence?
         'close' => 'Закрыть',                             // Close
         'your_pin' => 'Ваш PIN',                              // Your PIN
+        'frni_label' => 'FRNÍ',                                      // FRNÍ
+        'public_pin_label' => 'PIN',                                // PIN
+        'private_pin_label' => 'PPIN',                               // PPIN
         'your_pin_warn' => 'Ваш PIN — это личный идентификатор. Делитесь им только с доверенными источниками.', // Your PIN is a private identifier. Share only with trusted sources.
         'display_name' => 'Отображаемое имя',     // Display Name
         'change_name' => 'Изменить имя',              // Change Name
@@ -425,6 +455,9 @@ $S = [
         'message_mute' => 'Отключить уведомления о сообщениях', // Message notification mute
         'call_mute' => 'Отключить уведомления о звонках', // Call notification mute
         'friend_changes' => 'Друг принят или удалён', // Friend accepted or removed
+        'wall_posts' => 'Записи на моей стене',                                      // Posts on my wall
+        'wall_replies' => 'Ответы мне на стенах',                                    // Replies to me on walls
+        'wall_mentions' => 'Упоминания на стенах',                                   // Mentions on walls
         'direct_messages' => 'Личные сообщения',  // Direct Messages
         'server_mentions' => 'Упоминания',             // Mentions
         'mention_mute_prompt' => 'Отключить уведомления об упоминаниях', // Mention notification mute
@@ -449,6 +482,10 @@ $S = [
         'vc_theatre_listeners' => 'Разрешить голосовые чаты от слушателей театра', // Allow Voice Chats from Theatre listeners
         'vc_groups' => 'Разрешить голосовые чаты от групп', // Allow Voice Chats from groups
         'vc_strangers' => 'Разрешить голосовые чаты от незнакомцев', // Allow Voice Chats from strangers
+        'wall_permissions' => 'Кто может писать на моей стене',                                // Writers of My Wall
+        'wall_friends' => '{друг.N.NOM@friends}',                                    // Friends
+        'wall_fof' => 'Друзья {друг.N.GEN@friends}',                                        // Friends of friends
+        'wall_all' => 'Все',                                        // Everyone
         'chat_settings' => 'Настройки чата',        // Chat Settings
         'split_text_prompt' => 'Разделять длинные сообщения', // Split long messages
         'setting_apperance' => 'Показывать все настройки на одной странице', // Show all settings on one page
@@ -493,7 +530,7 @@ $S = [
 
     'status' => [
         'online' => 'В сети',                   // Online
-        'away' => '{отошёл.V@name}',                    // Away
+        'away' => '{отошёл.V@name}',           // Away
         'dnd' => 'Не беспокоить',        // Do Not Disturb
         'offline' => 'Не в сети',             // Offline
         'set_status' => 'Задать статус', // Set Status
@@ -506,6 +543,9 @@ $S = [
         'friend_accept' => 'Теперь вы друзья с {name}{INS@name}', // You are now friends with {name}
         'friend_remove' => '{name} {удалил.V.PST@name} вас из друзей', // {name} removed you as a friend
         'mention' => '{name} {упомянул.V.PST@name} вас', // {name} mentioned you
+        'wall_post' => '{name} {написал.V.PST@name} на вашей стене',                                       // {name} wrote on your wall
+        'wall_reply' => '{name} {ответил.V.PST@name} вам на стене',                                      // {name} replied to you on a wall
+        'wall_mention' => '{name} {упомянул.V.PST@name} вас на стене',                                    // {name} mentioned you on a wall
         'server_invite' => '{name} {пригласил.V.PST@name} вас в {server}', // {name} invited you to {server}
         'mark_read' => 'Отметить прочитанным', // Mark as read
         'clear_all' => 'Очистить всё',                // Clear all
@@ -523,18 +563,18 @@ $S = [
         'error_not_found' => 'Пользователь не найден', // User not found
         'error_invalid_format' => 'Используйте формат: имя#1234', // Use format: username#1234
         'error_self' => 'Нельзя добавить себя', // Cannot add yourself
-        'error_already_friends' => 'Уже {друг.N.NOM.LOW@pair}',        // Already friends
+        'error_already_friends' => 'Уже {друг.N.NOM.LOW@pair}', // Already friends
         'error_pending' => 'Запрос ожидает',        // Request pending
         'error_blocked' => 'Заблокировано',         // Blocked
         'error_system' => 'Систему нельзя добавить в друзья', // Cannot friend system
-        'error_other' => 'Хм, не получилось. Проверьте, что регистр букв, написание, все пробелы и цифры указаны верно.', // Hm, didn't work. Double check that the capitalization, spelling, any spaces, and numbers are correct.
+        'error_other' => 'Хм, не получилось. Проверьте, что регистр букв, написание, все пробелы и цифры указаны верно.', // Hm, didn't work. Double check that the capitalisation, spelling, any spaces, and numbers are correct.
     ],
 
     'hover_profile' => [
-        'settings' => 'Настройки',                // Settings
-        'set_status' => 'Задать статус',       // Set Status
-        'view_profile' => 'Открыть профиль', // View Profile
-        'open_my_profile' => 'Открыть мой профиль',
+        'settings' => 'Настройки',                      // Settings
+        'set_status' => 'Задать статус',             // Set Status
+        'view_profile' => 'Открыть профиль',       // View Profile
+        'open_my_profile' => 'Открыть мой профиль', // Open my profile
     ],
 
     'recent' => [
@@ -548,7 +588,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Открыть профиль',       // Open profile
-        'search_from' => 'Искать сообщения',
+        'search_from' => 'Искать сообщения',      // Search messages
         'read_all' => 'Прочитать всё',               // Read all
         'silence' => 'Отключить уведомления', // Silence
         'unsilence' => 'Включить уведомления', // Unsilence
@@ -634,7 +674,7 @@ $S = [
     ],
 
     'errors' => [
-        'unauthorized' => 'Не авторизованы', // Unauthorized
+        'unauthorized' => 'Не авторизованы',       // Unauthorised
         'invalid_pin' => 'Неверный PIN',                 // Invalid PIN
         'user_not_found' => 'Пользователь не найден', // User not found
         'talk_not_found' => 'Беседа не найдена',  // Talk not found
@@ -643,137 +683,734 @@ $S = [
     ],
 
     'names' => [
-        'cases' => 'ACC GEN INS',
-        'join' => '-',
-        'compound' => ['ACC' => '234'],
-        'plural' => ['1' => 'SG', '2' => 'PAUC', '3' => 'PAUC', '4' => 'PAUC', '11' => 'PL', '12' => 'PL', '13' => 'PL', '14' => 'PL', 'other' => 'PL'],
-        'number' => [
-            '0' => ['word' => 'ноль', 'MASC' => ['GEN' => 'я', 'INS' => 'ём'], 'FEM' => ['GEN' => 'я', 'INS' => 'ём']],
-            '1' => ['word' => 'один', 'MASC' => ['ACC' => 'ного', 'GEN' => 'ного', 'INS' => 'ним'], 'FEM' => ['ACC' => 'у', 'GEN' => 'ой', 'INS' => 'ой']],
-            '2' => ['word' => 'два', 'MASC' => ['ACC' => 'ух', 'GEN' => 'ух', 'INS' => 'умя'], 'FEM' => ['ACC' => 'ух', 'GEN' => 'ух', 'INS' => 'умя']],
-            '3' => ['word' => 'три', 'MASC' => ['ACC' => 'ёх', 'GEN' => 'ёх', 'INS' => 'емя'], 'FEM' => ['ACC' => 'ёх', 'GEN' => 'ёх', 'INS' => 'емя']],
-            '4' => ['word' => 'четыре', 'MASC' => ['ACC' => 'ёх', 'GEN' => 'ёх', 'INS' => 'ьмя'], 'FEM' => ['ACC' => 'ёх', 'GEN' => 'ёх', 'INS' => 'ьмя']],
-            '5' => ['word' => 'пять', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '6' => ['word' => 'шесть', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '7' => ['word' => 'семь', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '8' => ['word' => 'восемь', 'MASC' => ['GEN' => 'ьми', 'INS' => 'ю'], 'FEM' => ['GEN' => 'ьми', 'INS' => 'ю']],
-            '9' => ['word' => 'девять', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '10' => ['word' => 'десять', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '11' => ['word' => 'одиннадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '12' => ['word' => 'двенадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '13' => ['word' => 'тринадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '14' => ['word' => 'четырнадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '15' => ['word' => 'пятнадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '16' => ['word' => 'шестнадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '17' => ['word' => 'семнадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '18' => ['word' => 'восемнадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '19' => ['word' => 'девятнадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '20' => ['word' => 'двадцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '30' => ['word' => 'тридцать', 'MASC' => ['GEN' => 'и', 'INS' => 'ю'], 'FEM' => ['GEN' => 'и', 'INS' => 'ю']],
-            '40' => ['word' => 'сорок', 'MASC' => ['GEN' => 'а', 'INS' => 'а'], 'FEM' => ['GEN' => 'а', 'INS' => 'а']],
-            '50' => ['word' => 'пятьдесят', 'MASC' => ['GEN' => 'идесяти', 'INS' => 'юдесятью'], 'FEM' => ['GEN' => 'идесяти', 'INS' => 'юдесятью']],
-            '60' => ['word' => 'шестьдесят', 'MASC' => ['GEN' => 'идесяти', 'INS' => 'юдесятью'], 'FEM' => ['GEN' => 'идесяти', 'INS' => 'юдесятью']],
-            '70' => ['word' => 'семьдесят', 'MASC' => ['GEN' => 'идесяти', 'INS' => 'юдесятью'], 'FEM' => ['GEN' => 'идесяти', 'INS' => 'юдесятью']],
-            '80' => ['word' => 'восемьдесят', 'MASC' => ['GEN' => 'ьмидесяти', 'INS' => 'юдесятью'], 'FEM' => ['GEN' => 'ьмидесяти', 'INS' => 'юдесятью']],
-            '90' => ['word' => 'девяносто', 'MASC' => ['GEN' => 'а', 'INS' => 'а'], 'FEM' => ['GEN' => 'а', 'INS' => 'а']],
-            '100' => ['word' => 'сто', 'MASC' => ['GEN' => 'а', 'INS' => 'а'], 'FEM' => ['GEN' => 'а', 'INS' => 'а']],
-            '200' => ['word' => 'двести', 'MASC' => ['GEN' => 'ухсот', 'INS' => 'умястами'], 'FEM' => ['GEN' => 'ухсот', 'INS' => 'умястами']],
-            '300' => ['word' => 'триста', 'MASC' => ['GEN' => 'ёхсот', 'INS' => 'емястами'], 'FEM' => ['GEN' => 'ёхсот', 'INS' => 'емястами']],
-            '400' => ['word' => 'четыреста', 'MASC' => ['GEN' => 'ёхсот', 'INS' => 'ьмястами'], 'FEM' => ['GEN' => 'ёхсот', 'INS' => 'ьмястами']],
-            '500' => ['word' => 'пятьсот', 'MASC' => ['GEN' => 'исот', 'INS' => 'юстами'], 'FEM' => ['GEN' => 'исот', 'INS' => 'юстами']],
-            '600' => ['word' => 'шестьсот', 'MASC' => ['GEN' => 'исот', 'INS' => 'юстами'], 'FEM' => ['GEN' => 'исот', 'INS' => 'юстами']],
-            '700' => ['word' => 'семьсот', 'MASC' => ['GEN' => 'исот', 'INS' => 'юстами'], 'FEM' => ['GEN' => 'исот', 'INS' => 'юстами']],
-            '800' => ['word' => 'восемьсот', 'MASC' => ['GEN' => 'ьмисот', 'INS' => 'юстами'], 'FEM' => ['GEN' => 'ьмисот', 'INS' => 'юстами']],
-            '900' => ['word' => 'девятьсот', 'MASC' => ['GEN' => 'исот', 'INS' => 'юстами'], 'FEM' => ['GEN' => 'исот', 'INS' => 'юстами']],
-            '1000' => ['word' => 'тысяча', 'SG' => ['ACC' => 'у', 'GEN' => 'и', 'INS' => 'ей'], 'PAUC' => ['INS' => 'ами'], 'PL' => ['INS' => 'ами']],
-            '1000000' => ['word' => 'миллион', 'SG' => ['GEN' => 'а', 'INS' => 'ом'], 'PAUC' => ['GEN' => 'ов', 'INS' => 'ми'], 'PL' => ['INS' => 'ами']],
-            '1000000000' => ['word' => 'миллиард', 'SG' => ['GEN' => 'а', 'INS' => 'ом'], 'PAUC' => ['GEN' => 'ов', 'INS' => 'ми'], 'PL' => ['INS' => 'ами']],
-            '1000000000000' => ['word' => 'триллион', 'SG' => ['GEN' => 'а', 'INS' => 'ом'], 'PAUC' => ['GEN' => 'ов', 'INS' => 'ми'], 'PL' => ['INS' => 'ами']],
-            '1000000000000000' => ['word' => 'квадриллион', 'SG' => ['GEN' => 'а', 'INS' => 'ом'], 'PAUC' => ['GEN' => 'ов', 'INS' => 'ми'], 'PL' => ['INS' => 'ами']],
-            '1000000000000000000' => ['word' => 'квинтиллион', 'SG' => ['GEN' => 'а', 'INS' => 'ом'], 'PAUC' => ['GEN' => 'ов', 'INS' => 'ми'], 'PL' => ['INS' => 'ами']],
+        'cases' => 'ACC GEN INS', // (not in base English)
+        'join' => '-', // (not in base English)
+        'compound' => [
+            'ACC' => '234', // (not in base English)
         ],
-        'script' => 'абвгдежзийклмнопрстуфхцчшэ',
-        'pair' => ['th' => 'þ', 'sh' => 'ș', 'ch' => 'č', 'zh' => 'ż', 'ya' => 'я', 'yo' => 'ё', 'yu' => 'ю', 'ye' => 'е', 'ck' => 'k', 'ee' => 'i', 'oo' => 'u', 'ph' => 'f', 'ts' => 'ț', 'tz' => 'ț', 'kh' => 'h', 'tch' => 'č', 'chr' => 'kr', 'sch' => 'ș', 'shch' => 'щ'],
+        'plural' => [
+            '1' => 'SG', // (not in base English)
+            '2' => 'PAUC', // (not in base English)
+            '3' => 'PAUC', // (not in base English)
+            '4' => 'PAUC', // (not in base English)
+            '11' => 'PL', // (not in base English)
+            '12' => 'PL', // (not in base English)
+            '13' => 'PL', // (not in base English)
+            '14' => 'PL', // (not in base English)
+            'other' => 'PL', // (not in base English)
+        ],
+        'number' => [
+            '0' => [
+                'word' => 'ноль', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'я', // (not in base English)
+                    'INS' => 'ём', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'я', // (not in base English)
+                    'INS' => 'ём', // (not in base English)
+                ],
+            ],
+            '1' => [
+                'word' => 'один', // (not in base English)
+                'MASC' => [
+                    'ACC' => 'ного', // (not in base English)
+                    'GEN' => 'ного', // (not in base English)
+                    'INS' => 'ним', // (not in base English)
+                ],
+                'FEM' => [
+                    'ACC' => 'у', // (not in base English)
+                    'GEN' => 'ой', // (not in base English)
+                    'INS' => 'ой', // (not in base English)
+                ],
+            ],
+            '2' => [
+                'word' => 'два', // (not in base English)
+                'MASC' => [
+                    'ACC' => 'ух', // (not in base English)
+                    'GEN' => 'ух', // (not in base English)
+                    'INS' => 'умя', // (not in base English)
+                ],
+                'FEM' => [
+                    'ACC' => 'ух', // (not in base English)
+                    'GEN' => 'ух', // (not in base English)
+                    'INS' => 'умя', // (not in base English)
+                ],
+            ],
+            '3' => [
+                'word' => 'три', // (not in base English)
+                'MASC' => [
+                    'ACC' => 'ёх', // (not in base English)
+                    'GEN' => 'ёх', // (not in base English)
+                    'INS' => 'емя', // (not in base English)
+                ],
+                'FEM' => [
+                    'ACC' => 'ёх', // (not in base English)
+                    'GEN' => 'ёх', // (not in base English)
+                    'INS' => 'емя', // (not in base English)
+                ],
+            ],
+            '4' => [
+                'word' => 'четыре', // (not in base English)
+                'MASC' => [
+                    'ACC' => 'ёх', // (not in base English)
+                    'GEN' => 'ёх', // (not in base English)
+                    'INS' => 'ьмя', // (not in base English)
+                ],
+                'FEM' => [
+                    'ACC' => 'ёх', // (not in base English)
+                    'GEN' => 'ёх', // (not in base English)
+                    'INS' => 'ьмя', // (not in base English)
+                ],
+            ],
+            '5' => [
+                'word' => 'пять', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '6' => [
+                'word' => 'шесть', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '7' => [
+                'word' => 'семь', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '8' => [
+                'word' => 'восемь', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'ьми', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'ьми', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '9' => [
+                'word' => 'девять', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '10' => [
+                'word' => 'десять', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '11' => [
+                'word' => 'одиннадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '12' => [
+                'word' => 'двенадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '13' => [
+                'word' => 'тринадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '14' => [
+                'word' => 'четырнадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '15' => [
+                'word' => 'пятнадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '16' => [
+                'word' => 'шестнадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '17' => [
+                'word' => 'семнадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '18' => [
+                'word' => 'восемнадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '19' => [
+                'word' => 'девятнадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '20' => [
+                'word' => 'двадцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '30' => [
+                'word' => 'тридцать', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ю', // (not in base English)
+                ],
+            ],
+            '40' => [
+                'word' => 'сорок', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'а', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'а', // (not in base English)
+                ],
+            ],
+            '50' => [
+                'word' => 'пятьдесят', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'идесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'идесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+            ],
+            '60' => [
+                'word' => 'шестьдесят', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'идесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'идесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+            ],
+            '70' => [
+                'word' => 'семьдесят', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'идесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'идесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+            ],
+            '80' => [
+                'word' => 'восемьдесят', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'ьмидесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'ьмидесяти', // (not in base English)
+                    'INS' => 'юдесятью', // (not in base English)
+                ],
+            ],
+            '90' => [
+                'word' => 'девяносто', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'а', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'а', // (not in base English)
+                ],
+            ],
+            '100' => [
+                'word' => 'сто', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'а', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'а', // (not in base English)
+                ],
+            ],
+            '200' => [
+                'word' => 'двести', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'ухсот', // (not in base English)
+                    'INS' => 'умястами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'ухсот', // (not in base English)
+                    'INS' => 'умястами', // (not in base English)
+                ],
+            ],
+            '300' => [
+                'word' => 'триста', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'ёхсот', // (not in base English)
+                    'INS' => 'емястами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'ёхсот', // (not in base English)
+                    'INS' => 'емястами', // (not in base English)
+                ],
+            ],
+            '400' => [
+                'word' => 'четыреста', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'ёхсот', // (not in base English)
+                    'INS' => 'ьмястами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'ёхсот', // (not in base English)
+                    'INS' => 'ьмястами', // (not in base English)
+                ],
+            ],
+            '500' => [
+                'word' => 'пятьсот', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+            ],
+            '600' => [
+                'word' => 'шестьсот', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+            ],
+            '700' => [
+                'word' => 'семьсот', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+            ],
+            '800' => [
+                'word' => 'восемьсот', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'ьмисот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'ьмисот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+            ],
+            '900' => [
+                'word' => 'девятьсот', // (not in base English)
+                'MASC' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+                'FEM' => [
+                    'GEN' => 'исот', // (not in base English)
+                    'INS' => 'юстами', // (not in base English)
+                ],
+            ],
+            '1000' => [
+                'word' => 'тысяча', // (not in base English)
+                'SG' => [
+                    'ACC' => 'у', // (not in base English)
+                    'GEN' => 'и', // (not in base English)
+                    'INS' => 'ей', // (not in base English)
+                ],
+                'PAUC' => [
+                    'INS' => 'ами', // (not in base English)
+                ],
+                'PL' => [
+                    'INS' => 'ами', // (not in base English)
+                ],
+            ],
+            '1000000' => [
+                'word' => 'миллион', // (not in base English)
+                'SG' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'ом', // (not in base English)
+                ],
+                'PAUC' => [
+                    'GEN' => 'ов', // (not in base English)
+                    'INS' => 'ми', // (not in base English)
+                ],
+                'PL' => [
+                    'INS' => 'ами', // (not in base English)
+                ],
+            ],
+            '1000000000' => [
+                'word' => 'миллиард', // (not in base English)
+                'SG' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'ом', // (not in base English)
+                ],
+                'PAUC' => [
+                    'GEN' => 'ов', // (not in base English)
+                    'INS' => 'ми', // (not in base English)
+                ],
+                'PL' => [
+                    'INS' => 'ами', // (not in base English)
+                ],
+            ],
+            '1000000000000' => [
+                'word' => 'триллион', // (not in base English)
+                'SG' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'ом', // (not in base English)
+                ],
+                'PAUC' => [
+                    'GEN' => 'ов', // (not in base English)
+                    'INS' => 'ми', // (not in base English)
+                ],
+                'PL' => [
+                    'INS' => 'ами', // (not in base English)
+                ],
+            ],
+            '1000000000000000' => [
+                'word' => 'квадриллион', // (not in base English)
+                'SG' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'ом', // (not in base English)
+                ],
+                'PAUC' => [
+                    'GEN' => 'ов', // (not in base English)
+                    'INS' => 'ми', // (not in base English)
+                ],
+                'PL' => [
+                    'INS' => 'ами', // (not in base English)
+                ],
+            ],
+            '1000000000000000000' => [
+                'word' => 'квинтиллион', // (not in base English)
+                'SG' => [
+                    'GEN' => 'а', // (not in base English)
+                    'INS' => 'ом', // (not in base English)
+                ],
+                'PAUC' => [
+                    'GEN' => 'ов', // (not in base English)
+                    'INS' => 'ми', // (not in base English)
+                ],
+                'PL' => [
+                    'INS' => 'ами', // (not in base English)
+                ],
+            ],
+        ],
+        'script' => 'абвгдежзийклмнопрстуфхцчшэ', // (not in base English)
+        'pair' => [
+            'th' => 'þ', // (not in base English)
+            'sh' => 'ș', // (not in base English)
+            'ch' => 'č', // (not in base English)
+            'zh' => 'ż', // (not in base English)
+            'ya' => 'я', // (not in base English)
+            'yo' => 'ё', // (not in base English)
+            'yu' => 'ю', // (not in base English)
+            'ye' => 'е', // (not in base English)
+            'ck' => 'k', // (not in base English)
+            'ee' => 'i', // (not in base English)
+            'oo' => 'u', // (not in base English)
+            'ph' => 'f', // (not in base English)
+            'ts' => 'ț', // (not in base English)
+            'tz' => 'ț', // (not in base English)
+            'kh' => 'h', // (not in base English)
+            'tch' => 'č', // (not in base English)
+            'chr' => 'kr', // (not in base English)
+            'sch' => 'ș', // (not in base English)
+            'shch' => 'щ', // (not in base English)
+        ],
         'when' => [
-            'y' => ['prev' => 'bcdfghjklmnpqrstvwxz', 'to' => 'i'],
-            'c' => ['next' => 'eiy', 'to' => 's'],
-            'i' => ['prev' => 'aeo', 'to' => 'й'],
+            'y' => [
+                'prev' => 'bcdfghjklmnpqrstvwxz', // (not in base English)
+                'to' => 'i', // (not in base English)
+            ],
+            'c' => [
+                'next' => 'eiy', // (not in base English)
+                'to' => 's', // (not in base English)
+            ],
+            'i' => [
+                'prev' => 'aeo', // (not in base English)
+                'to' => 'й', // (not in base English)
+            ],
         ],
         'letter' => [
-            'c' => 'k', 'q' => 'k', 'x' => 'ks', 'w' => 'v', 'ù' => 'v',
-            'ç' => 'č', 'ć' => 'č', 'ş' => 'ș', 'š' => 'ș', 'ž' => 'ż',
-            'ä' => 'э', 'æ' => 'э', 'ö' => 'ё', 'ø' => 'ё', 'œ' => 'ё', 'ü' => 'ю',
-            'ı' => 'ы', 'ß' => 'ss', 'ł' => 'l', 'đ' => 'd', 'ð' => 'd',
+            'c' => 'k', // (not in base English)
+            'q' => 'k', // (not in base English)
+            'x' => 'ks', // (not in base English)
+            'w' => 'v', // (not in base English)
+            'ù' => 'v', // (not in base English)
+            'ç' => 'č', // (not in base English)
+            'ć' => 'č', // (not in base English)
+            'ş' => 'ș', // (not in base English)
+            'š' => 'ș', // (not in base English)
+            'ž' => 'ż', // (not in base English)
+            'ä' => 'э', // (not in base English)
+            'æ' => 'э', // (not in base English)
+            'ö' => 'ё', // (not in base English)
+            'ø' => 'ё', // (not in base English)
+            'œ' => 'ё', // (not in base English)
+            'ü' => 'ю', // (not in base English)
+            'ı' => 'ы', // (not in base English)
+            'ß' => 'ss', // (not in base English)
+            'ł' => 'l', // (not in base English)
+            'đ' => 'd', // (not in base English)
+            'ð' => 'd', // (not in base English)
         ],
-        'end' => ['ia' => 'ия'],
-        'close' => ['MASC' => [
-            'i' => ['after' => 'бвгджзклмнпрстфхцчшщ', 'to' => 'ий'],
-            'ii' => ['after' => 'бвгджзклмнпрстфхцчшщ', 'to' => 'ий'],
-        ]],
+        'end' => [
+            'ia' => 'ия', // (not in base English)
+        ],
+        'close' => [
+            'MASC' => [
+                'i' => [
+                    'after' => 'бвгджзклмнпрстфхцчшщ', // (not in base English)
+                    'to' => 'ий', // (not in base English)
+                ],
+                'ii' => [
+                    'after' => 'бвгджзклмнпрстфхцчшщ', // (not in base English)
+                    'to' => 'ий', // (not in base English)
+                ],
+            ],
+        ],
         'decline' => [
-            '1' => ['end' => 'уа'],
-            '2' => ['end' => 'ия', 'ACC' => 'ию', 'GEN' => 'ии', 'INS' => 'ией'],
-            '3' => ['after' => 'гкх', 'end' => 'а', 'ACC' => 'у', 'GEN' => 'и', 'INS' => 'ой'],
-            '4' => ['after' => 'жчшщ', 'end' => 'а', 'ACC' => 'у', 'GEN' => 'и', 'INS' => 'ей'],
-            '5' => ['after' => 'ц', 'end' => 'а', 'ACC' => 'у', 'GEN' => 'ы', 'INS' => 'ей'],
-            '6' => ['end' => 'а', 'ACC' => 'у', 'GEN' => 'ы', 'INS' => 'ой'],
-            '7' => ['end' => 'я', 'ACC' => 'ю', 'GEN' => 'и', 'INS' => 'ей'],
-            '8' => ['only' => 'FEM', 'end' => 'ь', 'ACC' => 'ь', 'GEN' => 'и', 'INS' => 'ью'],
-            '9' => ['only' => 'MASC', 'end' => 'ь', 'ACC' => 'я', 'GEN' => 'я', 'INS' => 'ем'],
-            '10' => ['only' => 'MASC', 'after' => 'аеёиоуыэюя', 'end' => 'й', 'ACC' => 'я', 'GEN' => 'я', 'INS' => 'ем'],
-            '11' => ['only' => 'MASC', 'after' => 'жчшщц', 'ACC' => 'а', 'GEN' => 'а', 'INS' => 'ем'],
-            '12' => ['only' => 'MASC', 'after' => 'бвгдзклмнпрстфх', 'ACC' => 'а', 'GEN' => 'а', 'INS' => 'ом'],
+            '1' => [
+                'end' => 'уа', // (not in base English)
+            ],
+            '2' => [
+                'end' => 'ия', // (not in base English)
+                'ACC' => 'ию', // (not in base English)
+                'GEN' => 'ии', // (not in base English)
+                'INS' => 'ией', // (not in base English)
+            ],
+            '3' => [
+                'after' => 'гкх', // (not in base English)
+                'end' => 'а', // (not in base English)
+                'ACC' => 'у', // (not in base English)
+                'GEN' => 'и', // (not in base English)
+                'INS' => 'ой', // (not in base English)
+            ],
+            '4' => [
+                'after' => 'жчшщ', // (not in base English)
+                'end' => 'а', // (not in base English)
+                'ACC' => 'у', // (not in base English)
+                'GEN' => 'и', // (not in base English)
+                'INS' => 'ей', // (not in base English)
+            ],
+            '5' => [
+                'after' => 'ц', // (not in base English)
+                'end' => 'а', // (not in base English)
+                'ACC' => 'у', // (not in base English)
+                'GEN' => 'ы', // (not in base English)
+                'INS' => 'ей', // (not in base English)
+            ],
+            '6' => [
+                'end' => 'а', // (not in base English)
+                'ACC' => 'у', // (not in base English)
+                'GEN' => 'ы', // (not in base English)
+                'INS' => 'ой', // (not in base English)
+            ],
+            '7' => [
+                'end' => 'я', // (not in base English)
+                'ACC' => 'ю', // (not in base English)
+                'GEN' => 'и', // (not in base English)
+                'INS' => 'ей', // (not in base English)
+            ],
+            '8' => [
+                'only' => 'FEM', // (not in base English)
+                'end' => 'ь', // (not in base English)
+                'ACC' => 'ь', // (not in base English)
+                'GEN' => 'и', // (not in base English)
+                'INS' => 'ью', // (not in base English)
+            ],
+            '9' => [
+                'only' => 'MASC', // (not in base English)
+                'end' => 'ь', // (not in base English)
+                'ACC' => 'я', // (not in base English)
+                'GEN' => 'я', // (not in base English)
+                'INS' => 'ем', // (not in base English)
+            ],
+            '10' => [
+                'only' => 'MASC', // (not in base English)
+                'after' => 'аеёиоуыэюя', // (not in base English)
+                'end' => 'й', // (not in base English)
+                'ACC' => 'я', // (not in base English)
+                'GEN' => 'я', // (not in base English)
+                'INS' => 'ем', // (not in base English)
+            ],
+            '11' => [
+                'only' => 'MASC', // (not in base English)
+                'after' => 'жчшщц', // (not in base English)
+                'ACC' => 'а', // (not in base English)
+                'GEN' => 'а', // (not in base English)
+                'INS' => 'ем', // (not in base English)
+            ],
+            '12' => [
+                'only' => 'MASC', // (not in base English)
+                'after' => 'бвгдзклмнпрстфх', // (not in base English)
+                'ACC' => 'а', // (not in base English)
+                'GEN' => 'а', // (not in base English)
+                'INS' => 'ом', // (not in base English)
+            ],
         ],
     ],
 
     'ru' => [
-        'choice' => ['vy' => 'Вы', 'ty' => 'Ты'],
-        'app_label' => 'Про́нное обращение',
+        'choice' => [
+            'vy' => 'Вы', // (not in base English)
+            'ty' => 'Ты', // (not in base English)
+        ],
+        'app_label' => 'Про́нное обращение', // (not in base English)
     ],
 
     'prono' => [
         'ty' => [
-            'welcome.subtitle' => 'Выбери беседу на боковой панели или начни новую.',
-            'friends.empty_blocked' => 'Твоя дверь ни для кого не заперта.',
-            'friends.error_no_request' => 'Нет ожидающего запроса, который ты {мог.V.PST@you} бы принять',
-            'friends.error_not_yours' => 'Это не твой ожидающий запрос',
-            'dms.empty' => 'Добавь друзей, чтобы начать общение',
-            'servers.empty' => 'Присоединись к серверу или создай его',
-            'chat.input_placeholder' => 'Введи сообщение...',
-            'chat.listener_notice' => 'Ты {слушатель.N.NOM@you}',
-            'chat.untrusten_media' => 'Ненадёжные медиа — нажми, чтобы загрузить',
-            'chat.untrusten_media_confirm' => 'Ты {уверен.ADJ@you}? Медиа будут загружены напрямую из источника, который увидит твой IP-адрес.',
-            'chat.overlayupload' => 'Отпусти, чтобы вложить файл',
-            'chat.reply_far' => 'Слишком далеко вверху чата. Нажми, чтобы перейти туда.',
-            'chat.download' => 'Нажми, чтобы скачать загруженный файл',
-            'chat.go_to_latest' => 'Нажми, чтобы вернуться к последним сообщениям',
-            'chat.empty' => 'Сообщений пока нет. Напиши что-нибудь, чтобы начать.',
-            'chat.start_dm' => 'Это начало истории твоих личных сообщений с {name}{INS@name}.',
-            'chat.load_failed' => 'Не удалось загрузить сообщения. Нажми, чтобы повторить.',
-            'chat.send_failed' => 'Не удалось отправить сообщение. Удерживай, чтобы повторить.',
-            'chat.send_refused' => 'Твоё сообщение не удалось доставить, потому что у тебя нет общего сервера с {получатель.N.INS@peer} или ты {отключил.V.PST@you} личные сообщения на общем сервере, {получатель.N.NOM@peer} принимает личные сообщения только от друзей или {получатель.N.NOM@peer} тебя {заблокировал.V.PST@peer}.',
-            'chat.send_rate_limited' => 'Ты отправляешь сообщения слишком быстро!',
-            'chat.send_too_long' => 'Пожалуйста, сократи своё сообщение. Из вежливости к другим мы установили ограничение в {n} {символ.N.ACC@n}.',
-            'search.error' => 'Блин, мы уронили лупу. Эм… попробуешь поискать ещё раз?',
-            'settings.description_placeholder' => 'Напиши что-нибудь о себе…',
-            'settings.your_pin' => 'Твой PIN',
-            'settings.your_pin_warn' => 'Твой PIN — это личный идентификатор. Делись им только с доверенными источниками.',
-            'settings.confirm_password' => 'Подтверди пароль',
-            'settings.delete_account_confirm' => 'Осиротить этот аккаунт? Твоё имя, почта и изображения будут стёрты без возможности восстановления. Твои сообщения останутся, приписанные {анонимный.ADJ.DAT@you} сироте. Ты {уверен.ADJ@you}?',
-            'mesh.prompt_text' => 'Про́нная сеть исправила уже виденные тобой сообщения или уже виденных тобой участников.',
-            'groups.create' => 'Введи название группы',
-            'notifications.friend_request' => '{name} {отправил.V.PST@name} тебе запрос в друзья',
-            'notifications.friend_accept' => 'Теперь ты дружишь с {name}{INS@name}',
-            'notifications.friend_remove' => '{name} {удалил.V.PST@name} тебя из друзей',
-            'notifications.mention' => '{name} {упомянул.V.PST@name} тебя',
-            'notifications.server_invite' => '{name} {пригласил.V.PST@name} тебя в {server}',
-            'add_friend.error_invalid_format' => 'Используй формат: имя#1234',
-            'add_friend.error_other' => 'Хм, не получилось. Проверь, что регистр букв, написание, все пробелы и цифры указаны верно.',
-            'action_menu.set_owner_confirm' => 'Сделать этого человека {владелец.N.INS@target}? Ты передашь свои права {владелец.N.GEN@you}.',
-            'system.call_missed' => 'Ты {пропустил.V.PST@you} звонок от {actor}{GEN@actor}',
-            'emoji.user' => 'ТВОИ ЭМОДЗИ',
-            'crop.drag_hint' => 'Перетащи для перемещения · прокрутка для масштаба',
-            'errors.unauthorized' => 'Не {авторизован.V.PTCP@you}',
+            'welcome.subtitle' => 'Выбери беседу на боковой панели или начни новую.', // (not in base English)
+            'friends.empty_blocked' => 'Твоя дверь ни для кого не заперта.', // (not in base English)
+            'friends.error_no_request' => 'Нет ожидающего запроса, который ты {мог.V.PST@you} бы принять', // (not in base English)
+            'friends.error_not_yours' => 'Это не твой ожидающий запрос', // (not in base English)
+            'dms.empty' => 'Добавь друзей, чтобы начать общение', // (not in base English)
+            'servers.empty' => 'Присоединись к серверу или создай его', // (not in base English)
+            'chat.input_placeholder' => 'Введи сообщение...', // (not in base English)
+            'chat.listener_notice' => 'Ты {слушатель.N.NOM@you}', // (not in base English)
+            'chat.untrusten_media' => 'Ненадёжные медиа — нажми, чтобы загрузить', // (not in base English)
+            'chat.untrusten_media_confirm' => 'Ты {уверен.ADJ@you}? Медиа будут загружены напрямую из источника, который увидит твой IP-адрес.', // (not in base English)
+            'chat.overlayupload' => 'Отпусти, чтобы вложить файл', // (not in base English)
+            'chat.reply_far' => 'Слишком далеко вверху чата. Нажми, чтобы перейти туда.', // (not in base English)
+            'chat.download' => 'Нажми, чтобы скачать загруженный файл', // (not in base English)
+            'chat.go_to_latest' => 'Нажми, чтобы вернуться к последним сообщениям', // (not in base English)
+            'chat.empty' => 'Сообщений пока нет. Напиши что-нибудь, чтобы начать.', // (not in base English)
+            'chat.start_dm' => 'Это начало истории твоих личных сообщений с {name}{INS@name}.', // (not in base English)
+            'chat.load_failed' => 'Не удалось загрузить сообщения. Нажми, чтобы повторить.', // (not in base English)
+            'chat.send_failed' => 'Не удалось отправить сообщение. Удерживай, чтобы повторить.', // (not in base English)
+            'chat.send_refused' => 'Твоё сообщение не удалось доставить, потому что у тебя нет общего сервера с {получатель.N.INS@peer} или ты {отключил.V.PST@you} личные сообщения на общем сервере, {получатель.N.NOM@peer} принимает личные сообщения только от друзей или {получатель.N.NOM@peer} тебя {заблокировал.V.PST@peer}.', // (not in base English)
+            'chat.send_rate_limited' => 'Ты отправляешь сообщения слишком быстро!', // (not in base English)
+            'chat.send_too_long' => 'Пожалуйста, сократи своё сообщение. Из вежливости к другим мы установили ограничение в {n} {символ.N.ACC@n}.', // (not in base English)
+            'search.error' => 'Блин, мы уронили лупу. Эм… попробуешь поискать ещё раз?', // (not in base English)
+            'settings.description_placeholder' => 'Напиши что-нибудь о себе…', // (not in base English)
+            'settings.your_pin' => 'Твой PIN', // (not in base English)
+            'settings.your_pin_warn' => 'Твой PIN — это личный идентификатор. Делись им только с доверенными источниками.', // (not in base English)
+            'settings.confirm_password' => 'Подтверди пароль', // (not in base English)
+            'settings.delete_account_confirm' => 'Осиротить этот аккаунт? Твоё имя, почта и изображения будут стёрты без возможности восстановления. Твои сообщения останутся, приписанные {анонимный.ADJ.DAT@you} сироте. Ты {уверен.ADJ@you}?', // (not in base English)
+            'mesh.prompt_text' => 'Про́нная сеть исправила уже виденные тобой сообщения или уже виденных тобой участников.', // (not in base English)
+            'groups.create' => 'Введи название группы', // (not in base English)
+            'notifications.friend_request' => '{name} {отправил.V.PST@name} тебе запрос в друзья', // (not in base English)
+            'notifications.friend_accept' => 'Теперь ты дружишь с {name}{INS@name}', // (not in base English)
+            'notifications.friend_remove' => '{name} {удалил.V.PST@name} тебя из друзей', // (not in base English)
+            'notifications.mention' => '{name} {упомянул.V.PST@name} тебя', // (not in base English)
+            'notifications.wall_post' => '{name} {написал.V.PST@name} на твоей стене', // (not in base English)
+            'notifications.wall_reply' => '{name} {ответил.V.PST@name} тебе на стене', // (not in base English)
+            'notifications.wall_mention' => '{name} {упомянул.V.PST@name} тебя на стене', // (not in base English)
+            'profile.pin_limit' => 'Ты достиг лимита закреплённых сообщений. Убрать самое старое, чтобы закрепить это сообщение?', // (not in base English)
+            'notifications.server_invite' => '{name} {пригласил.V.PST@name} тебя в {server}', // (not in base English)
+            'add_friend.error_invalid_format' => 'Используй формат: имя#1234', // (not in base English)
+            'add_friend.error_other' => 'Хм, не получилось. Проверь, что регистр букв, написание, все пробелы и цифры указаны верно.', // (not in base English)
+            'action_menu.set_owner_confirm' => 'Сделать этого человека {владелец.N.INS@target}? Ты передашь свои права {владелец.N.GEN@you}.', // (not in base English)
+            'system.call_missed' => 'Ты {пропустил.V.PST@you} звонок от {actor}{GEN@actor}', // (not in base English)
+            'emoji.user' => 'ТВОИ ЭМОДЗИ', // (not in base English)
+            'crop.drag_hint' => 'Перетащи для перемещения · прокрутка для масштаба', // (not in base English)
+            'errors.unauthorized' => 'Не {авторизован.V.PTCP@you}', // (not in base English)
         ],
     ],
 
@@ -783,21 +1420,21 @@ $S = [
         'PAUC' => 'n % 10 = 2..4 and n % 100 != 12..14', // (not in base English)
         'PL' => '',                                      // 
         'quote' => [
-            '1' => '«…»',
-            '2' => '„…“',
+            '1' => '«…»',   // ‘…’
+            '2' => '„…“', // “…”
         ],
-        'apostrophe' => '’',
+        'apostrophe' => '’',                           // ’
     ],
 
     'forms' => [
-        'уверен.ADJ.MASC.SG' => 'уверен',
-        'уверен.ADJ.FEM.SG' => 'уверена',
-        'мог.V.PST.MASC.SG' => 'мог',
-        'мог.V.PST.FEM.SG' => 'могла',
-        'отключил.V.PST.MASC.SG' => 'отключил',
-        'отключил.V.PST.FEM.SG' => 'отключила',
-        'пропустил.V.PST.MASC.SG' => 'пропустил',
-        'пропустил.V.PST.FEM.SG' => 'пропустила',
+        'уверен.ADJ.MASC.SG' => 'уверен', // (not in base English)
+        'уверен.ADJ.FEM.SG' => 'уверена', // (not in base English)
+        'мог.V.PST.MASC.SG' => 'мог', // (not in base English)
+        'мог.V.PST.FEM.SG' => 'могла', // (not in base English)
+        'отключил.V.PST.MASC.SG' => 'отключил', // (not in base English)
+        'отключил.V.PST.FEM.SG' => 'отключила', // (not in base English)
+        'пропустил.V.PST.MASC.SG' => 'пропустил', // (not in base English)
+        'пропустил.V.PST.FEM.SG' => 'пропустила', // (not in base English)
         'новый.ADJ.SG' => 'новое', // (not in base English)
         'новый.ADJ.PAUC' => 'новых', // (not in base English)
         'новый.ADJ.PL' => 'новых', // (not in base English)
@@ -827,6 +1464,10 @@ $S = [
         'удалил.V.PST.FEM.SG' => 'удалила', // (not in base English)
         'упомянул.V.PST.MASC.SG' => 'упомянул', // (not in base English)
         'упомянул.V.PST.FEM.SG' => 'упомянула', // (not in base English)
+        'написал.V.PST.MASC.SG' => 'написал', // (not in base English)
+        'написал.V.PST.FEM.SG' => 'написала', // (not in base English)
+        'ответил.V.PST.MASC.SG' => 'ответил', // (not in base English)
+        'ответил.V.PST.FEM.SG' => 'ответила', // (not in base English)
         'пригласил.V.PST.MASC.SG' => 'пригласил', // (not in base English)
         'пригласил.V.PST.FEM.SG' => 'пригласила', // (not in base English)
         'добавил.V.PST.MASC.SG' => 'добавил', // (not in base English)
@@ -887,9 +1528,9 @@ $S = [
         'друг.N.GEN.FEM.PL' => 'подруг', // (not in base English)
         'заблокирован.V.PTCP.MASC.PL' => 'Заблокирован', // (not in base English)
         'заблокирован.V.PTCP.FEM.PL' => 'Заблокирована', // (not in base English)
-        'активен.ADJ.MASC.SG' => 'активен',
-        'активен.ADJ.FEM.SG' => 'активна',
-        'отошёл.V.MASC.SG' => 'Отошёл',
-        'отошёл.V.FEM.SG' => 'Отошла',
+        'активен.ADJ.MASC.SG' => 'активен', // (not in base English)
+        'активен.ADJ.FEM.SG' => 'активна', // (not in base English)
+        'отошёл.V.MASC.SG' => 'Отошёл', // (not in base English)
+        'отошёл.V.FEM.SG' => 'Отошла', // (not in base English)
     ],
 ];

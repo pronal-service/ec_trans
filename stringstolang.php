@@ -72,7 +72,7 @@ function tally(array $base, array $existing, array &$s): void {
     }
 }
 
-function emit(array $node, ?array $baseNode, int $depth): string {
+function emit(array $node, ?array $baseNode, int $depth, bool $noComment = false): string {
     $pad = str_repeat('    ', $depth);
 
     $codes = [];
@@ -95,16 +95,21 @@ function emit(array $node, ?array $baseNode, int $depth): string {
         if (is_array($v)) {
             if ($depth === 1 && !$first) $out .= "\n";
             $out .= $pad . php_q((string)$k) . " => [\n";
-            $out .= emit($v, $inBase && is_array($baseNode[$k]) ? $baseNode[$k] : null, $depth + 1);
+            $childNoComment = $noComment || ($depth === 1 && $k === 'di');
+            $out .= emit($v, !$childNoComment && $inBase && is_array($baseNode[$k]) ? $baseNode[$k] : null, $depth + 1, $childNoComment);
             $out .= $pad . "],\n";
         } else {
-            $code = str_pad($codes[$k], $col);
-            if ($inBase && !is_array($baseNode[$k])) {
-                $out .= $pad . $code . ' // ' . comment_text((string)$baseNode[$k]) . "\n";
-            } elseif (!$inBase) {
-                $out .= $pad . rtrim($code) . " // (not in base English)\n";
+            if ($noComment) {
+                $out .= $pad . rtrim($codes[$k]) . "\n";
             } else {
-                $out .= $pad . rtrim($code) . "\n";
+                $code = str_pad($codes[$k], $col);
+                if ($inBase && !is_array($baseNode[$k])) {
+                    $out .= $pad . $code . ' // ' . comment_text((string)$baseNode[$k]) . "\n";
+                } elseif (!$inBase) {
+                    $out .= $pad . rtrim($code) . " // (not in base English)\n";
+                } else {
+                    $out .= $pad . rtrim($code) . "\n";
+                }
             }
         }
         $first = false;
@@ -127,7 +132,7 @@ $exists = is_file($target);
 $existing = $exists ? load_S($target) : [];
 
 $shared = $base;
-unset($shared['rules'], $shared['forms']);
+unset($shared['rules'], $shared['forms'], $shared['di']);
 
 $stats = ['total' => 0, 'translated' => 0, 'untranslated' => 0, 'added' => 0, 'custom' => 0];
 tally($shared, $existing, $stats);

@@ -3,7 +3,7 @@
 $S = [
     'app' => [
         'name' => 'Prono', // Prono
-        'lang' => 'es',
+        'lang' => 'es',    // en-GB
     ],
 
     'nav' => [
@@ -70,7 +70,7 @@ $S = [
         'verify_mail_code_label' => 'Tu código de entrada de un solo uso', // Your one-time entry code
         'verify_mail_cta' => 'Entrar por primera vez',           // Enter for the first time
         'verify_mail_warn' => 'Reproduce ambos exactamente en la página de entrada. Un solo trazo equivocado quema la cuenta y bloquea el correo. No respondas a esta carta.', // Reproduce both exactly on the entry page. One wrong stroke burns the account and locks the mail. Do not reply to this letter.
-        'error_akkount_locked' => 'Esta cuenta está bloqueada.',
+        'error_akkount_locked' => 'Esta cuenta está bloqueada.', // Þis akkount is locken.
     ],
 
     'welcome' => [
@@ -84,7 +84,7 @@ $S = [
         'count' => '{Amigo.N@friends} ({count})',                // Friends ({count})
         'empty' => 'Aún no hay amigos',                         // No friends yet
         'add_button' => 'Añadir {amigo.N@target}',              // Add Friend
-        'status_friends' => '{Amigo.N@pair}',                 // Friends
+        'status_friends' => '{Amigo.N@pair}',                    // Friends
         'status_pending' => 'Pendiente',                         // Pending
         'status_declined' => 'Rechazada',                        // Declined
         'status_blocked' => '{Bloqueado.ADJ@blocked}',           // Blocked
@@ -146,8 +146,8 @@ $S = [
     ],
 
     'connection' => [
-        'connecting' => 'Conectando…',
-        'offline' => 'Conectividad de red limitada o no disponible.',
+        'connecting' => 'Conectando…',                         // Connecting...
+        'offline' => 'Conectividad de red limitada o no disponible.', // Network connectivity limited or unavailable.
     ],
 
     'call' => [
@@ -182,22 +182,35 @@ $S = [
         'menu_ptt' => 'Pulsar para hablar',                      // Push to talk
         'menu_sensitivity' => 'Sensibilidad de entrada',         // Input sensitivity
         'menu_call_code' => 'Código de llamada',                // Call code
+        'menu_camera' => 'Cámara',                              // Camera
+        'menu_front' => 'Frontal',                               // Front
+        'menu_back' => 'Trasera',                                // Back
+        'menu_audio' => 'Audio',                                 // Audio
+        'menu_video' => 'Vídeo',                                // Video
+        'menu_stream' => 'Transmisión',                         // Stream
+        'menu_mirror' => 'Espejo',                               // Mirror
+        'menu_resolution' => 'Resolución',                      // Resolution
+        'menu_fps' => 'FPS',                                     // FPS
+        'menu_source' => 'Fuente',                               // Source
+        'menu_change_source' => 'Cambiar fuente',                // Change source
+        'menu_voice' => 'Voz',                                   // Voice
         'cap_screens' => 'Pantallas',                            // Screens
         'cap_programs' => 'Programas',                           // Programs
+        'cap_start' => 'Iniciar',                                // Start
     ],
 
     'activity' => [
-        'heading' => '{Activo.ADJ@name} ahora',    // Now active
-        'elapsed' => 'transcurrido',    // elapsed
-        'left' => 'restante',           // left
-        'paused' => 'En pausa.',        // Paused.
-        'playing' => 'Jugando',         // Playing
-        'streaming' => 'Transmitiendo', // Streaming
-        'listening' => 'Escuchando',    // Listening
-        'watching' => 'Viendo',         // Watching
-        'competing' => 'Compitiendo',   // Competing
-        'listening_to' => 'Escuchando',
-        'competing_in' => 'Compitiendo en',
+        'heading' => '{Activo.ADJ@name} ahora', // Now active
+        'elapsed' => 'transcurrido',            // elapsed
+        'left' => 'restante',                   // left
+        'paused' => 'En pausa.',                // Paused.
+        'playing' => 'Jugando',                 // Playing
+        'streaming' => 'Transmitiendo',         // Streaming
+        'listening' => 'Escuchando',            // Listening
+        'watching' => 'Viendo',                 // Watching
+        'competing' => 'Compitiendo',           // Competing
+        'listening_to' => 'Escuchando',         // Listening to
+        'competing_in' => 'Compitiendo en',     // Competing in
     ],
 
     'chat' => [
@@ -224,11 +237,11 @@ $S = [
         'cut' => 'Cortar',                                       // Cut
         'paste' => 'Pegar',                                      // Paste
         'copy_image' => 'Copiar imagen',                         // Copy image
-        'copy_frame' => 'Copiar fotograma',
-        'copy_link' => 'Copiar enlace',
-        'open' => 'Abrir',
-        'star' => 'Añadir a Me gusta',
-        'unstar' => 'Quitar de Me gusta',
+        'copy_frame' => 'Copiar fotograma',                      // Copy frame
+        'copy_link' => 'Copiar enlace',                          // Copy link
+        'open' => 'Abrir',                                       // Open
+        'star' => 'Añadir a Me gusta',                          // Add to liked
+        'unstar' => 'Quitar de Me gusta',                        // Remove from liked
         'copied' => 'Copiado',                                   // Copied
         'morethan10items' => '¡No puedes incrustar más de 10 archivos!', // You can not embed more than 10 files !
         'editing_message' => 'Editando mensaje',                 // Editing Message
@@ -236,7 +249,9 @@ $S = [
         'overlayupload' => 'Deja de arrastrar para incrustar el archivo', // Stop dragging to embed the file
         'unknown' => 'Desconocido',                              // Unknown
         'said' => 'dijo',                                        // said
-        'reply_said' => '{actor} dijo:',                         // {actor} said :
+        'reply_text' => '{actor} dijo a las {time}: {quote}',
+        'reply_empty' => '{actor} dijo: {quote}',
+        'reply_preview' => '{author}: {quote}',
         'reply_media' => '{actor} envió un archivo de {kind} a las {time}', // {actor}’s sent {kind} at {time}
         'reply_attachment' => 'Adjunto enviado por {actor} a las {time}', // {actor}’s sent attachment at {time}
         'reply_unavailable' => 'El mensaje original no está disponible', // Original message unavailable
@@ -296,24 +311,24 @@ $S = [
     ],
 
     'profile' => [
-        'details' => 'Detalles del perfil',                   // Profile details
-        'pin_label' => 'PIN: {pin}',                          // PIN: {pin}
-        'message_button' => 'Mensaje',                        // Message
-        'block_button' => 'Bloquear',                         // Block
-        'unblock_button' => 'Desbloquear',                    // Unblock
-        'block_confirm' => '¿Bloquear a este usuario?',      // Block this user?
-        'shared_friends' => '{Amigo.N@shared} en común',     // Shared Friends
-        'shared_servers' => 'Servidores en común',           // Shared Servers
-        'shared_theatres' => 'Teatros en común',             // Shared Theatres
-        'no_shared_friends' => 'No hay amigos en común',     // No shared friends
-        'no_shared_servers' => 'No hay servidores en común', // No shared servers
-        'no_shared_theatres' => 'No hay teatros en común',   // No shared theatres
-        'pin_limit' => 'Has alcanzado el límite de mensajes fijados. ¿Quieres quitar el más antiguo para fijar este mensaje?',
-        'joined' => 'Miembro desde:',
-        'friends_since' => 'Amistad desde:',
-        'go_to_message' => 'Ir al mensaje',
-        'add_comment' => 'Añadir comentario',
-        'post' => 'Publicar',
+        'details' => 'Detalles del perfil',                      // Profile details
+        'pin_label' => 'PIN: {pin}',                             // PIN: {pin}
+        'message_button' => 'Mensaje',                           // Message
+        'block_button' => 'Bloquear',                            // Block
+        'unblock_button' => 'Desbloquear',                       // Unblock
+        'block_confirm' => '¿Bloquear a este usuario?',         // Block this user?
+        'shared_friends' => '{Amigo.N@shared} en común',        // Shared Friends
+        'shared_servers' => 'Servidores en común',              // Shared Servers
+        'shared_theatres' => 'Teatros en común',                // Shared Theatres
+        'no_shared_friends' => 'No hay amigos en común',        // No shared friends
+        'no_shared_servers' => 'No hay servidores en común',    // No shared servers
+        'no_shared_theatres' => 'No hay teatros en común',      // No shared theatres
+        'pin_limit' => 'Has alcanzado el límite de mensajes fijados. ¿Quieres quitar el más antiguo para fijar este mensaje?', // You have reached the pin limit. Would you like to remove the oldest pin to pin this message ?
+        'joined' => 'Miembro desde:',                            // Joined:
+        'friends_since' => 'Amistad desde:',                     // Friends since:
+        'go_to_message' => 'Ir al mensaje',                      // Go to message
+        'add_comment' => 'Añadir comentario',                   // Add comment
+        'post' => 'Publicar',                                    // Post
     ],
 
     'settings' => [
@@ -330,12 +345,12 @@ $S = [
         'preview_speaker' => '{Orador.N@you} del teatro',        // Theatre speaker
         'preview_chat' => 'Mensaje de chat',                     // Chat message
         'language' => 'Idioma',                                  // Language
-        'dialect' => 'Dialecto',
+        'dialect' => 'Dialecto',                                 // Dialect
         'lang_auto' => 'Automático',                            // Automatic
-        'seperator' => 'Separador',
-        'sex' => 'Sexo',
-        'sex_female' => 'F',
-        'sex_male' => 'M',
+        'seperator' => 'Separador',                              // Separator
+        'sex' => 'Sexo',                                         // Sex
+        'sex_female' => 'F',                                     // M
+        'sex_male' => 'M',                                       // K
         'dm' => 'Modo oscuro',                                   // Dark Mode
         'appearance' => 'Apariencia',                            // Appearance
         'theme' => 'Tema',                                       // Theme
@@ -402,13 +417,13 @@ $S = [
         'pangram_7' => 'José compró una vieja zampoña en Perú. Excusándose, Sofía tiró su whisky al desagüe de la banqueta.', // Waltz, bad nymph, for quick jigs vex.
         'pangram_8' => 'Fabio me exige, sin tapujos, que añada cerveza al whisky.', // Bright vixens jump; dozy fowl quack.
         'pangram_9' => 'Es extraño mojar queso en la cerveza o probar whisky de garrafa.', // Quick zephyrs blow, vexing daft Jim.
-        'pangram_10' => 'Un jugoso zumo de piña y kiwi bien frío es exquisito y no lleva alcohol.', // Mr. Jock, TV quiz PhD, bags few lynx.
+        'pangram_10' => 'Un jugoso zumo de piña y kiwi bien frío es exquisito y no lleva alcohol.', // Mr Jock, TV quiz PhD, bags few lynx.
         'rich_presence' => '¿Permitir presencia enriquecida?',  // Allow rich presence?
         'close' => 'Cerrar',                                     // Close
         'your_pin' => 'Tu PIN',                                  // Your PIN
-        'frni_label' => 'FRNÍ',
-        'public_pin_label' => 'PIN',
-        'private_pin_label' => 'PPIN',
+        'frni_label' => 'FRNÍ',                                 // FRNÍ
+        'public_pin_label' => 'PIN',                             // PIN
+        'private_pin_label' => 'PPIN',                           // PPIN
         'your_pin_warn' => 'Tu PIN es un identificador privado. Compártelo solo con fuentes de confianza.', // Your PIN is a private identifier. Share only with trusted sources.
         'display_name' => 'Nombre visible',                      // Display Name
         'change_name' => 'Cambiar nombre',                       // Change Name
@@ -440,9 +455,9 @@ $S = [
         'message_mute' => 'Silenciar notificaciones de mensajes', // Message notification mute
         'call_mute' => 'Silenciar notificaciones de llamadas',   // Call notification mute
         'friend_changes' => 'Amigo aceptado o eliminado',        // Friend accepted or removed
-        'wall_posts' => 'Publicaciones en mi muro',
-        'wall_replies' => 'Respuestas a mí en muros',
-        'wall_mentions' => 'Menciones en muros',
+        'wall_posts' => 'Publicaciones en mi muro',              // Posts on my wall
+        'wall_replies' => 'Respuestas a mí en muros',           // Replies to me on walls
+        'wall_mentions' => 'Menciones en muros',                 // Mentions on walls
         'direct_messages' => 'Mensajes directos',                // Direct Messages
         'server_mentions' => 'Menciones',                        // Mentions
         'mention_mute_prompt' => 'Silenciar notificaciones de menciones', // Mention notification mute
@@ -467,10 +482,10 @@ $S = [
         'vc_theatre_listeners' => 'Permitir chats de voz de oyentes del teatro', // Allow Voice Chats from Theatre listeners
         'vc_groups' => 'Permitir chats de voz de grupos',        // Allow Voice Chats from groups
         'vc_strangers' => 'Permitir chats de voz de desconocidos', // Allow Voice Chats from strangers
-        'wall_permissions' => 'Autores de mi muro',
-        'wall_friends' => '{Amigo.N@friends}',
-        'wall_fof' => 'Amigos de {amigo.N@friends}',
-        'wall_all' => 'Todos',
+        'wall_permissions' => 'Autores de mi muro',              // Writers of My Wall
+        'wall_friends' => '{Amigo.N@friends}',                   // Friends
+        'wall_fof' => 'Amigos de {amigo.N@friends}',             // Friends of friends
+        'wall_all' => 'Todos',                                   // Everyone
         'chat_settings' => 'Configuración del chat',            // Chat Settings
         'split_text_prompt' => 'Dividir mensajes largos',        // Split long messages
         'setting_apperance' => 'Mostrar toda la configuración en una página', // Show all settings on one page
@@ -514,11 +529,11 @@ $S = [
     ],
 
     'status' => [
-        'online' => 'En línea',             // Online
-        'away' => 'Ausente',                 // Away
-        'dnd' => 'No molestar',              // Do Not Disturb
-        'offline' => '{Desconectado.ADJ@name}',         // Offline
-        'set_status' => 'Establecer estado', // Set Status
+        'online' => 'En línea',                // Online
+        'away' => 'Ausente',                    // Away
+        'dnd' => 'No molestar',                 // Do Not Disturb
+        'offline' => '{Desconectado.ADJ@name}', // Offline
+        'set_status' => 'Establecer estado',    // Set Status
     ],
 
     'notifications' => [
@@ -528,9 +543,9 @@ $S = [
         'friend_accept' => 'Ahora eres {amigo.N@you} de {name}', // You are now friends with {name}
         'friend_remove' => '{name} te eliminó de sus amigos',   // {name} removed you as a friend
         'mention' => '{name} te mencionó',                      // {name} mentioned you
-        'wall_post' => '{name} escribió en tu muro',
-        'wall_reply' => '{name} te respondió en un muro',
-        'wall_mention' => '{name} te mencionó en un muro',
+        'wall_post' => '{name} escribió en tu muro',            // {name} wrote on your wall
+        'wall_reply' => '{name} te respondió en un muro',       // {name} replied to you on a wall
+        'wall_mention' => '{name} te mencionó en un muro',      // {name} mentioned you on a wall
         'server_invite' => '{name} te invitó a {server}',       // {name} invited you to {server}
         'mark_read' => 'Marcar como leído',                     // Mark as read
         'clear_all' => 'Borrar todo',                            // Clear all
@@ -548,18 +563,18 @@ $S = [
         'error_not_found' => 'Usuario no encontrado',            // User not found
         'error_invalid_format' => 'Usa el formato: username#1234', // Use format: username#1234
         'error_self' => 'No puedes añadirte a ti {mismo.DET@you}', // Cannot add yourself
-        'error_already_friends' => 'Ya son {amigo.N.LOW@pair}',              // Already friends
+        'error_already_friends' => 'Ya son {amigo.N.LOW@pair}',  // Already friends
         'error_pending' => 'Solicitud pendiente',                // Request pending
         'error_blocked' => 'Bloqueado',                          // Blocked
         'error_system' => 'No se puede añadir al sistema como amigo', // Cannot friend system
-        'error_other' => 'Mmm, no funcionó. Comprueba que las mayúsculas, la ortografía, los espacios y los números sean correctos.', // Hm, didn't work. Double check that the capitalization, spelling, any spaces, and numbers are correct.
+        'error_other' => 'Mmm, no funcionó. Comprueba que las mayúsculas, la ortografía, los espacios y los números sean correctos.', // Hm, didn't work. Double check that the capitalisation, spelling, any spaces, and numbers are correct.
     ],
 
     'hover_profile' => [
-        'settings' => 'Configuración',      // Settings
-        'set_status' => 'Establecer estado', // Set Status
-        'view_profile' => 'Ver perfil',      // View Profile
-        'open_my_profile' => 'Abrir mi perfil',
+        'settings' => 'Configuración',         // Settings
+        'set_status' => 'Establecer estado',    // Set Status
+        'view_profile' => 'Ver perfil',         // View Profile
+        'open_my_profile' => 'Abrir mi perfil', // Open my profile
     ],
 
     'recent' => [
@@ -573,7 +588,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Abrir perfil',                        // Open profile
-        'search_from' => 'Buscar mensajes',
+        'search_from' => 'Buscar mensajes',                      // Search messages
         'read_all' => 'Marcar todo como leído',                 // Read all
         'silence' => 'Silenciar',                                // Silence
         'unsilence' => 'Dejar de silenciar',                     // Unsilence
@@ -600,7 +615,7 @@ $S = [
         'group_icon' => '{actor} cambió el icono del grupo',    // {actor} changed the group icon
         'group_create' => '{actor} creó el grupo',              // {actor} created the group
         'owner_change' => '{target} es ahora {propietario.N@target}', // {target} is now the owner
-        'friend' => '{actor} y {target} ahora son {amigo.N.LOW@pair}',       // {actor} and {target} are now friends
+        'friend' => '{actor} y {target} ahora son {amigo.N.LOW@pair}', // {actor} and {target} are now friends
         'like' => 'A {actor} le {gustar.V.PST@n} {n} {mensaje.N@n}', // {actor} liked {n} {message.N@n}
     ],
 
@@ -659,7 +674,7 @@ $S = [
     ],
 
     'errors' => [
-        'unauthorized' => 'No autorizado',                 // Unauthorized
+        'unauthorized' => 'No autorizado',                 // Unauthorised
         'invalid_pin' => 'PIN no válido',                 // Invalid PIN
         'user_not_found' => 'Usuario no encontrado',       // User not found
         'talk_not_found' => 'Conversación no encontrada', // Talk not found
@@ -673,11 +688,11 @@ $S = [
         'MANY' => 'n % 1000000 = 0 and n != 0', // (not in base English)
         'PL' => '',                             // 
         'quote' => [
-            '1' => '«…»',
-            '2' => '“…”',
-            '3' => '‘…’',
+            '1' => '«…»',   // ‘…’
+            '2' => '“…”', // “…”
+            '3' => '‘…’', // (not in base English)
         ],
-        'apostrophe' => '’',
+        'apostrophe' => '’',                  // ’
     ],
 
     'forms' => [
@@ -745,13 +760,14 @@ $S = [
         'Bloqueado.ADJ.FEM.PL' => 'Bloqueada', // (not in base English)
         'Seguro.ADJ.MASC.SG' => 'Seguro', // (not in base English)
         'Seguro.ADJ.FEM.SG' => 'Segura', // (not in base English)
-        'Activo.ADJ.MASC.SG' => 'Activo',
-        'Activo.ADJ.FEM.SG' => 'Activa',
-        'Desconectado.ADJ.MASC.SG' => 'Desconectado',
-        'Desconectado.ADJ.FEM.SG' => 'Desconectada',
-        'amigo.N.LOW.MASC.PL' => 'amigos',
-        'amigo.N.LOW.FEM.PL' => 'amigas',
+        'Activo.ADJ.MASC.SG' => 'Activo', // (not in base English)
+        'Activo.ADJ.FEM.SG' => 'Activa', // (not in base English)
+        'Desconectado.ADJ.MASC.SG' => 'Desconectado', // (not in base English)
+        'Desconectado.ADJ.FEM.SG' => 'Desconectada', // (not in base English)
+        'amigo.N.LOW.MASC.PL' => 'amigos', // (not in base English)
+        'amigo.N.LOW.FEM.PL' => 'amigas', // (not in base English)
     ],
+
     'di' => [
         'mex' => [
             'app' => [
@@ -772,6 +788,7 @@ $S = [
             ],
             'call' => [
                 'menu_ptt' => 'Presionar para hablar',
+                'menu_video' => 'Video',
             ],
             'chat' => [
                 'star' => 'Agregar a Me gusta',
@@ -834,6 +851,7 @@ $S = [
             ],
             'call' => [
                 'menu_ptt' => 'Presionar para hablar',
+                'menu_video' => 'Video',
             ],
             'chat' => [
                 'input_placeholder' => 'Escribí un mensaje…',
@@ -931,6 +949,7 @@ $S = [
             ],
             'call' => [
                 'menu_ptt' => 'Presionar para hablar',
+                'menu_video' => 'Video',
             ],
             'chat' => [
                 'input_placeholder' => 'Escriba un mensaje…',

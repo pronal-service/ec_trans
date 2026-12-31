@@ -3,7 +3,7 @@
 $S = [
     'app' => [
         'name' => '普羅諾', // Prono
-        'lang' => 'zh-Hant',
+        'lang' => 'zh-Hant',   // en-GB
     ],
 
     'nav' => [
@@ -145,6 +145,11 @@ $S = [
         'confirm' => '確認', // Confirm
     ],
 
+    'connection' => [
+        'connecting' => '連線中…', // Connecting...
+        'offline' => '網路連線受限或無法使用。',    // Network connectivity limited or unavailable.
+    ],
+
     'call' => [
         'start' => '通話',                                     // Call
         'incoming' => '{name} 來電',                           // Call from {name}
@@ -177,8 +182,21 @@ $S = [
         'menu_ptt' => '按鍵發話',                            // Push to talk
         'menu_sensitivity' => '輸入靈敏度',                 // Input sensitivity
         'menu_call_code' => '通話代碼',                      // Call code
+        'menu_camera' => '攝影機',                                     // Camera
+        'menu_front' => '前鏡頭',                                      // Front
+        'menu_back' => '後鏡頭',                                       // Back
+        'menu_audio' => '音訊',                                      // Audio
+        'menu_video' => '影片',                                      // Video
+        'menu_stream' => '直播',                                     // Stream
+        'menu_mirror' => '鏡像',                                     // Mirror
+        'menu_resolution' => '解析度',                                 // Resolution
+        'menu_fps' => 'FPS',                                        // FPS
+        'menu_source' => '來源',                                     // Source
+        'menu_change_source' => '變更來源',                              // Change source
+        'menu_voice' => '語音',                                      // Voice
         'cap_screens' => '螢幕',                               // Screens
         'cap_programs' => '程式',                              // Programs
+        'cap_start' => '開始',                                       // Start
     ],
 
     'activity' => [
@@ -191,8 +209,8 @@ $S = [
         'listening' => '聆聽中',     // Listening
         'watching' => '觀看中',      // Watching
         'competing' => '競賽中',     // Competing
-        'listening_to' => '聆聽中',
-        'competing_in' => '競賽中',
+        'listening_to' => '聆聽中',  // Listening to
+        'competing_in' => '競賽中',  // Competing in
     ],
 
     'chat' => [
@@ -219,11 +237,11 @@ $S = [
         'cut' => '剪下',                                       // Cut
         'paste' => '貼上',                                     // Paste
         'copy_image' => '複製圖片',                          // Copy image
-        'copy_frame' => '複製影格',
-        'copy_link' => '複製連結',
-        'open' => '開啟',
-        'star' => '加入已按讚',
-        'unstar' => '從已按讚中移除',
+        'copy_frame' => '複製影格',                          // Copy frame
+        'copy_link' => '複製連結',                           // Copy link
+        'open' => '開啟',                                      // Open
+        'star' => '加入已按讚',                             // Add to liked
+        'unstar' => '從已按讚中移除',                     // Remove from liked
         'copied' => '已複製',                                 // Copied
         'morethan10items' => '最多只能嵌入 10 個檔案！', // You can not embed more than 10 files !
         'editing_message' => '正在編輯訊息',               // Editing Message
@@ -231,7 +249,9 @@ $S = [
         'overlayupload' => '停止拖曳即可嵌入檔案',     // Stop dragging to embed the file
         'unknown' => '未知',                                   // Unknown
         'said' => '說',                                         // said
-        'reply_said' => '{actor} 說：',                        // {actor} said :
+        'reply_text' => '{actor}於{time}說：{quote}',
+        'reply_empty' => '{actor}說：{quote}',
+        'reply_preview' => '{author}：{quote}',
         'reply_media' => '{actor} 於 {time} 傳送的{kind}',   // {actor}’s sent {kind} at {time}
         'reply_attachment' => '{actor} 於 {time} 傳送的附件', // {actor}’s sent attachment at {time}
         'reply_unavailable' => '原訊息無法使用',          // Original message unavailable
@@ -303,6 +323,12 @@ $S = [
         'no_shared_friends' => '沒有共同好友',         // No shared friends
         'no_shared_servers' => '沒有共同伺服器',      // No shared servers
         'no_shared_theatres' => '沒有共同劇院',        // No shared theatres
+        'pin_limit' => '已達釘選上限。要移除最舊的釘選訊息以釘選這則訊息嗎？',                                   // You have reached the pin limit. Would you like to remove the oldest pin to pin this message ?
+        'joined' => '加入日期：',                                      // Joined:
+        'friends_since' => '成為好友：',                               // Friends since:
+        'go_to_message' => '前往訊息',                               // Go to message
+        'add_comment' => '新增留言',                                 // Add comment
+        'post' => '發佈',                                        // Post
     ],
 
     'settings' => [
@@ -319,11 +345,12 @@ $S = [
         'preview_speaker' => '劇院發言者',                  // Theatre speaker
         'preview_chat' => '聊天訊息',                        // Chat message
         'language' => '語言',                                  // Language
+        'dialect' => '方言',                                         // Dialect
         'lang_auto' => '自動',                                 // Automatic
-        'seperator' => '分隔碼',
-        'sex' => '性別',
-        'sex_female' => '女',
-        'sex_male' => '男',
+        'seperator' => '分隔碼',                              // Separator
+        'sex' => '性別',                                       // Sex
+        'sex_female' => '女',                                   // M
+        'sex_male' => '男',                                     // K
         'dm' => '深色模式',                                  // Dark Mode
         'appearance' => '外觀',                                // Appearance
         'theme' => '主題',                                     // Theme
@@ -390,10 +417,13 @@ $S = [
         'pangram_7' => '夜空繁星點點，銀河彷彿一條發光的緞帶。', // Waltz, bad nymph, for quick jigs vex.
         'pangram_8' => '火車緩緩駛進月台，旅客提起行李準備上車。', // Bright vixens jump; dozy fowl quack.
         'pangram_9' => '請記得澆花、餵貓，還有把冰箱裡的鮮奶喝完！', // Quick zephyrs blow, vexing daft Jim.
-        'pangram_10' => '龍舟競渡時鼓聲震天，兩岸觀眾齊聲喝采。', // Mr. Jock, TV quiz PhD, bags few lynx.
+        'pangram_10' => '龍舟競渡時鼓聲震天，兩岸觀眾齊聲喝采。', // Mr Jock, TV quiz PhD, bags few lynx.
         'rich_presence' => '允許豐富狀態顯示嗎？',     // Allow rich presence?
         'close' => '關閉',                                     // Close
         'your_pin' => '您的 PIN',                              // Your PIN
+        'frni_label' => 'FRNÍ',                                      // FRNÍ
+        'public_pin_label' => 'PIN',                                // PIN
+        'private_pin_label' => 'PPIN',                               // PPIN
         'your_pin_warn' => '您的 PIN 是私人識別碼，請只分享給可信任的對象。', // Your PIN is a private identifier. Share only with trusted sources.
         'display_name' => '顯示名稱',                        // Display Name
         'change_name' => '更改名稱',                         // Change Name
@@ -425,6 +455,9 @@ $S = [
         'message_mute' => '訊息通知靜音',                  // Message notification mute
         'call_mute' => '通話通知靜音',                     // Call notification mute
         'friend_changes' => '好友已接受或已移除',       // Friend accepted or removed
+        'wall_posts' => '我塗鴉牆上的貼文',                                      // Posts on my wall
+        'wall_replies' => '塗鴉牆上對我的回覆',                                    // Replies to me on walls
+        'wall_mentions' => '塗鴉牆上的提及',                                   // Mentions on walls
         'direct_messages' => '私訊',                           // Direct Messages
         'server_mentions' => '提及',                           // Mentions
         'mention_mute_prompt' => '提及通知靜音',           // Mention notification mute
@@ -449,6 +482,10 @@ $S = [
         'vc_theatre_listeners' => '允許劇院聆聽者發起語音通話', // Allow Voice Chats from Theatre listeners
         'vc_groups' => '允許群組發起語音通話',         // Allow Voice Chats from groups
         'vc_strangers' => '允許陌生人發起語音通話',   // Allow Voice Chats from strangers
+        'wall_permissions' => '可在我塗鴉牆發文的對象',                                // Writers of My Wall
+        'wall_friends' => '好友',                                    // Friends
+        'wall_fof' => '好友的好友',                                        // Friends of friends
+        'wall_all' => '所有人',                                        // Everyone
         'chat_settings' => '聊天設定',                       // Chat Settings
         'split_text_prompt' => '分割過長的訊息',          // Split long messages
         'setting_apperance' => '在同一頁顯示所有設定', // Show all settings on one page
@@ -506,6 +543,9 @@ $S = [
         'friend_accept' => '您與 {name} 現在是好友了', // You are now friends with {name}
         'friend_remove' => '{name} 已將您移出好友',     // {name} removed you as a friend
         'mention' => '{name} 提到了您',                    // {name} mentioned you
+        'wall_post' => '{name} 在您的塗鴉牆上留言了',                                     // {name} wrote on your wall
+        'wall_reply' => '{name} 在塗鴉牆上回覆了您',                                    // {name} replied to you on a wall
+        'wall_mention' => '{name} 在塗鴉牆上提到了您',                                  // {name} mentioned you on a wall
         'server_invite' => '{name} 邀請您加入 {server}',  // {name} invited you to {server}
         'mark_read' => '標為已讀',                         // Mark as read
         'clear_all' => '全部清除',                         // Clear all
@@ -527,14 +567,14 @@ $S = [
         'error_pending' => '請求待處理',                    // Request pending
         'error_blocked' => '已封鎖',                          // Blocked
         'error_system' => '無法將系統加為好友',         // Cannot friend system
-        'error_other' => '嗯，沒有成功。請再次確認大小寫、拼字、空格和數字是否正確。', // Hm, didn't work. Double check that the capitalization, spelling, any spaces, and numbers are correct.
+        'error_other' => '嗯，沒有成功。請再次確認大小寫、拼字、空格和數字是否正確。', // Hm, didn't work. Double check that the capitalisation, spelling, any spaces, and numbers are correct.
     ],
 
     'hover_profile' => [
-        'settings' => '設定',                 // Settings
-        'set_status' => '設定狀態',         // Set Status
-        'view_profile' => '檢視個人檔案', // View Profile
-        'open_my_profile' => '開啟我的個人檔案',
+        'settings' => '設定',                          // Settings
+        'set_status' => '設定狀態',                  // Set Status
+        'view_profile' => '檢視個人檔案',          // View Profile
+        'open_my_profile' => '開啟我的個人檔案', // Open my profile
     ],
 
     'recent' => [
@@ -548,7 +588,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => '開啟個人檔案',                  // Open profile
-        'search_from' => '搜尋訊息',
+        'search_from' => '搜尋訊息',                         // Search messages
         'read_all' => '全部標為已讀',                      // Read all
         'silence' => '靜音',                                   // Silence
         'unsilence' => '取消靜音',                           // Unsilence
@@ -634,7 +674,7 @@ $S = [
     ],
 
     'errors' => [
-        'unauthorized' => '未經授權',         // Unauthorized
+        'unauthorized' => '未經授權',         // Unauthorised
         'invalid_pin' => 'PIN 無效',            // Invalid PIN
         'user_not_found' => '找不到使用者', // User not found
         'talk_not_found' => '找不到對話',    // Talk not found
@@ -644,9 +684,9 @@ $S = [
 
     'rules' => [
         'quote' => [
-            '1' => '「…」',
-            '2' => '『…』',
+            '1' => '「…」', // ‘…’
+            '2' => '『…』', // “…”
         ],
-        'apostrophe' => '',
+        'apostrophe' => '', // ’
     ],
 ];

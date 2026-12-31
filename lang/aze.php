@@ -3,7 +3,7 @@
 $S = [
     'app' => [
         'name' => 'Pırana', // Prono
-        'lang' => 'az',
+        'lang' => 'az',      // en-GB
     ],
 
     'nav' => [
@@ -49,7 +49,7 @@ $S = [
         'reset_title' => 'YENİ PAROL',                          // NEW PASS-WORD
         'reset_button' => 'Yadda Saxla və Daxil ol',            // Save & Log-in
         'reset_invalid' => 'Bu sıfırlama keçidi etibarsızdır və ya vaxtı keçib.', // This resetting link is void or has expired.
-        'reset_mail_subject' => 'Pırana — parol sıfırlama',   // Prono — pass-word reset
+        'reset_mail_subject' => 'Pırana — parol sıfırlama', // Prono — pass-word reset
         'reset_mail_intro' => 'Kimsə bu pırana hesabı üçün parolun sıfırlanmasını istədi.', // Someone asked to reset the pass-word for this pronal account.
         'reset_mail_cta' => 'Yeni parol təyin et',              // Set a new pass-word
         'reset_mail_ignore' => 'Əgər bu siz deyildinizsə, əhəmiyyət verməyin. Bu məktuba cavab verməyin.', // If this was not you, pay it no mind. Do not reply to this letter.
@@ -145,6 +145,11 @@ $S = [
         'confirm' => 'Təsdiqlə', // Confirm
     ],
 
+    'connection' => [
+        'connecting' => 'Qoşulur…', // Connecting...
+        'offline' => 'Şəbəkə bağlantısı məhduddur və ya əlçatan deyil.',    // Network connectivity limited or unavailable.
+    ],
+
     'call' => [
         'start' => 'Zəng',                                      // Call
         'incoming' => '{name} zəng edir',                       // Call from {name}
@@ -177,22 +182,35 @@ $S = [
         'menu_ptt' => 'Danışmaq üçün bas',                  // Push to talk
         'menu_sensitivity' => 'Giriş həssaslığı',           // Input sensitivity
         'menu_call_code' => 'Zəng kodu',                        // Call code
+        'menu_camera' => 'Kamera',                                     // Camera
+        'menu_front' => 'Ön',                                      // Front
+        'menu_back' => 'Arxa',                                       // Back
+        'menu_audio' => 'Audio',                                      // Audio
+        'menu_video' => 'Video',                                      // Video
+        'menu_stream' => 'Yayım',                                     // Stream
+        'menu_mirror' => 'Güzgü',                                     // Mirror
+        'menu_resolution' => 'Həllolma',                                 // Resolution
+        'menu_fps' => 'FPS',                                        // FPS
+        'menu_source' => 'Mənbə',                                     // Source
+        'menu_change_source' => 'Mənbəni dəyiş',                              // Change source
+        'menu_voice' => 'Səs',                                      // Voice
         'cap_screens' => 'Ekranlar',                             // Screens
         'cap_programs' => 'Proqramlar',                          // Programs
+        'cap_start' => 'Başlat',                                       // Start
     ],
 
     'activity' => [
-        'heading' => 'İndi aktiv',    // Now active
-        'elapsed' => 'keçdi',         // elapsed
-        'left' => 'qalıb',            // left
-        'paused' => 'Durdurulub.',     // Paused.
-        'playing' => 'Oynayır',       // Playing
-        'streaming' => 'Yayımlayır', // Streaming
-        'listening' => 'Dinləyir',    // Listening
-        'watching' => 'İzləyir',     // Watching
-        'competing' => 'Yarışır',   // Competing
-        'listening_to' => 'Dinləyir',
-        'competing_in' => 'Yarışır',
+        'heading' => 'İndi aktiv',     // Now active
+        'elapsed' => 'keçdi',          // elapsed
+        'left' => 'qalıb',             // left
+        'paused' => 'Durdurulub.',      // Paused.
+        'playing' => 'Oynayır',        // Playing
+        'streaming' => 'Yayımlayır',  // Streaming
+        'listening' => 'Dinləyir',     // Listening
+        'watching' => 'İzləyir',      // Watching
+        'competing' => 'Yarışır',    // Competing
+        'listening_to' => 'Dinləyir',  // Listening to
+        'competing_in' => 'Yarışır', // Competing in
     ],
 
     'chat' => [
@@ -219,11 +237,11 @@ $S = [
         'cut' => 'Kəs',                                         // Cut
         'paste' => 'Yapışdır',                                // Paste
         'copy_image' => 'Şəkli kopyala',                       // Copy image
-        'copy_frame' => 'Kadrı kopyala',
-        'copy_link' => 'Keçidi kopyala',
-        'open' => 'Aç',
-        'star' => 'Bəyənilənlərə əlavə et',
-        'unstar' => 'Bəyənilənlərdən sil',
+        'copy_frame' => 'Kadrı kopyala',                        // Copy frame
+        'copy_link' => 'Keçidi kopyala',                        // Copy link
+        'open' => 'Aç',                                         // Open
+        'star' => 'Bəyənilənlərə əlavə et',               // Add to liked
+        'unstar' => 'Bəyənilənlərdən sil',                  // Remove from liked
         'copied' => 'Kopyalandı',                               // Copied
         'morethan10items' => '10-dan çox fayl əlavə edə bilməzsiniz !', // You can not embed more than 10 files !
         'editing_message' => 'Mesaj redaktə edilir',            // Editing Message
@@ -231,7 +249,9 @@ $S = [
         'overlayupload' => 'Faylı əlavə etmək üçün sürükləməni dayandırın', // Stop dragging to embed the file
         'unknown' => 'Naməlum',                                 // Unknown
         'said' => 'dedi',                                        // said
-        'reply_said' => '{actor} dedi :',                        // {actor} said :
+        'reply_text' => '{actor} {time} vaxtında {quote} dedi.',
+        'reply_empty' => '{actor} {quote} dedi.',
+        'reply_preview' => '{author}: {quote}',
         'reply_media' => '{actor} tərəfindən {time} vaxtında göndərilən {kind}', // {actor}’s sent {kind} at {time}
         'reply_attachment' => '{actor} tərəfindən {time} vaxtında göndərilən qoşma', // {actor}’s sent attachment at {time}
         'reply_unavailable' => 'Orijinal mesaj əlçatan deyil', // Original message unavailable
@@ -303,6 +323,12 @@ $S = [
         'no_shared_friends' => 'Ortaq dost yoxdur',              // No shared friends
         'no_shared_servers' => 'Ortaq server yoxdur',            // No shared servers
         'no_shared_theatres' => 'Ortaq teatr yoxdur',            // No shared theatres
+        'pin_limit' => 'Sancaqlama limitinə çatdınız. Bu mesajı sancaqlamaq üçün ən köhnə sancağı silmək istəyirsiniz?',                                       // You have reached the pin limit. Would you like to remove the oldest pin to pin this message ?
+        'joined' => 'Qoşuldu:',                                          // Joined:
+        'friends_since' => 'Dostluq tarixi:',                                   // Friends since:
+        'go_to_message' => 'Mesaja keç',                                   // Go to message
+        'add_comment' => 'Şərh əlavə et',                                     // Add comment
+        'post' => 'Paylaş',                                            // Post
     ],
 
     'settings' => [
@@ -319,11 +345,12 @@ $S = [
         'preview_speaker' => 'Teatr natiqi',                     // Theatre speaker
         'preview_chat' => 'Söhbət mesajı',                    // Chat message
         'language' => 'Dil',                                     // Language
+        'dialect' => 'Ləhcə',                                         // Dialect
         'lang_auto' => 'Avtomatik',                              // Automatic
-        'seperator' => 'Ayırıcı',
-        'sex' => 'Cins',
-        'sex_female' => 'Q',
-        'sex_male' => 'K',
+        'seperator' => 'Ayırıcı',                             // Separator
+        'sex' => 'Cins',                                         // Sex
+        'sex_female' => 'Q',                                     // M
+        'sex_male' => 'K',                                       // K
         'dm' => 'Tünd Rejim',                                   // Dark Mode
         'appearance' => 'Görünüş',                           // Appearance
         'theme' => 'Mövzu',                                     // Theme
@@ -390,10 +417,13 @@ $S = [
         'pangram_7' => 'Bakıda yağışlı gecə Orxan mənzildən çıxıb vağzala tələsdi, jurnal aldı, fincanda qəhvə içdi və poçtu yoxlayaraq göy qatarla Şəkiyə üz tutdu.', // Waltz, bad nymph, for quick jigs vex.
         'pangram_8' => 'Cəfər müəllim şagirdlərə riyaziyyat kitabından çətin tapşırıq verib jurnala qiymət yazdı, Ülviyyə isə ağ lövhədə xoş bir cavab göstərdi.', // Bright vixens jump; dozy fowl quack.
         'pangram_9' => 'Fermer Cəmil sübh tezdən bağdakı yetişmiş üzümü dərib qonşusu Gülxanıma göndərdi, o isə çoxlu şirin povidlo və mürəbbə hazırlayıb jurnalçılara paylayacaq.', // Quick zephyrs blow, vexing daft Jim.
-        'pangram_10' => 'Dənizçi Elşən fırtınalı gecədə mayakın zəif işığını görüb qayığı ehtiyatla sahilə yönəltdi, paltarını qurudub jurnala xoş xəbər verdi.', // Mr. Jock, TV quiz PhD, bags few lynx.
+        'pangram_10' => 'Dənizçi Elşən fırtınalı gecədə mayakın zəif işığını görüb qayığı ehtiyatla sahilə yönəltdi, paltarını qurudub jurnala xoş xəbər verdi.', // Mr Jock, TV quiz PhD, bags few lynx.
         'rich_presence' => 'Zəngin mövcudluğa icazə verilsin?', // Allow rich presence?
         'close' => 'Bağla',                                     // Close
         'your_pin' => 'PIN-iniz',                                // Your PIN
+        'frni_label' => 'FRNÍ',                                      // FRNÍ
+        'public_pin_label' => 'PIN',                                // PIN
+        'private_pin_label' => 'PPIN',                               // PPIN
         'your_pin_warn' => 'PIN-iniz şəxsi identifikatordur. Yalnız etibarlı mənbələrlə paylaşın.', // Your PIN is a private identifier. Share only with trusted sources.
         'display_name' => 'Görünən Ad',                       // Display Name
         'change_name' => 'Adı Dəyiş',                         // Change Name
@@ -425,6 +455,9 @@ $S = [
         'message_mute' => 'Mesaj bildirişlərini səssizə al', // Message notification mute
         'call_mute' => 'Zəng bildirişlərini səssizə al',    // Call notification mute
         'friend_changes' => 'Dost qəbul edildi və ya silindi', // Friend accepted or removed
+        'wall_posts' => 'Divarımdakı paylaşımlar',                                      // Posts on my wall
+        'wall_replies' => 'Divarlarda mənə verilən cavablar',                                    // Replies to me on walls
+        'wall_mentions' => 'Divarlarda qeyd etmələr',                                   // Mentions on walls
         'direct_messages' => 'Birbaşa Mesajlar',                // Direct Messages
         'server_mentions' => 'Qeydlər',                         // Mentions
         'mention_mute_prompt' => 'Qeyd bildirişlərini səssizə al', // Mention notification mute
@@ -449,6 +482,10 @@ $S = [
         'vc_theatre_listeners' => 'Teatr dinləyicilərindən səsli söhbətlərə icazə ver', // Allow Voice Chats from Theatre listeners
         'vc_groups' => 'Qruplardan səsli söhbətlərə icazə ver', // Allow Voice Chats from groups
         'vc_strangers' => 'Yadlardan səsli söhbətlərə icazə ver', // Allow Voice Chats from strangers
+        'wall_permissions' => 'Divarıma yaza bilənlər',                                // Writers of My Wall
+        'wall_friends' => 'Dostlar',                                    // Friends
+        'wall_fof' => 'Dostların dostları',                                        // Friends of friends
+        'wall_all' => 'Hamı',                                        // Everyone
         'chat_settings' => 'Söhbət ayarları',                 // Chat Settings
         'split_text_prompt' => 'Uzun mesajları böl',           // Split long messages
         'setting_apperance' => 'Bütün ayarları bir səhifədə göstər', // Show all settings on one page
@@ -506,6 +543,9 @@ $S = [
         'friend_accept' => 'İndi {name} ilə dostsunuz',        // You are now friends with {name}
         'friend_remove' => '{name} sizi dostluqdan çıxardı',  // {name} removed you as a friend
         'mention' => '{name} sizi qeyd etdi',                    // {name} mentioned you
+        'wall_post' => '{name} divarınıza yazdı',                                       // {name} wrote on your wall
+        'wall_reply' => '{name} bir divarda sizə cavab verdi',                                      // {name} replied to you on a wall
+        'wall_mention' => '{name} bir divarda sizi qeyd etdi',                                    // {name} mentioned you on a wall
         'server_invite' => '{name} sizi {server} serverinə dəvət etdi', // {name} invited you to {server}
         'mark_read' => 'Oxunmuş kimi qeyd et',                  // Mark as read
         'clear_all' => 'Hamısını təmizlə',                  // Clear all
@@ -527,14 +567,14 @@ $S = [
         'error_pending' => 'Sorğu gözləyir',                  // Request pending
         'error_blocked' => 'Bloklandı',                         // Blocked
         'error_system' => 'Sistemi dost kimi əlavə etmək olmaz', // Cannot friend system
-        'error_other' => 'Hmm, alınmadı. Böyük-kiçik hərflərin, yazılışın, boşluqların və rəqəmlərin düzgün olduğunu bir daha yoxlayın.', // Hm, didn't work. Double check that the capitalization, spelling, any spaces, and numbers are correct.
+        'error_other' => 'Hmm, alınmadı. Böyük-kiçik hərflərin, yazılışın, boşluqların və rəqəmlərin düzgün olduğunu bir daha yoxlayın.', // Hm, didn't work. Double check that the capitalisation, spelling, any spaces, and numbers are correct.
     ],
 
     'hover_profile' => [
-        'settings' => 'Tənzimləmələr',  // Settings
-        'set_status' => 'Status Təyin Et', // Set Status
-        'view_profile' => 'Profilə Bax',   // View Profile
-        'open_my_profile' => 'Profilini aç',
+        'settings' => 'Tənzimləmələr',    // Settings
+        'set_status' => 'Status Təyin Et',   // Set Status
+        'view_profile' => 'Profilə Bax',     // View Profile
+        'open_my_profile' => 'Profilini aç', // Open my profile
     ],
 
     'recent' => [
@@ -548,7 +588,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Profili aç',                         // Open profile
-        'search_from' => 'Mesajları axtar',
+        'search_from' => 'Mesajları axtar',                     // Search messages
         'read_all' => 'Hamısını oxu',                         // Read all
         'silence' => 'Səssizləşdir',                          // Silence
         'unsilence' => 'Səsi aç',                              // Unsilence
@@ -634,7 +674,7 @@ $S = [
     ],
 
     'errors' => [
-        'unauthorized' => 'İcazəsiz',                  // Unauthorized
+        'unauthorized' => 'İcazəsiz',                  // Unauthorised
         'invalid_pin' => 'Yanlış PIN',                 // Invalid PIN
         'user_not_found' => 'İstifadəçi tapılmadı', // User not found
         'talk_not_found' => 'Söhbət tapılmadı',      // Talk not found
@@ -643,70 +683,105 @@ $S = [
     ],
 
     'suffix' => [
-        'ACC' => '-(y)I',
-        'DAT' => '-(y)A',
-        'LOC' => '-DA',
-        'ABL' => '-DAn',
-        'GEN' => '-(n)In',
-        'INS' => '-(y)lA',
-        'PSS3S' => '-(s)I',
-        'PL' => '-lAr',
-        'PSS3S.ACC' => '-(s)InI',
-        'LGSPEC1' => '-[I]ncI',
+        'ACC' => '-(y)I', // (not in base English)
+        'DAT' => '-(y)A', // (not in base English)
+        'LOC' => '-DA', // (not in base English)
+        'ABL' => '-DAn', // (not in base English)
+        'GEN' => '-(n)In', // (not in base English)
+        'INS' => '-(y)lA', // (not in base English)
+        'PSS3S' => '-(s)I', // (not in base English)
+        'PL' => '-lAr', // (not in base English)
+        'PSS3S.ACC' => '-(s)InI', // (not in base English)
+        'LGSPEC1' => '-[I]ncI', // (not in base English)
     ],
 
     'sound' => [
         'vowel' => [
-            'a' => ['I' => 'ı', 'A' => 'a'],
-            'ı' => ['I' => 'ı', 'A' => 'a'],
-            'o' => ['I' => 'u', 'A' => 'a'],
-            'u' => ['I' => 'u', 'A' => 'a'],
-            'e' => ['I' => 'i', 'A' => 'ə'],
-            'ə' => ['I' => 'i', 'A' => 'ə'],
-            'i' => ['I' => 'i', 'A' => 'ə'],
-            'ö' => ['I' => 'ü', 'A' => 'ə'],
-            'ü' => ['I' => 'ü', 'A' => 'ə'],
+            'a' => [
+                'I' => 'ı', // (not in base English)
+                'A' => 'a', // (not in base English)
+            ],
+            'ı' => [
+                'I' => 'ı', // (not in base English)
+                'A' => 'a', // (not in base English)
+            ],
+            'o' => [
+                'I' => 'u', // (not in base English)
+                'A' => 'a', // (not in base English)
+            ],
+            'u' => [
+                'I' => 'u', // (not in base English)
+                'A' => 'a', // (not in base English)
+            ],
+            'e' => [
+                'I' => 'i', // (not in base English)
+                'A' => 'ə', // (not in base English)
+            ],
+            'ə' => [
+                'I' => 'i', // (not in base English)
+                'A' => 'ə', // (not in base English)
+            ],
+            'i' => [
+                'I' => 'i', // (not in base English)
+                'A' => 'ə', // (not in base English)
+            ],
+            'ö' => [
+                'I' => 'ü', // (not in base English)
+                'A' => 'ə', // (not in base English)
+            ],
+            'ü' => [
+                'I' => 'ü', // (not in base English)
+                'A' => 'ə', // (not in base English)
+            ],
         ],
-        'hard' => 'çfhkpqsştx',
-        'D' => ['hard' => 'd', 'other' => 'd'],
-        'capital' => ['I' => 'ı', 'İ' => 'i'],
-        'unread' => 'ə',
-        'letter' => ['other' => 'ə'],
+        'hard' => 'çfhkpqsştx', // (not in base English)
+        'D' => [
+            'hard' => 'd', // (not in base English)
+            'other' => 'd', // (not in base English)
+        ],
+        'capital' => [
+            'I' => 'ı', // (not in base English)
+            'İ' => 'i', // (not in base English)
+        ],
+        'unread' => 'ə', // (not in base English)
+        'letter' => [
+            'other' => 'ə', // (not in base English)
+        ],
         'number' => [
-            '0' => 'sıfır',
-            '1' => 'bir',
-            '2' => 'iki',
-            '3' => 'üç',
-            '4' => 'dörd',
-            '5' => 'beş',
-            '6' => 'altı',
-            '7' => 'yeddi',
-            '8' => 'səkkiz',
-            '9' => 'doqquz',
-            '10' => 'on',
-            '20' => 'iyirmi',
-            '30' => 'otuz',
-            '40' => 'qırx',
-            '50' => 'əlli',
-            '60' => 'altmış',
-            '70' => 'yetmiş',
-            '80' => 'səksən',
-            '90' => 'doxsan',
-            '100' => 'yüz',
-            '1000' => 'min',
-            '1000000' => 'milyon',
-            '1000000000' => 'milyard',
-            '1000000000000' => 'trilyon',
-            '1000000000000000' => 'kvadrilyon',
-            '1000000000000000000' => 'kvintilyon',
+            '0' => 'sıfır', // (not in base English)
+            '1' => 'bir', // (not in base English)
+            '2' => 'iki', // (not in base English)
+            '3' => 'üç', // (not in base English)
+            '4' => 'dörd', // (not in base English)
+            '5' => 'beş', // (not in base English)
+            '6' => 'altı', // (not in base English)
+            '7' => 'yeddi', // (not in base English)
+            '8' => 'səkkiz', // (not in base English)
+            '9' => 'doqquz', // (not in base English)
+            '10' => 'on', // (not in base English)
+            '20' => 'iyirmi', // (not in base English)
+            '30' => 'otuz', // (not in base English)
+            '40' => 'qırx', // (not in base English)
+            '50' => 'əlli', // (not in base English)
+            '60' => 'altmış', // (not in base English)
+            '70' => 'yetmiş', // (not in base English)
+            '80' => 'səksən', // (not in base English)
+            '90' => 'doxsan', // (not in base English)
+            '100' => 'yüz', // (not in base English)
+            '1000' => 'min', // (not in base English)
+            '1000000' => 'milyon', // (not in base English)
+            '1000000000' => 'milyard', // (not in base English)
+            '1000000000000' => 'trilyon', // (not in base English)
+            '1000000000000000' => 'kvadrilyon', // (not in base English)
+            '1000000000000000000' => 'kvintilyon', // (not in base English)
         ],
     ],
 
     'rules' => [
         'quote' => [
-            '1' => '«…»',
-            '2' => '“…”',
+            '1' => '«…»',   // ‘…’
+            '2' => '“…”', // “…”
         ],
-        'apostrophe' => '’',
+        'apostrophe' => '’', // ’
     ],
 ];

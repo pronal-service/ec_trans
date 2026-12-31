@@ -3,7 +3,7 @@
 $S = [
     'app' => [
         'name' => 'פרונו', // Prono
-        'lang' => 'he',
+        'lang' => 'he',         // en-GB
     ],
 
     'nav' => [
@@ -84,7 +84,7 @@ $S = [
         'count' => '{חבר.N@friends} ({count})',               // Friends ({count})
         'empty' => 'אין חברים עדיין',               // No friends yet
         'add_button' => 'הוספת {חבר.N@target}',          // Add Friend
-        'status_friends' => '{חבר.N@pair}',                // Friends
+        'status_friends' => '{חבר.N@pair}',                   // Friends
         'status_pending' => 'ממתין',                        // Pending
         'status_declined' => 'נדחה',                         // Declined
         'status_blocked' => '{חסום.ADJ@blocked}',            // Blocked
@@ -145,6 +145,11 @@ $S = [
         'confirm' => 'אישור', // Confirm
     ],
 
+    'connection' => [
+        'connecting' => 'מתחבר…', // Connecting...
+        'offline' => 'קישוריות הרשת מוגבלת או אינה זמינה.',    // Network connectivity limited or unavailable.
+    ],
+
     'call' => [
         'start' => 'שיחה',                                   // Call
         'incoming' => 'שיחה מ־{name}',                     // Call from {name}
@@ -177,22 +182,35 @@ $S = [
         'menu_ptt' => 'לחיצה לדיבור',                 // Push to talk
         'menu_sensitivity' => 'רגישות קלט',             // Input sensitivity
         'menu_call_code' => 'קוד שיחה',                   // Call code
+        'menu_camera' => 'מצלמה',                                     // Camera
+        'menu_front' => 'קדמית',                                      // Front
+        'menu_back' => 'אחורית',                                       // Back
+        'menu_audio' => 'שמע',                                      // Audio
+        'menu_video' => 'וידאו',                                      // Video
+        'menu_stream' => 'שידור',                                     // Stream
+        'menu_mirror' => 'מראה',                                     // Mirror
+        'menu_resolution' => 'רזולוציה',                                 // Resolution
+        'menu_fps' => 'FPS',                                        // FPS
+        'menu_source' => 'מקור',                                     // Source
+        'menu_change_source' => 'החלפת מקור',                              // Change source
+        'menu_voice' => 'קול',                                      // Voice
         'cap_screens' => 'מסכים',                           // Screens
         'cap_programs' => 'תוכנות',                        // Programs
+        'cap_start' => 'התחלה',                                       // Start
     ],
 
     'activity' => [
-        'heading' => '{פעיל@name} עכשיו', // Now active
-        'elapsed' => 'חלפו',            // elapsed
-        'left' => 'נותרו',             // left
-        'paused' => 'מושהה.',          // Paused.
-        'playing' => '{משחק.V@name}',            // Playing
-        'streaming' => '{משדר.V@name}',          // Streaming
-        'listening' => '{מאזין.V@name}',        // Listening
-        'watching' => 'צופה',           // Watching
-        'competing' => 'מתחרה',        // Competing
-        'listening_to' => '{מאזין.V@name} ל־',
-        'competing_in' => 'מתחרה ב־',
+        'heading' => '{פעיל@name} עכשיו',    // Now active
+        'elapsed' => 'חלפו',                      // elapsed
+        'left' => 'נותרו',                       // left
+        'paused' => 'מושהה.',                    // Paused.
+        'playing' => '{משחק.V@name}',             // Playing
+        'streaming' => '{משדר.V@name}',           // Streaming
+        'listening' => '{מאזין.V@name}',         // Listening
+        'watching' => 'צופה',                     // Watching
+        'competing' => 'מתחרה',                  // Competing
+        'listening_to' => '{מאזין.V@name} ל־', // Listening to
+        'competing_in' => 'מתחרה ב־',          // Competing in
     ],
 
     'chat' => [
@@ -204,8 +222,8 @@ $S = [
         'edited' => '(נערך)',                                // (edited)
         'untrusten_media' => 'מדיה לא מהימנה — {לחץ.V.IMP@you} לטעינה', // Untrusted media — click to load
         'untrusten_media_confirm' => '{בטוח.ADJ@you}? הפעולה טוענת את המדיה ישירות מהמקור שלה, והוא יראה את כתובת ה־IP שלך.', // Are you sure? This loads the media straight from its source, which will see your IP address.
-        'is_typing' => '{מקליד.V@actor}…',                          // is typing...
-        'are_typing' => '{מקליד.V@typers}…',                     // are typing...
+        'is_typing' => '{מקליד.V@actor}…',                // is typing...
+        'are_typing' => '{מקליד.V@typers}…',              // are typing...
         'replying_to' => '{משיב.V.PRS@you} ל־',            // Replying to
         'like' => 'לייק',                                    // Like
         'paste_too_long_as_file' => 'ההודעה הזאת ארוכה מדי לצ׳אט. לשלוח אותה כקובץ במקום?', // This message is too long for chat. Would you like to send it as a file instead ?
@@ -219,11 +237,11 @@ $S = [
         'cut' => 'גזירה',                                   // Cut
         'paste' => 'הדבקה',                                 // Paste
         'copy_image' => 'העתקת תמונה',                 // Copy image
-        'copy_frame' => 'העתקת פריים',
-        'copy_link' => 'העתקת קישור',
-        'open' => 'פתיחה',
-        'star' => 'הוספה לאהובים',
-        'unstar' => 'הסרה מהאהובים',
+        'copy_frame' => 'העתקת פריים',                 // Copy frame
+        'copy_link' => 'העתקת קישור',                  // Copy link
+        'open' => 'פתיחה',                                  // Open
+        'star' => 'הוספה לאהובים',                   // Add to liked
+        'unstar' => 'הסרה מהאהובים',                 // Remove from liked
         'copied' => 'הועתק',                                // Copied
         'morethan10items' => 'אי אפשר להטמיע יותר מ־10 קבצים!', // You can not embed more than 10 files !
         'editing_message' => 'עריכת הודעה',            // Editing Message
@@ -231,7 +249,9 @@ $S = [
         'overlayupload' => '{הפסק.V.IMP@you} לגרור כדי להטמיע את הקובץ', // Stop dragging to embed the file
         'unknown' => 'לא ידוע',                            // Unknown
         'said' => 'אמר',                                      // said
-        'reply_said' => '{actor} {אמר.V.PST@actor}:',         // {actor} said :
+        'reply_text' => '{actor} {אמר.V.PST@actor} ב־{time}: {quote}',
+        'reply_empty' => '{actor} {אמר.V.PST@actor}: {quote}',
+        'reply_preview' => '{author}: {quote}',
         'reply_media' => '{kind} {ששלח.V.PST@actor} {actor} ב־{time}', // {actor}’s sent {kind} at {time}
         'reply_attachment' => 'קובץ מצורף {ששלח.V.PST@actor} {actor} ב־{time}', // {actor}’s sent attachment at {time}
         'reply_unavailable' => 'ההודעה המקורית אינה זמינה', // Original message unavailable
@@ -303,6 +323,12 @@ $S = [
         'no_shared_friends' => 'אין חברים משותפים', // No shared friends
         'no_shared_servers' => 'אין שרתים משותפים', // No shared servers
         'no_shared_theatres' => 'אין תיאטראות משותפים', // No shared theatres
+        'pin_limit' => 'הגעת למגבלת ההצמדות. להסיר את ההודעה המוצמדת הישנה ביותר כדי להצמיד הודעה זו?',                                       // You have reached the pin limit. Would you like to remove the oldest pin to pin this message ?
+        'joined' => 'הצטרף:',                                          // Joined:
+        'friends_since' => 'חברים מאז:',                                   // Friends since:
+        'go_to_message' => 'מעבר להודעה',                                   // Go to message
+        'add_comment' => 'הוספת תגובה',                                     // Add comment
+        'post' => 'פרסום',                                            // Post
     ],
 
     'settings' => [
@@ -319,11 +345,12 @@ $S = [
         'preview_speaker' => '{דובר.N@you} בתיאטרון', // Theatre speaker
         'preview_chat' => 'הודעת צ׳אט',                 // Chat message
         'language' => 'שפה',                                  // Language
+        'dialect' => 'ניב',                                         // Dialect
         'lang_auto' => 'אוטומטי',                         // Automatic
-        'seperator' => 'מפריד',
-        'sex' => 'מין',
-        'sex_female' => 'נ',
-        'sex_male' => 'ז',
+        'seperator' => 'מפריד',                             // Separator
+        'sex' => 'מין',                                       // Sex
+        'sex_female' => 'נ',                                    // M
+        'sex_male' => 'ז',                                      // K
         'dm' => 'מצב כהה',                                 // Dark Mode
         'appearance' => 'מראה',                              // Appearance
         'theme' => 'ערכת נושא',                          // Theme
@@ -390,10 +417,13 @@ $S = [
         'pangram_7' => 'הס לך שפן אחד! וטעמת גזר בקיץ?', // Waltz, bad nymph, for quick jigs vex.
         'pangram_8' => 'איך טס גד הזקן, עם כץ מפצ״ר, לשתף בנוח.', // Bright vixens jump; dozy fowl quack.
         'pangram_9' => 'איך נטוס עם גד כץ, הזקן שמוחלף בצרפת?', // Quick zephyrs blow, vexing daft Jim.
-        'pangram_10' => 'פגז מחק את העצל שבכורדיסטן.', // Mr. Jock, TV quiz PhD, bags few lynx.
+        'pangram_10' => 'פגז מחק את העצל שבכורדיסטן.', // Mr Jock, TV quiz PhD, bags few lynx.
         'rich_presence' => 'לאפשר נוכחות עשירה?', // Allow rich presence?
         'close' => 'סגירה',                                 // Close
         'your_pin' => 'ה־PIN שלך',                          // Your PIN
+        'frni_label' => 'FRNÍ',                                      // FRNÍ
+        'public_pin_label' => 'PIN',                                // PIN
+        'private_pin_label' => 'PPIN',                               // PPIN
         'your_pin_warn' => 'ה־PIN שלך הוא מזהה פרטי. {שתף.V.IMP@you} אותו רק עם גורמים מהימנים.', // Your PIN is a private identifier. Share only with trusted sources.
         'display_name' => 'שם תצוגה',                     // Display Name
         'change_name' => 'שינוי שם',                      // Change Name
@@ -425,6 +455,9 @@ $S = [
         'message_mute' => 'השתקת התראות הודעות', // Message notification mute
         'call_mute' => 'השתקת התראות שיחות',     // Call notification mute
         'friend_changes' => 'חבר אושר או הוסר',     // Friend accepted or removed
+        'wall_posts' => 'פוסטים על הקיר שלי',                                      // Posts on my wall
+        'wall_replies' => 'תגובות אליי על קירות',                                    // Replies to me on walls
+        'wall_mentions' => 'אזכורים על קירות',                                   // Mentions on walls
         'direct_messages' => 'הודעות ישירות',        // Direct Messages
         'server_mentions' => 'אזכורים',                   // Mentions
         'mention_mute_prompt' => 'השתקת התראות אזכורים', // Mention notification mute
@@ -449,6 +482,10 @@ $S = [
         'vc_theatre_listeners' => 'לאפשר שיחות קוליות ממאזיני תיאטרון', // Allow Voice Chats from Theatre listeners
         'vc_groups' => 'לאפשר שיחות קוליות מקבוצות', // Allow Voice Chats from groups
         'vc_strangers' => 'לאפשר שיחות קוליות מזרים', // Allow Voice Chats from strangers
+        'wall_permissions' => 'כותבים על הקיר שלי',                                // Writers of My Wall
+        'wall_friends' => '{חבר.N@friends}',                                    // Friends
+        'wall_fof' => 'חברים של {חבר.N@friends}',                                        // Friends of friends
+        'wall_all' => 'כולם',                                        // Everyone
         'chat_settings' => 'הגדרות צ׳אט',              // Chat Settings
         'split_text_prompt' => 'פיצול הודעות ארוכות', // Split long messages
         'setting_apperance' => 'הצגת כל ההגדרות בדף אחד', // Show all settings on one page
@@ -492,10 +529,10 @@ $S = [
     ],
 
     'status' => [
-        'online' => '{מקוון@name}',                // Online
-        'away' => 'לא {נמצא@name}',               // Away
+        'online' => '{מקוון@name}',         // Online
+        'away' => 'לא {נמצא@name}',        // Away
         'dnd' => 'נא לא להפריע',       // Do Not Disturb
-        'offline' => 'לא {מקוון@name}',          // Offline
+        'offline' => 'לא {מקוון@name}',   // Offline
         'set_status' => 'הגדרת סטטוס', // Set Status
     ],
 
@@ -506,6 +543,9 @@ $S = [
         'friend_accept' => '{אתה.PRO@you} עכשיו {חבר.N@you} של {name}', // You are now friends with {name}
         'friend_remove' => '{name} {הסיר.V.PST@name} אותך מרשימת החברים', // {name} removed you as a friend
         'mention' => '{name} {הזכיר.V.PST@name} אותך',  // {name} mentioned you
+        'wall_post' => '{name} {כתב.V.PST@name} על הקיר שלך',                                       // {name} wrote on your wall
+        'wall_reply' => '{name} {הגיב.V.PST@name} לך על קיר',                                      // {name} replied to you on a wall
+        'wall_mention' => '{name} {הזכיר.V.PST@name} אותך על קיר',                                    // {name} mentioned you on a wall
         'server_invite' => '{name} {הזמין.V.PST@name} אותך אל {server}', // {name} invited you to {server}
         'mark_read' => 'סימון כנקרא',                  // Mark as read
         'clear_all' => 'ניקוי הכול',                    // Clear all
@@ -523,18 +563,18 @@ $S = [
         'error_not_found' => 'המשתמש לא נמצא',       // User not found
         'error_invalid_format' => '{השתמש.V.IMP@you} בתבנית: username#1234', // Use format: username#1234
         'error_self' => 'אי אפשר להוסיף את עצמך', // Cannot add yourself
-        'error_already_friends' => 'כבר {חבר.N@pair}',          // Already friends
+        'error_already_friends' => 'כבר {חבר.N@pair}',     // Already friends
         'error_pending' => 'הבקשה ממתינה',            // Request pending
         'error_blocked' => 'חסום',                           // Blocked
         'error_system' => 'אי אפשר להוסיף את המערכת לחברים', // Cannot friend system
-        'error_other' => 'המממ, זה לא עבד. {בדוק.V.IMP@you} שוב שהאותיות הגדולות והקטנות, האיות, הרווחים והמספרים נכונים.', // Hm, didn't work. Double check that the capitalization, spelling, any spaces, and numbers are correct.
+        'error_other' => 'המממ, זה לא עבד. {בדוק.V.IMP@you} שוב שהאותיות הגדולות והקטנות, האיות, הרווחים והמספרים נכונים.', // Hm, didn't work. Double check that the capitalisation, spelling, any spaces, and numbers are correct.
     ],
 
     'hover_profile' => [
-        'settings' => 'הגדרות',                // Settings
-        'set_status' => 'הגדרת סטטוס',     // Set Status
-        'view_profile' => 'הצגת הפרופיל', // View Profile
-        'open_my_profile' => 'פתיחת הפרופיל שלי',
+        'settings' => 'הגדרות',                            // Settings
+        'set_status' => 'הגדרת סטטוס',                 // Set Status
+        'view_profile' => 'הצגת הפרופיל',             // View Profile
+        'open_my_profile' => 'פתיחת הפרופיל שלי', // Open my profile
     ],
 
     'recent' => [
@@ -548,7 +588,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'פתיחת הפרופיל',           // Open profile
-        'search_from' => 'חיפוש הודעות',
+        'search_from' => 'חיפוש הודעות',              // Search messages
         'read_all' => 'סימון הכול כנקרא',          // Read all
         'silence' => 'השתקה',                               // Silence
         'unsilence' => 'ביטול השתקה',                  // Unsilence
@@ -634,7 +674,7 @@ $S = [
     ],
 
     'errors' => [
-        'unauthorized' => 'אין הרשאה',            // Unauthorized
+        'unauthorized' => 'אין הרשאה',            // Unauthorised
         'invalid_pin' => 'PIN לא תקין',             // Invalid PIN
         'user_not_found' => 'המשתמש לא נמצא', // User not found
         'talk_not_found' => 'השיחה לא נמצאה', // Talk not found
@@ -644,14 +684,14 @@ $S = [
 
     'rules' => [
         'gender' => 'MASC', // (not in base English)
-        'SG' => 'n = 1',    // n = 1
+        'SG' => 'n = 1',      // n = 1
         'DU' => 'n = 2', // (not in base English)
-        'PL' => '',         // 
+        'PL' => '',           // 
         'quote' => [
-            '1' => '„…”',
-            '2' => '‚…’',
+            '1' => '„…”', // ‘…’
+            '2' => '‚…’', // “…”
         ],
-        'apostrophe' => '׳',
+        'apostrophe' => '׳', // ’
     ],
 
     'forms' => [
@@ -756,6 +796,10 @@ $S = [
         'הסיר.V.PST.FEM.SG' => 'הסירה', // (not in base English)
         'הזכיר.V.PST.MASC.SG' => 'הזכיר', // (not in base English)
         'הזכיר.V.PST.FEM.SG' => 'הזכירה', // (not in base English)
+        'כתב.V.PST.MASC.SG' => 'כתב', // (not in base English)
+        'כתב.V.PST.FEM.SG' => 'כתבה', // (not in base English)
+        'הגיב.V.PST.MASC.SG' => 'הגיב', // (not in base English)
+        'הגיב.V.PST.FEM.SG' => 'הגיבה', // (not in base English)
         'הזמין.V.PST.MASC.SG' => 'הזמין', // (not in base English)
         'הזמין.V.PST.FEM.SG' => 'הזמינה', // (not in base English)
         'הוסיף.V.PST.MASC.SG' => 'הוסיף', // (not in base English)
@@ -784,25 +828,25 @@ $S = [
         'חסום.ADJ.FEM.PL' => 'חסומה', // (not in base English)
         'חבר_משותף.N.MASC.PL' => 'חברים משותפים', // (not in base English)
         'חבר_משותף.N.FEM.PL' => 'חברות משותפות', // (not in base English)
-        'מקוון.MASC.SG' => 'מקוון',
-        'מקוון.FEM.SG' => 'מקוונת',
-        'נמצא.MASC.SG' => 'נמצא',
-        'נמצא.FEM.SG' => 'נמצאת',
-        'פעיל.MASC.SG' => 'פעיל',
-        'פעיל.FEM.SG' => 'פעילה',
-        'מקליד.V.MASC.SG' => 'מקליד',
-        'מקליד.V.FEM.SG' => 'מקלידה',
-        'משחק.V.MASC.SG' => 'משחק',
-        'משחק.V.FEM.SG' => 'משחקת',
-        'משדר.V.MASC.SG' => 'משדר',
-        'משדר.V.FEM.SG' => 'משדרת',
-        'מאזין.V.MASC.SG' => 'מאזין',
-        'מאזין.V.FEM.SG' => 'מאזינה',
-        'הם.PRON.MASC.PL' => 'הם',
-        'הם.PRON.FEM.PL' => 'הן',
-        'זה_את_זה.MASC.PL' => 'זה את זה',
-        'זה_את_זה.FEM.PL' => 'זו את זו',
-        'מקליד.V.MASC.PL' => 'מקלידים',
-        'מקליד.V.FEM.PL' => 'מקלידות',
+        'מקוון.MASC.SG' => 'מקוון', // (not in base English)
+        'מקוון.FEM.SG' => 'מקוונת', // (not in base English)
+        'נמצא.MASC.SG' => 'נמצא', // (not in base English)
+        'נמצא.FEM.SG' => 'נמצאת', // (not in base English)
+        'פעיל.MASC.SG' => 'פעיל', // (not in base English)
+        'פעיל.FEM.SG' => 'פעילה', // (not in base English)
+        'מקליד.V.MASC.SG' => 'מקליד', // (not in base English)
+        'מקליד.V.FEM.SG' => 'מקלידה', // (not in base English)
+        'משחק.V.MASC.SG' => 'משחק', // (not in base English)
+        'משחק.V.FEM.SG' => 'משחקת', // (not in base English)
+        'משדר.V.MASC.SG' => 'משדר', // (not in base English)
+        'משדר.V.FEM.SG' => 'משדרת', // (not in base English)
+        'מאזין.V.MASC.SG' => 'מאזין', // (not in base English)
+        'מאזין.V.FEM.SG' => 'מאזינה', // (not in base English)
+        'הם.PRON.MASC.PL' => 'הם', // (not in base English)
+        'הם.PRON.FEM.PL' => 'הן', // (not in base English)
+        'זה_את_זה.MASC.PL' => 'זה את זה', // (not in base English)
+        'זה_את_זה.FEM.PL' => 'זו את זו', // (not in base English)
+        'מקליד.V.MASC.PL' => 'מקלידים', // (not in base English)
+        'מקליד.V.FEM.PL' => 'מקלידות', // (not in base English)
     ],
 ];

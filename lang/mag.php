@@ -3,7 +3,7 @@
 $S = [
     'app' => [
         'name' => 'Prono', // Prono
-        'lang' => 'hu',
+        'lang' => 'hu',    // en-GB
     ],
 
     'nav' => [
@@ -145,6 +145,11 @@ $S = [
         'confirm' => 'Megerősítés', // Confirm
     ],
 
+    'connection' => [
+        'connecting' => 'Csatlakozás…', // Connecting...
+        'offline' => 'A hálózati kapcsolat korlátozott vagy nem elérhető.',    // Network connectivity limited or unavailable.
+    ],
+
     'call' => [
         'start' => 'Hívás',                                    // Call
         'incoming' => 'Hívás tőle: {name}',                   // Call from {name}
@@ -177,8 +182,21 @@ $S = [
         'menu_ptt' => 'Nyomd meg a beszédhez',                  // Push to talk
         'menu_sensitivity' => 'Bemeneti érzékenység',         // Input sensitivity
         'menu_call_code' => 'Hívás kódja',                    // Call code
+        'menu_camera' => 'Kamera',                                     // Camera
+        'menu_front' => 'Elülső',                                      // Front
+        'menu_back' => 'Hátsó',                                       // Back
+        'menu_audio' => 'Hang',                                      // Audio
+        'menu_video' => 'Videó',                                      // Video
+        'menu_stream' => 'Stream',                                     // Stream
+        'menu_mirror' => 'Tükrözés',                                     // Mirror
+        'menu_resolution' => 'Felbontás',                                 // Resolution
+        'menu_fps' => 'FPS',                                        // FPS
+        'menu_source' => 'Forrás',                                     // Source
+        'menu_change_source' => 'Forrás módosítása',                              // Change source
+        'menu_voice' => 'Beszédhang',                                      // Voice
         'cap_screens' => 'Képernyők',                          // Screens
         'cap_programs' => 'Programok',                           // Programs
+        'cap_start' => 'Indítás',                                       // Start
     ],
 
     'activity' => [
@@ -191,8 +209,8 @@ $S = [
         'listening' => 'Hallgat',      // Listening
         'watching' => 'Néz',          // Watching
         'competing' => 'Versenyez',    // Competing
-        'listening_to' => 'Hallgat',
-        'competing_in' => 'Versenyez',
+        'listening_to' => 'Hallgat',   // Listening to
+        'competing_in' => 'Versenyez', // Competing in
     ],
 
     'chat' => [
@@ -219,11 +237,11 @@ $S = [
         'cut' => 'Kivágás',                                    // Cut
         'paste' => 'Beillesztés',                               // Paste
         'copy_image' => 'Kép másolása',                       // Copy image
-        'copy_frame' => 'Képkocka másolása',
-        'copy_link' => 'Hivatkozás másolása',
-        'open' => 'Megnyitás',
-        'star' => 'Hozzáadás a kedveltekhez',
-        'unstar' => 'Eltávolítás a kedveltekből',
+        'copy_frame' => 'Képkocka másolása',                  // Copy frame
+        'copy_link' => 'Hivatkozás másolása',                 // Copy link
+        'open' => 'Megnyitás',                                  // Open
+        'star' => 'Hozzáadás a kedveltekhez',                  // Add to liked
+        'unstar' => 'Eltávolítás a kedveltekből',            // Remove from liked
         'copied' => 'Másolva',                                  // Copied
         'morethan10items' => 'Legfeljebb 10 fájlt ágyazhatsz be!', // You can not embed more than 10 files !
         'editing_message' => 'Üzenet szerkesztése',            // Editing Message
@@ -231,7 +249,9 @@ $S = [
         'overlayupload' => 'Hagyd abba a húzást a fájl beágyazásához', // Stop dragging to embed the file
         'unknown' => 'Ismeretlen',                               // Unknown
         'said' => 'azt mondta',                                  // said
-        'reply_said' => '{actor} azt mondta:',                   // {actor} said :
+        'reply_text' => '{actor} {time} időpontban ezt mondta: {quote}',
+        'reply_empty' => '{actor} ezt mondta: {quote}',
+        'reply_preview' => '{author}: {quote}',
         'reply_media' => '{actor} által {time} időpontban küldött {kind}', // {actor}’s sent {kind} at {time}
         'reply_attachment' => '{actor} által {time} időpontban küldött melléklet', // {actor}’s sent attachment at {time}
         'reply_unavailable' => 'Az eredeti üzenet nem érhető el', // Original message unavailable
@@ -303,6 +323,12 @@ $S = [
         'no_shared_friends' => 'Nincsenek közös barátok',     // No shared friends
         'no_shared_servers' => 'Nincsenek közös szerverek',    // No shared servers
         'no_shared_theatres' => 'Nincsenek közös színházak', // No shared theatres
+        'pin_limit' => 'Elérted a rögzített üzenetek korlátját. Eltávolítod a legrégebbit, hogy ezt az üzenetet rögzíthesd?',                                       // You have reached the pin limit. Would you like to remove the oldest pin to pin this message ?
+        'joined' => 'Csatlakozott:',                                          // Joined:
+        'friends_since' => 'Barátok mióta:',                                   // Friends since:
+        'go_to_message' => 'Ugrás az üzenethez',                                   // Go to message
+        'add_comment' => 'Hozzászólás írása',                                     // Add comment
+        'post' => 'Közzététel',                                            // Post
     ],
 
     'settings' => [
@@ -319,11 +345,12 @@ $S = [
         'preview_speaker' => 'Színházi szónok',               // Theatre speaker
         'preview_chat' => 'Csevegőüzenet',                     // Chat message
         'language' => 'Nyelv',                                   // Language
+        'dialect' => 'Nyelvjárás',                                         // Dialect
         'lang_auto' => 'Automatikus',                            // Automatic
-        'seperator' => 'Elválasztó',
-        'sex' => 'Nem',
-        'sex_female' => 'N',
-        'sex_male' => 'F',
+        'seperator' => 'Elválasztó',                           // Separator
+        'sex' => 'Nem',                                          // Sex
+        'sex_female' => 'N',                                     // M
+        'sex_male' => 'F',                                       // K
         'dm' => 'Sötét mód',                                  // Dark Mode
         'appearance' => 'Megjelenés',                           // Appearance
         'theme' => 'Téma',                                      // Theme
@@ -390,10 +417,13 @@ $S = [
         'pangram_7' => 'Zsófi nyáron a hűvös folyóparton ül és xilofonozik, míg jókedvű öccse, a leendő úszó, edzés után Quimby-dzsesszt fütyül egy WC mögött.', // Waltz, bad nymph, for quick jigs vex.
         'pangram_8' => 'Györgyi néni nyolc zsömlét, bodzaszörpöt és Quito térképét viszi lyukas hátizsákjában a tűző napon, míg Alex úr kutyástul, a dzsipkocsiban ülve jó wifit keres az erdőn.', // Bright vixens jump; dozy fowl quack.
         'pangram_9' => 'Xavér, a bűvész, Quitóban egy lyukas dzsunka fedélzetén edzi kutyáját, míg Wanda csónakon hoz neki üdítőt, zöldpaprikát és zsíroskenyeret az úszóknak.', // Quick zephyrs blow, vexing daft Jim.
-        'pangram_10' => 'A bölcs ősz Quentin xilofonon játszik, míg hűséges húga ezüst whiskyspoharat visz hintón Győrbe délben.', // Mr. Jock, TV quiz PhD, bags few lynx.
+        'pangram_10' => 'A bölcs ősz Quentin xilofonon játszik, míg hűséges húga ezüst whiskyspoharat visz hintón Győrbe délben.', // Mr Jock, TV quiz PhD, bags few lynx.
         'rich_presence' => 'Engedélyezed a részletes jelenlétet?', // Allow rich presence?
         'close' => 'Bezárás',                                  // Close
         'your_pin' => 'A PIN-ed',                                // Your PIN
+        'frni_label' => 'FRNÍ',                                      // FRNÍ
+        'public_pin_label' => 'PIN',                                // PIN
+        'private_pin_label' => 'PPIN',                               // PPIN
         'your_pin_warn' => 'A PIN-ed személyes azonosító. Csak megbízható forrásokkal oszd meg.', // Your PIN is a private identifier. Share only with trusted sources.
         'display_name' => 'Megjelenített név',                 // Display Name
         'change_name' => 'Név módosítása',                   // Change Name
@@ -425,6 +455,9 @@ $S = [
         'message_mute' => 'Üzenetértesítések némítása',   // Message notification mute
         'call_mute' => 'Hívásértesítések némítása',      // Call notification mute
         'friend_changes' => 'Barát elfogadva vagy eltávolítva', // Friend accepted or removed
+        'wall_posts' => 'Bejegyzések a falamon',                                      // Posts on my wall
+        'wall_replies' => 'Válaszok nekem falakon',                                    // Replies to me on walls
+        'wall_mentions' => 'Említések falakon',                                   // Mentions on walls
         'direct_messages' => 'Privát üzenetek',                // Direct Messages
         'server_mentions' => 'Említések',                      // Mentions
         'mention_mute_prompt' => 'Említésértesítések némítása', // Mention notification mute
@@ -449,6 +482,10 @@ $S = [
         'vc_theatre_listeners' => 'Hangcsevegés engedélyezése színházi hallgatóktól', // Allow Voice Chats from Theatre listeners
         'vc_groups' => 'Hangcsevegés engedélyezése csoportoktól', // Allow Voice Chats from groups
         'vc_strangers' => 'Hangcsevegés engedélyezése idegenektől', // Allow Voice Chats from strangers
+        'wall_permissions' => 'A falamra írhatnak',                                // Writers of My Wall
+        'wall_friends' => 'Barátok',                                    // Friends
+        'wall_fof' => 'Barátok barátai',                                        // Friends of friends
+        'wall_all' => 'Mindenki',                                        // Everyone
         'chat_settings' => 'Csevegés beállításai',           // Chat Settings
         'split_text_prompt' => 'Hosszú üzenetek felosztása',  // Split long messages
         'setting_apperance' => 'Az összes beállítás megjelenítése egy oldalon', // Show all settings on one page
@@ -506,6 +543,9 @@ $S = [
         'friend_accept' => 'Mostantól barátok vagytok vele: {name}', // You are now friends with {name}
         'friend_remove' => '{name} eltávolított a barátai közül', // {name} removed you as a friend
         'mention' => '{name} megemlített',                      // {name} mentioned you
+        'wall_post' => '{name} írt a faladra',                                       // {name} wrote on your wall
+        'wall_reply' => '{name} válaszolt neked egy falon',                                      // {name} replied to you on a wall
+        'wall_mention' => '{name} megemlített egy falon',                                    // {name} mentioned you on a wall
         'server_invite' => '{name} meghívott ide: {server}',    // {name} invited you to {server}
         'mark_read' => 'Megjelölés olvasottként',             // Mark as read
         'clear_all' => 'Összes törlése',                      // Clear all
@@ -527,14 +567,14 @@ $S = [
         'error_pending' => 'A kérés függőben',               // Request pending
         'error_blocked' => 'Letiltva',                           // Blocked
         'error_system' => 'A rendszert nem jelölheted be barátnak', // Cannot friend system
-        'error_other' => 'Hm, ez nem jött össze. Ellenőrizd még egyszer, hogy a kis- és nagybetűk, a helyesírás, a szóközök és a számok helyesek-e.', // Hm, didn't work. Double check that the capitalization, spelling, any spaces, and numbers are correct.
+        'error_other' => 'Hm, ez nem jött össze. Ellenőrizd még egyszer, hogy a kis- és nagybetűk, a helyesírás, a szóközök és a számok helyesek-e.', // Hm, didn't work. Double check that the capitalisation, spelling, any spaces, and numbers are correct.
     ],
 
     'hover_profile' => [
-        'settings' => 'Beállítások',           // Settings
-        'set_status' => 'Állapot beállítása', // Set Status
-        'view_profile' => 'Profil megtekintése', // View Profile
-        'open_my_profile' => 'Saját profil megnyitása',
+        'settings' => 'Beállítások',                   // Settings
+        'set_status' => 'Állapot beállítása',         // Set Status
+        'view_profile' => 'Profil megtekintése',         // View Profile
+        'open_my_profile' => 'Saját profil megnyitása', // Open my profile
     ],
 
     'recent' => [
@@ -548,7 +588,7 @@ $S = [
 
     'action_menu' => [
         'open_profile' => 'Profil megnyitása',                  // Open profile
-        'search_from' => 'Üzenetek keresése',
+        'search_from' => 'Üzenetek keresése',                  // Search messages
         'read_all' => 'Összes olvasottnak jelölése',          // Read all
         'silence' => 'Némítás',                               // Silence
         'unsilence' => 'Némítás feloldása',                  // Unsilence
@@ -634,7 +674,7 @@ $S = [
     ],
 
     'errors' => [
-        'unauthorized' => 'Nincs jogosultság',                // Unauthorized
+        'unauthorized' => 'Nincs jogosultság',                // Unauthorised
         'invalid_pin' => 'Érvénytelen PIN',                  // Invalid PIN
         'user_not_found' => 'A felhasználó nem található', // User not found
         'talk_not_found' => 'A beszélgetés nem található', // Talk not found
@@ -644,9 +684,9 @@ $S = [
 
     'rules' => [
         'quote' => [
-            '1' => '„…”',
-            '2' => '»…«',
+            '1' => '„…”', // ‘…’
+            '2' => '»…«',   // “…”
         ],
-        'apostrophe' => '’',
+        'apostrophe' => '’', // ’
     ],
 ];
